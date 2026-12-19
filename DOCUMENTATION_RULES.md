@@ -1,0 +1,121 @@
+# AIDevEnv — Documentation Rules
+
+| Field | Value |
+| --- | --- |
+| Project | AIDevEnv |
+| Document Type | Governance / Documentation Rules |
+| Version | 1.0.1 |
+| Last Updated | 2026-12-19 |
+| Status | Approved original local conventions plus proposed repository-transition adaptations; candidate pending publication approval |
+| Owner | Majo (Product Owner) |
+| Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
+
+## 1. Applicability
+
+These conventions apply to current AIDevEnv documentation (DEC-027–029). Block 4 confirmed cross-project minimum standards and permitted inherited defaults (DEC-054), described below. Detailed final templates, schemas and enforcement remain open (OI-014). The parked HVMcpServer checkpoint is a separate-project reference; do not reformat or change it without separate approval.
+
+The terms **must**, **should** and **may** distinguish required local conventions, preferred defaults and permitted options. They do not alter the product requirements or their classification.
+
+## 2. General conventions
+
+| Topic | Rule |
+| --- | --- |
+| Language | Documentation must be in English unless explicitly agreed otherwise; workshop discussion is in German. |
+| Format | Markdown is the inherited default for human-readable documentation. AI-optimized artifacts may use appropriate different formats if mandatory minimums are met. AIDevEnv currently uses Markdown as a working format. |
+| Structure | Use a descriptive title, a standard metadata header, meaningful numbered sections where useful, and the document-specific content defined below. |
+| Naming | Retain established names and stable identifiers. Use clear, consistent names for new artifacts; widely recognized entry points such as README.md are acceptable. Detailed repository organization remains open. |
+| Versioning | Record document version and last-updated date. Keep previous saved revisions; increment versions for approved working checkpoints and record material changes. A working checkpoint is not a released requirements baseline. |
+| Authoritative working location | ChatGPT Space /AIDevEnv remains authoritative until successful approved publication, verification of content/access/governance, independent pre-transition recovery and explicit effective authority transition. Thereafter current working documentation is authoritative in https://github.com/HVboom/AIDevEnv; Space retains historical revisions and separately authorized restricted evidence. The ChatGPT Project remains the workshop. Verify current authoritative location, document identity/revision, applicable Git ref/commit/path and approval status. Candidate snapshots and prior chats are not authorities. |
+| References | Use stable requirement, decision and issue IDs and relative file links where available. Do not infer authorization from a link or dependency. |
+| Approval | Label each document's applicability and approval status explicitly. Distinguish a draft, an approved working decision or convention, a verified result, and an approved baseline. |
+| Consistency and redundancy | Give each kind of information a clear authoritative source. Use references or brief orientation summaries rather than duplicating detailed specifications, versions or log history. Correct inconsistencies through explicit review. |
+| History | Do not silently rewrite or delete earlier decisions, issues or their recorded state. Use linked subsequent decisions and preserve earlier text and reasons. Never invent missing historical metadata. |
+| Maintenance | Update the affected living documents and logs together after confirmed changes. Update the inventory when artifact identity, purpose, scope, responsibility or authority changes. |
+| Security | Do not store passwords, access tokens, secrets, private keys, production data or unnecessary sensitive information in documentation or persistent development/task records. Do not transfer production data or secrets to AI models or providers regardless of environment, except the controlled authentication-only endpoint path below (never model input). Controlled purpose-bound provider-owned authentication credentials may be used only at the intended provider authentication endpoint; no secret values in AI inputs or persistent artifacts (SEC-10/12; DEC-123). Reference authorized recovery or credential-management procedures without exposing protected data. |
+
+## 3. Common document header
+
+Every maintained AIDevEnv Markdown document must begin with a title and the following metadata fields, in the same order. Cross-project standards require corresponding semantic metadata; other permitted formats may represent it differently. Additional document-specific fields may follow when useful.
+
+| Field | Value / meaning |
+| --- | --- |
+| Project | Project to which the document belongs |
+| Document Type | Purpose-oriented classification |
+| Version | Current document or synchronized checkpoint revision |
+| Last Updated | ISO date (YYYY-MM-DD) of the last material update |
+| Status | Current document state and approval context |
+| Owner | Accountable human owner or role |
+| Purpose | Concise reason for the document and its intended responsibility |
+
+Do not change historic timestamps or status values inside logs merely because a document header is updated. Missing legacy information must be visibly marked (for example, Not separately recorded, Not yet recorded or Not yet assigned). Preserve original recorded field values during format normalization.
+
+## 4. Document-specific structure
+
+Use the following content conventions in addition to the common header. They are initial local templates, not immutable platform-level schemas. Requirements that have not yet been reviewed may retain their existing structure until classification is explicitly confirmed.
+
+| Document Type | Minimum content / structure |
+| --- | --- |
+| README | Project overview, objectives, current status, getting started, documentation references, working principles and related projects where relevant |
+| Project Inventory | Artifact relative path, purpose, type, scope, owner and authority/usage; maintenance rules; no duplicate per-artifact version numbers |
+| Project Profile | AI-first compact identity, responsibilities, capability/component/interface/dependency map, source/document/test references, boundaries, gaps/uncertainty and provenance; not a specification or authorization grant |
+| Documentation Rules | Applicability, general rules, common header, document-type structures, maintenance and revision rules |
+| Requirements | Stable ID, clear requirement, type, priority, scope, responsibility (Internal, External Dependency, Shared), approval status and traceable acceptance criteria when agreed; explicit pending classification where applicable. External/shared requirements reference accountable project/service and evidence; priority does not make them internal deliverables. |
+| Decision Log | Stable ID, timestamp (actual recorded precision; workshop day-level permitted), status, context, decision, rationale for new decisions, relevant references; separate short title optional if decision description clear; additional effective dates/links when a decision evolves |
+| Open Issue Log | Stable ID, recorded date where available, status, context, decision needed, references, intended phase and resolution; record explicit current baseline-blocking status, intended phase, decision/action or resolution reference and owner where applicable; preserve history |
+| Change Log | Version, date, approved checkpoint/change context, summary of material changes, references and resulting status |
+| Product Documentation | Authoritative current functionality, architecture, interfaces and business rules; relevant context, constraints and evidence |
+| User Documentation | Intended audience, usage, workflows, examples and troubleshooting |
+
+Product Documentation and User Documentation must remain distinct from the README, requirements, decision history and task records. The detailed future structures for these document types remain subject to the workshop; the initial examples do not mandate creation of empty documents.
+
+## 5. Review and maintenance workflow
+
+1. Identify relevant artifacts and their responsibilities using the Project Inventory and select relevant context using PROFILE.md.
+2. Before starting or resuming work, verify actual current authority (Space pending transition; canonical GitHub repository after effective transition), current reference/commit and required artifact identities/revisions, approval statuses and consistency. Refresh any changed working copy. Review governing requirements, decisions and issues; stop and inform the product owner if a required revision or authority cannot be verified. An explicitly authorized pre-transition recovery may read the GitHub candidate without treating it as authority.
+3. Clarify questions with the product owner, distinguish proposals from confirmed decisions, and obtain explicit approval before changing substantive content or commitments.
+4. Update affected artifacts and records; preserve existing IDs, original historical field values, rationale and references.
+5. Verify consistent headers, versioning, links, references, statuses and unchanged unrelated content. Do not fabricate unavailable historical facts.
+6. Maintain the inventory and Change Log as appropriate; record new decisions and open issues in their respective logs. Update affected Product Documentation, User Documentation and Project Profile and include them in applicable review before integration approval.
+7. Write changes back only to the verified current authority within explicitly approved scope. Until effective transition use Space, preserving document identities/revisions; after transition use authorized Git operations on the verified base ref/commit and approved branch, preserving history and logical names. Candidate review must precede applicable integration approval; assess all publicly accessible content, metadata and reachable history before any public upload, including development branches. Do not expose protected information; material changes require renewed applicable approval. Resolve revision conflicts before overwriting, stop on ambiguous or failed outcomes and verify actual persisted files, commit/ref, versions and approval status. No force push, history rewrite, deletion, infrastructure or implementation change without distinct explicit authorization. Report verified results and outstanding issues.
+
+Distinguish document versions, Requirements Baseline versions, Git refs/commits/tags and historical Space revisions. Preserve original 1.0.0 Space history; v1.0.0-public identifies the adapted public import, not an exact original byte copy. Maintain the four core working documents at a consistent approved checkpoint revision and update supporting documents when affected. The v0.2.1 checkpoint introduced the common header; v0.5.0 adds the eighth AIDevEnv document, PROFILE.md. The Change Log records checkpoint changes; the Master Requirements records the workshop position and resume instructions. The separate HVMcpServer reference retains its original metadata.
+
+## 6. Evolution
+
+Collect practical feedback as these conventions are used. Review proposed changes with the product owner and record material decisions in the Decision Log. Block 4 confirmed documentation minimums and inherited defaults below. Block 6 confirmed risk-proportionate quality and documentation controls, truthful evidence and scoped product-owner quality risk acceptance (SCM-09–17; DEC-067–075); detailed templates, gate schemas and enforcement remain open in Phase 2 (OI-014, OI-024). The inventory remains Markdown only; a machine-readable form is deferred for later assessment (DEC-028; OI-013). The physical repository topology and automated rule enforcement remain undecided. Block 7 confirms scoped authorization, authoritative versus untrusted context, agent-free production and protected data/secrets (SEC-08–15; DEC-076–084). Existing task/approval/change and incident traceability is maintained without requiring additional dedicated initial security audit.
+
+
+## 7. Confirmed cross-project standards
+
+Documentation is a first-class product asset. Documentation/implementation discrepancies require explicit assessment and resolution (DOC-11–13, DOC-15; DEC-054–056).
+
+| Classification | Standard |
+| --- | --- |
+| Mandatory policies | Clear responsibility and scope; version and approval status; stable IDs and traceable references; preservation of decision history; clear authoritative knowledge sources; consistency and review of affected artifacts; no secrets; controlled maintenance |
+| Inherited defaults | English documentation language (approved exceptions permitted); Markdown for human-readable documentation; standardized document headers; centrally maintained document templates and naming conventions |
+| Project-specific extensions | Additional types, content, structures and permitted adaptations to defaults; cannot override mandatory policies |
+
+AI-optimized artifacts may use an appropriate different structure or format while fulfilling minimum standards. Final format and enforcement are deferred. Decision metadata precision/title and current issue blocking/phase flags follow §4 and DEC-122.
+
+| Artifact | Required scope |
+| --- | --- |
+| README | Every managed project |
+| Project Inventory | Every managed project |
+| Project Profile | Every managed project |
+| Product Documentation | Every product |
+| User Documentation | Every product, appropriate to its audience including API consumers where applicable |
+| Decision Log | Every managed project |
+| Open Issue Log | Every managed project |
+| Change Log | According to project requirements; maintained for AIDevEnv workshop checkpoints |
+| Project-specific Documentation Rules | Where local additions or permitted adaptations are needed |
+| Master Requirements | According to project type |
+
+When onboarding incomplete projects, identify, prioritize and promptly address gaps; profiling and documentation consolidation are the first task unless a more urgent task exists. For urgent tasks, establish minimum task-specific understanding before work, stop and clarify if insufficient, use only applicable scoped approved quality overrides, never bypass mandatory security/approvals, and persist prioritized follow-up gaps (DEC-124, AC-92). Detailed templates and governance mechanisms remain for later review.
+
+**Block 9 context and responsibility rule (DEC-099–102):** Distinguish platform-wide AI instructions, standardized roles, cross-project mandatory policies, defaults and templates from project-specific requirements, decisions, profiles, technical knowledge, local quality objectives and permitted adaptations. Keep individual task plans, task status, evidence and handovers at task scope. Project findings must not automatically change shared rules: propose the generalizable improvement as an AIDevEnv change and obtain explicit approval. Preserve provenance, mandatory policies, authorized defaults and additive scope. External dependency responsibilities and references do not imply authorization; transfer authority to a distinct project only after explicit approval and preserve stable IDs/history. No final physical layout or schemas selected.
+
+**Independent review rule (project-local; DEC-107–108, applied at 1.0.0):** An independent Requirement Judge uses only verified current authoritative project documents and the authorized review instructions. Prior conversations, conversation memory and external sources are not review evidence. Missing facts must be reported as documentation gaps; no modification of reviewed artifacts or automatic approval. Save the separate review report with source identity/revision references, finding IDs, evidence, severity, recommendation and phase assignment. The report is independent review evidence, not a baseline or decision record; only the Product Owner can authorize resulting changes. Generalize the role/process only through a later approved AIDevEnv decision.
+
+## 8. AIDevEnv profile convention
+
+[PROFILE.md](PROFILE.md) is the approved initial reference artifact name. Optimize for AI context selection: high information density, explicit references, compact structures, grounded facts, gaps and uncertainty. Do not invent code paths, interfaces, relationships or architectural decisions. The profile is not a substitute for authoritative requirements/specifications or an access grant. A future .profile/ directory with dedicated files is an architecture option under OI-025, not a prescribed structure.

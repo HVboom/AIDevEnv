@@ -1,0 +1,232 @@
+# AIDevEnv — Open Issue Log
+
+| Field | Value |
+| --- | --- |
+| Project | AIDevEnv |
+| Document Type | Governance / Open Issue Log |
+| Version | 1.0.2 |
+| Last Updated | 2026-12-19 |
+| Status | Living log — approved baseline 1.0.0; public edition governance candidate; 24 open later-phase issues, two closed |
+| Owner | Majo (Product Owner) |
+| Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
+
+## 1. Legacy open issues from v0.1.0
+
+The following entries are carried forward with their original IDs and descriptions. All 18 were open in v0.1.0; current status and resolution references are recorded below. OI-017 was closed in Block 4. The original draft did not assign a specific phase per issue or identify which are baseline blockers; assignments confirmed in Blocks 2–10 are recorded in the table and sections 5–14 (including Block 5 / section 8). Section 14 records explicit current baseline-blocking status, intended phase and resolution/action; earlier entries remain historical. The standardized table explicitly marks fields that were not separately recorded. The current Phase 1 instruction establishes English project documentation unless agreed otherwise; OI-017 is closed as of Block 4; approved project-specific language adaptations remain possible.
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-001 | Not separately recorded | Open | Git/repository topology | Separate repositories with explicit hierarchy metadata vs submodules vs monorepo or other approach; establish rule and dependency resolution | CTX-01–03, CTX-10; DEC-046–047 | Phase 2 / Phase 3 | Unresolved |
+| OI-002 | Not separately recorded | Open | Orchestration tooling | Evaluate existing IDE agent frameworks, external orchestrators and minimal file-driven integration; avoid unnecessary custom development | AI-01, AI-04, AI-11–14, AI-20; DEC-037–041, DEC-045 | Phase 2 / Phase 3 | Unresolved |
+| OI-003 | Not separately recorded | Open | Desktop/iPad feature parity | Verify actual code-server/browser compatibility, including agent extensions, authentication and interaction modes | DX-01–03; DEC-030 | Phase 3 | Unresolved |
+| OI-004 | Not separately recorded | Open | AI provider/model strategy | Identify model support per agent, external overrides, subscriptions/API interoperability and usage limitations | AI-02–03, AI-10, AI-15; DEC-042; SEC-11–12; DEC-080 | Phase 2 / Phase 3 | Unresolved |
+| OI-005 | Not separately recorded | Open | Cost enforcement | Compare sustainable monthly cost at varying actual usage; determine enforceable limits and behavior upon budget exhaustion | COST-01–09, COST-12; DEC-093–097 | Phase 2 / Phase 3 | Unresolved |
+| OI-006 | Not separately recorded | Open | Workspace lifecycle | Long-lived user workspaces vs dynamically provisioned workspaces; branch/task isolation and concurrency | DX-06–07, DX-10; DEC-032; AI-16–17; DEC-043; TASK-10, TASK-14–16; DEC-058, DEC-062–064 | Phase 2 / Phase 3 | Unresolved |
+| OI-007 | Not separately recorded | Open | Environment isolation | Define development, staging and production identity, process, network and privilege model; assess one vs multiple hosts | SEC-01, SEC-08–09; INF-05–06; DEC-077; INF-12; DEC-089; DEC-099–101; OI-026 | Phase 2 / Phase 3; before existing-environment setup | Unresolved |
+| OI-008 | Not separately recorded | Open | Infrastructure automation | Select provisioning, configuration and verification strategy, including repeatability, idempotency, external prerequisites and recovery credentials | INF-01–03, INF-08; SEC-09–10; SCM-18; DEC-077–079; INF-10–11; DEC-088; DEC-099–101; OI-026 | Infrastructure project; interface Phase 2 | Unresolved |
+| OI-009 | Not separately recorded | Open | New droplet sizing | Measure representative agent, IDE and application workload; assess RAM, CPU, disk and possible overlap of resources | INF-13; DEC-090; DEC-099, DEC-101; OI-026 | Infrastructure project; input Phase 3 / Phase 4 | Unresolved |
+| OI-010 | Not separately recorded | Open | Data and disaster recovery | Clarify which data must be preserved, backup/recovery policy, migration acceptance and whether the 1–2 h target includes any restored application data | INF-04, INF-08–09, INF-14; SEC-09, SEC-12; DEC-085–086, DEC-091; DEC-099–101; OI-026 | Infrastructure/application projects; interface Phase 2 / pre-cutover validation | Unresolved |
+| OI-011 | Not separately recorded | Open | Migration and overlap budget | Define cutover, verification, rollback window, separately approved old-server retirement and temporary cost treatment | INF-07, INF-14; DEC-004, DEC-091; COST-01, COST-06; COST-11; DEC-094, DEC-099, DEC-101; OI-026 | Infrastructure project; pre-cutover planning | Unresolved |
+| OI-012 | Not separately recorded | Open | Task state model | Define status and transition schema, human approvals, failure/rework, handling of partial multi-repo integration, checkpoint intervals and resume rules | AI-08; TASK-01–04; DX-10–11; DEC-032–033; AI-14, AI-20; DEC-041, DEC-045; CTX-14; DEC-051; TASK-11–12, TASK-14–18; DEC-059–060, DEC-062–066; SCM-11, SCM-13–14, SCM-17; DEC-069, DEC-071–072, DEC-075; DEC-087; INF-08 | Phase 2 | Unresolved |
+| OI-013 | Not separately recorded | Open | Artifact contracts | Finalize file schemas, task identifiers, storage locations, agent handover contracts, versioning and context selection | AI-05–08, AI-12; TASK-03–05; DEC-037; DEC-028; CTX-15–17; DEC-053; OI-025; TASK-10, TASK-13–14; DEC-058, DEC-061–062; SEC-05, SEC-10, SEC-12, SEC-14–15; DEC-079–080, DEC-082–084; DEC-100, DEC-102; OI-026 | Phase 2 | Unresolved |
+| OI-014 | Not separately recorded | Open | Documentation governance | Define Product/User Documentation structures and Decision/Open Issue Log templates, history semantics and ownership/update mechanisms | AI-13; CTX-04, CTX-07; DOC-04–08; DEC-027–029, DEC-038; DOC-10–15; DEC-054–057; SCM-09–12, SCM-15–17; DEC-067–070, DEC-073–075; DEC-100, DEC-102; OI-026 | Phase 2 | Unresolved |
+| OI-015 | Not separately recorded | Open | Security and secrets | Threat model, credential isolation, protected branches and environments, approved data flow to model providers, audit logging | CTX-09, CTX-11–14; SEC-01–07; DEC-048–051; SCM-11, SCM-13, SCM-17; DEC-069, DEC-071, DEC-075; SEC-08–15; DEC-076–084 | Phase 2 | Unresolved |
+| OI-016 | Not separately recorded | Open | HVMcpServer relevance | Revisit parked proposal only if required capabilities cannot be achieved satisfactorily by the selected architecture | DEC-018; DEC-105 | Phase 3 — conditional; parked | Unresolved |
+| OI-017 | Not separately recorded | Closed | Language | Confirm English as repository/documentation language, if different from existing conventions | DOC-12; DEC-054 | Phase 1, Block 4 | 2026-12-17: DEC-054 confirms English as the overridable documentation default. |
+| OI-018 | Not separately recorded | Open | Development scope and pilot | Select representative first project and non-production end-to-end scenario for evaluation | DX-12; SCOPE-06–07; DEC-035; DEC-101; OI-026 | Phase 4 | Unresolved |
+
+
+## 2. Block 1 open issues
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-019 | 2026-12-16 | Open | Required standardized operational information and cross-application evaluation capabilities | Clarify what information and evaluation are required, and what must be initial versus long-term. | SCOPE-03–04; DEC-020; DEC-092; SEC-12 | Phase 2 / Phase 3 | Unresolved |
+| OI-020 | 2026-12-16 | Open | Task types, applicable lifecycle variations and approval requirements | Identify required types, suitable workflows, results and approval points; distinguish initial and target capabilities. | SCOPE-06–07; TASK-01–08; DEC-022; TASK-10–12, TASK-17–18; DEC-058–060, DEC-065–066; SCM-09–17; DEC-067–075; DEC-098, DEC-101 | Phase 2 | Unresolved |
+| OI-021 | 2026-12-16 | Open | Authorization boundaries for future AI-assisted server administration | Define required security and authorization boundaries; defer enforcement design to Phase 2 or later. | SCOPE-02; SEC-01–07; DEC-019; SEC-08–09, SEC-13; SCM-18; DEC-076–078, DEC-081 | Phase 2 | Unresolved |
+| OI-022 | 2026-12-16 | Closed | Actual capabilities required in the initial release | Reconcile priority and scope across all confirmed requirements before baseline approval. | All requirements; DEC-023; DEC-098–102; SCOPE-01; COST-01–12; DEC-103–108; DEC-109–125 | Phase 1, Block 10 — complete | 2026-12-19: DEC-125; baseline 1.0.0 approved, RJ-001–016 dispositions recorded in DEC-109–124 |
+
+
+OI-019–OI-022 were accepted as open issues during Block 1. Their requirements aspects are assigned to Phase 1; technical details may be transferred to later phases after explicit review. OI-022 must be addressed before final requirements baseline approval. No issue is closed at this checkpoint.
+
+## 3. Governance
+
+Retain open and closed entries. As issues are refined, record relevant requirements, status, owner if applicable, intended phase, baseline-blocking classification and decision or resolution references. Do not close or defer a Phase 1 blocker without explicit agreement. Final platform-wide issue schema and status transitions remain open under OI-014.
+
+## 4. Documentation checkpoint — follow-up
+
+- **OI-014:** The project-specific documentation rules, inventory and standardized document headers and log structures are now being used in AIDevEnv (DEC-027–029). Review practical findings and the transferability of these rules in Phase 1, Block 4. This does not close the broader documentation governance issue.
+- **OI-013:** The initial inventory is Markdown only (DEC-028). Determine whether a machine-readable representation or specific inventory/agent artifact contracts are required during the relevant subsequent workshop or architecture phase. The issue remains open.
+
+No issue was added, closed or deferred by this checkpoint.
+
+
+## 5. Block 2 refinement and new open issue
+
+Confirmed follow-up for existing issues; all original descriptions and statuses remain unchanged.
+
+- **OI-003 (Phase 3):** Demonstrate equivalent development workflows on iPad and desktop; identical UI is not required.
+- **OI-006 (Phase 1, Block 5 / Phase 2; technology assessment in Phase 3):** Clarify workspace lifecycle, client-independent continuation and parallel execution; continuation is Desired / Initial, not mandatory. Technical feasibility and cost are to be assessed later.
+- **OI-012 (Phase 1, Block 5):** Clarify critical decision handling, interruption and controlled recovery without bypassing approval.
+- **OI-018 (Phase 4):** Specify the HVDigitalSafe / HVKeyGuard review as a candidate pilot, including security, UI and test coverage. No pilot or application changes are authorized.
+- **OI-020 (Phase 1, Block 5):** Clarify differences between workflows for analysis, review and implementation tasks.
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-023 | 2026-12-17 | Open | Requirements for notifications and consolidated cross-project task overview | Clarify task events, user attention and overview needs; determine feasible channels and presentation without requiring dedicated custom services. Both capabilities are Desired / Target. | DX-13–14; DEC-032, DEC-036; TASK-11, TASK-17–18; DEC-059, DEC-065–066 | Phase 2 | Unresolved |
+
+No issue was closed in Block 2. Critical authorization boundaries require further requirements discussion in Blocks 3, 6 and 7 under the existing task, change governance and security requirements.
+
+
+## 6. Block 3 refinement and new open issue
+
+Confirmed follow-up for existing issues; original descriptions and statuses remain unchanged.
+
+- **OI-002 (Phase 2 / 3):** Evaluate technical mechanisms for logical roles and required capabilities; do not assume one technical agent per role. Compare feasible orchestration alternatives.
+- **OI-004 (Phase 2 / 3):** Define model configuration, approved override boundaries and provider compatibility. Mandatory replaceability remains distinct from Desired / Initial multi-provider integration.
+- **OI-006 (Block 5 / Phase 2; feasibility in Phase 3):** Clarify workspace isolation and parallel execution of independent tasks and agent activities.
+- **OI-012 (Block 5):** Define delegation coordination, adaptive workflow depth and required approvals.
+- **OI-013 (Block 5 / Phase 2):** Define persistent agent artifacts, handover and common task context, including direct specialist interactions.
+- **OI-014 (Block 4):** Clarify centrally maintained role definitions, shared standards and permitted project-specific extensions.
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-024 | 2026-12-17 | Open | Mandatory quality and review criteria for requirements and implementation | Define proportionate requirements review criteria, evidence, independent review responsibilities and which implementation changes require independent review; maintain mandatory controls in adaptive tasks. | AI-18–20; DX-11; SCOPE-07; DEC-039, DEC-044–045; TASK-12, TASK-17–18; DEC-060, DEC-065–066; SCM-09–17; DEC-067–075 | Phase 2 | Unresolved |
+
+No issue was closed in Block 3. Adaptive role and workflow selection will be detailed in Blocks 5–6, with authorization constraints addressed in Block 7.
+
+
+## 7. Block 4 refinement, closure and new issue
+
+- **OI-001 (Phase 2 / 3):** Physical representation of confirmed flexible single-parent hierarchy and independent dependencies.
+- **OI-012 (Block 5):** Task policy baseline, relevant policy changes, reassessment and renewed authorization.
+- **OI-013 (Block 5 / Phase 2):** Artifact structures, targeted context selection and profile/result references.
+- **OI-014 (Block 6 / Phase 2):** Minimum standards and defaults confirmed; detailed central templates, lifecycle quality gates, governance schemas and enforcement remain open.
+- **OI-015 (Block 7 / Phase 2):** Enforcement of dependency, access scope and authorization distinctions; no automatic transitive permissions.
+- **OI-017 (Closed 2026-12-17):** English is the overridable default (DEC-054); no automatic translation of legacy documents.
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-025 | 2026-12-17 | Open | AI-optimized project profile structure and lifecycle | Evaluate profiling process, format, granularity, provenance, context retrieval, verification and update rules. Compare single PROFILE.md, possible .profile/ directory with dedicated files, or other forms without choosing physical layout. | CTX-15–17; DOC-14–15; DEC-053; OI-013 | Phase 2 / Phase 3 | Unresolved |
+
+Block 4 added OI-025 and closed OI-017. All other issues remain open.
+
+## 8. Block 5 refinement and phase handoffs
+
+The product owner approved the following refinements with Block 5 (question 39). Original issue descriptions and current statuses are preserved; the intended phases reflect the remaining work. No issue is closed or newly created.
+
+- **OI-006 (Phase 2 / Phase 3):** Workspace isolation and technical support for concurrent work; user-triggered recovery is sufficient initially, client-independent continuation and concurrent work remain Desired / Initial.
+- **OI-012 (Block 6 / Phase 2):** Common foundational status model and approval, checkpoint, recovery and reasoned termination principles confirmed. Block 6 addresses quality/change governance and partially integrated multi-repository tasks; exact state transitions, idempotency, recovery mechanics and checkpoint intervals remain for Phase 2 and the recovery-requirements review (Block 8). Maximum tolerable lost progress remains open.
+- **OI-013 (Phase 2):** Define task identities, persistence and AI-optimized handover contracts, schemas, storage, provenance and retrieval; technical formats not selected.
+- **OI-020 (Blocks 6 and 9 / Phase 2):** Foundational task-specific completion criteria and adaptive workflow/approval interactions confirmed; detail quality controls and initial scope in Phase 1, logical workflow design in Phase 2.
+- **OI-023 (Phase 2):** Determine notification and overview representation/mechanisms using common task status dimensions; DX-13–14 remain Desired / Target.
+- **OI-024 (Block 6):** Review mandatory quality gates, independent requirements/implementation review and evidence; combined approval interaction and reasoned termination must never bypass applicable quality or authorization controls.
+
+Correction: The document header now reflects both open and closed issues. OI-017 was already closed at v0.5.0; historical records and issue status remain unchanged.
+
+## 9. Block 6 refinement and phase handoffs
+
+Accepted by the product owner with Block 6 (questions 40–51). Quality and change governance requirements are established, including risk-based controls, legacy quality baselines and scoped product-owner risk acceptance; detailed mechanisms remain open. No issue is closed or added.
+
+- **OI-012 (Block 8 / Phase 2):** Confirmed integration approval/execution separation and controlled partial multi-repository integration; explicit recovery decisions and scoped quality overrides do not imply further authorization. Exact state/transition and consistent recovery/integration mechanics remain open; recovery objectives/checkpoint loss in Block 8.
+- **OI-014 (Phase 2):** Detailed documentation, review, approval, evidence, quality baseline and override record contracts and templates remain open. Maintain current documentation conventions, traceability and source authority.
+- **OI-015 (Block 7 / Phase 2):** Quality risk acceptance must not override independent security or authorization boundaries. Define access and execution separation, data flows, audit requirements and subsequent enforcement mechanisms.
+- **OI-020 (Block 9 / Phase 2):** Risk-proportionate workflow/quality principles and task-specific deliverables confirmed; reconcile initial scope in Block 9 and design actual logical workflow in Phase 2.
+- **OI-024 (Phase 2):** Confirmed risk-based mandatory minimum controls, project-specific test objectives, independent review of relevant changes, evidence and human-oriented approval packages, legacy quality baseline and scoped, reviewable, revocable product-owner risk acceptance. Define detailed gate schemas, evidence, metrics, templates and enforcement in Phase 2.
+
+Documentation consistency correction: Section 1 now references Blocks 2–6 and sections 5–9; previous recorded issue history and statuses are unchanged.
+
+## 10. Block 7 refinement and phase handoffs
+
+Accepted by the product owner with Block 7 (questions 52–59). No issue is closed or added. The preceding original descriptions and historical references remain intact; remaining scope is interpreted in accordance with these confirmed decisions.
+
+- **OI-004 (Phase 2 / Phase 3):** Select feasible provider configuration and approved data-policy enforcement. Ordinary source code and non-sensitive test data are not additionally confidentiality-restricted in the current operating model; production data and secrets are excluded from AI processing across environments.
+- **OI-007 (Block 8 / Phase 2 / Phase 3):** Agent-free production boundary confirmed; specify isolation outcomes and evaluate identity, process, network and host topology with representative requirements and cost. Current Linux separation is not a selected proof of adequate enforcement.
+- **OI-008 (Block 8 / Phase 2 / Phase 3):** Reproducible deterministic provisioning/recovery and manually initiated production deployment process; assess recovery inputs and controlled verification without AI production access. External AI-assisted deployment remains Optional / Future Extension (SCM-18); GitHub features are an evaluation option.
+- **OI-013 (Phase 2):** Design safe task/handover and evidence contracts, including exclusion of production data/secrets, appropriate references and handling of untrusted content.
+- **OI-015 (Phase 2):** Define threat model, credential mechanisms, authorization and environment controls, approved data flows and proportionate incident handling. DEC-083 removes an additional dedicated initial security-audit/logging requirement; reuse existing task, approval, source-control and incident traceability. Original issue text refers historically to audit logging, not a current commitment to build it. Do not grant production access to agents or use real production data/secrets for AI validation.
+- **OI-021 (Phase 2):** SCOPE-02 remains Mandatory / Target for authorized AI-assisted administration, with the confirmed agent-free production boundary and separate deterministic production execution. The related requirements boundary is established by Block 7; remaining logical enforcement design is open, not implementation authorization or mandatory initial AI production orchestration.
+
+The introductory reference reflects Blocks 2–7 and sections 5–10.
+
+## 11. Block 8 refinement and phase handoffs
+
+Accepted by the product owner with Block 8 (questions 60–68). The requirements-level scope is established; technical details remain open. No issue is closed or added.
+
+- **OI-007 (Phase 2 / Phase 3):** Shared-host preference subject to verified security and isolation; no selected topology. Evaluate enforcement, identity, privilege and network/process/host isolation.
+- **OI-008 (Phase 2 / Phase 3):** Design and assess repeatable, verifiable provisioning, safe re-execution, external prerequisites and controlled recovery credentials; no production agent access.
+- **OI-009 (Phase 3 / Phase 4):** Assess representative workloads, sizing, capacity expansion, cost and production non-interference; no fixed hardware size or performance figures selected.
+- **OI-010 (Phase 2 / pre-cutover validation):** Infrastructure restoration objective excludes production data. Document and verify application-specific backup/recovery procedures before live cutover; manually initiated deterministic procedures suffice initially. Exact application-specific needs, inputs and mechanisms remain open.
+- **OI-011 (Block 9 / Phase 7):** Resolve temporary overlap budget in Block 9. Later plan controlled migration, verification and product-owner-approved cutover and manual retirement. Historical reference to a rollback window remains in the original text; no dedicated rollback mechanism or window is required. Address data divergence in migration planning.
+- **OI-012 (Phase 2):** No fixed time-based checkpoint interval or guaranteed maximum loss of progress is required. Design proportionate checkpoints, state contracts and safe resume under existing requirements.
+- **OI-019 (Phase 2 / Phase 3):** Application-specific operational information stays application-owned; common standards and cross-application evaluation are Desired / Target. Exact information categories, schema and evaluation mechanisms remain open; no initial centralized platform mandatory.
+
+The introductory reference now reflects Blocks 2–8 and sections 5–11. Earlier issue descriptions and refinement history are retained.
+
+## 12. Block 9 refinement and phase handoffs
+
+Accepted by Majo with Block 9 (questions 69–76d, revised bootstrap). The requirements scope is established; OI-022 remains for Block 10 final review. OI-026 added; no issue closed.
+
+| ID | Recorded | Status | Open issue / Context | Decision needed | References | Intended phase | Resolution |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| OI-026 | 2026-12-18 | Open | Infrastructure project boundary and dependencies | Define inter-project responsibilities, prerequisites, deliverable interfaces, evidence and transfer of infrastructure requirements to separately authorized project documentation; verify isolation before initial setup. | INF-01–14; SCOPE-01; CTX-04–14; DEC-099–102 | Phase 2; separate infrastructure project | Unresolved |
+
+- **OI-005 (Phase 2 / Phase 3):** Common CHF 150 normal recurring limit; monthly per-provider cost visibility, configurable warnings and controlled stop; separately approved exceptions and simple planning currency convention. Project/task attribution Desired / Future Extension. Evaluate actual provider usage reporting/limits, uncertainty, feasible thresholds and irregular usage; no custom billing or cost optimization system mandated.
+- **OI-007 (Phase 2 / Phase 3, before setup):** Verify effective existing-host isolation before AI use; assess shared-host preference subject to security. No production agent access.
+- **OI-008–010 (separate infrastructure/application projects, with Phase 2–4 interface inputs):** Separate owners for provisioning, sizing and application backup/recovery; preserve approved INF IDs and requirements pending authorized transfer. AIDevEnv contributes task/state recoverability, isolation and representative workload needs.
+- **OI-011 (infrastructure project / pre-cutover):** Temporary overlap costs may exceed recurring budget with separate explicit approval. No dedicated rollback mechanism or window required. Controlled migration and separately approved manual retirement remain mandatory.
+- **OI-013–014 (Phase 2):** Specify context and artifact contracts; distinguish shared platform rules, project-specific facts/rules and task work. Define responsibility representation, provenance and controlled promotion of generalizable findings.
+- **OI-018 (Phase 4):** Infrastructure project is an additional pilot using current working development environment; HVKeyGuard/HVDigitalSafe remain important evaluation candidates, not mandatory first pilots. Exact pilot tasks/order and evidence assignment remain open.
+- **OI-020 (Phase 2):** Initial task scope and role/workflow principles confirmed; define detailed logical lifecycle variations and approval interactions.
+- **OI-022 (Block 10):** Reconcile initial scope and responsibility across all 150 reviewed requirements; final baseline approval pending. Desired / Initial deferral requires explicit justified acceptance.
+- **OI-026 (Phase 2 / separate infrastructure project):** Define dependency interface, ownership, evidence, bootstrap prerequisites and authorized requirements handoff under new boundary. No separate project artifact or repository created; no implementation approval.
+
+Introductory references now include Blocks 2–9 and sections 5–12. Historical issue descriptions, statuses and earlier handoffs are retained.
+
+## 13. Block 10 candidate refinement
+
+Accepted by Majo on 2026-12-19 (questions 77–81). No issue closed or added at candidate stage; other phase handoffs retained.
+
+- **OI-016 (Phase 3, conditional):** HVMcpServer remains parked and unchanged; only evaluate relevance if architecture/technology assessment establishes a need and appropriate authorization exists. Do not resume the parked project.
+- **OI-022 (Phase 1, Block 10 — release pending):** Initial scope and responsibility reviewed; candidate acceptance traceability completed. Retain this issue open until independent Requirement Judge findings have been assessed, any Phase 1 blockers resolved and the entire baseline explicitly released. Close only at the authorized release.
+- **OI-026 (Phase 2 / separate infrastructure project):** Existing interface handoff remains; verify actual isolation before the host setup.
+
+The separate Requirement Judge report is evidence for review, not an approved decision or automatic issue update. Record confirmed findings and resolutions in the applicable artifacts only following Product Owner review. DEC-103–108 define the candidate process.
+
+## 14. Final current issue disposition — baseline 1.0.0
+
+The following map is the current status and phase-routing authority; earlier section entries preserve the historical checkpoint descriptions and decisions. OI-017 and OI-022 are closed; all other issues are open for the indicated later phases. None blocks Phase 1 release; later phases retain their own gates and prerequisite checks.
+
+| ID | Current status | Phase 1 baseline-blocking | Intended phase | Current action / resolution | Decision references |
+| --- | --- | --- | --- | --- | --- |
+| OI-001 | Open | No | Phase 2 / 3 | Compare hierarchy/repository alternatives and rule resolution; design evidence AC-06. | DEC-118 |
+| OI-002 | Open | No | Phase 2 / 3 | Evaluate orchestration mechanisms and verify current capabilities; no chosen agent framework. | DEC-121 |
+| OI-003 | Open | No | Phase 3; Phase 4 tests | Assess selected clients; demonstrate iPad–desktop–iPad same task state and recovery. | DEC-116/121 |
+| OI-004 | Open | No | Phase 2 / 3; Phase 4 tests | Separate mandatory replaceability from desired multi-provider support; assess credentials/auth endpoint and provider data flows; current capabilities. | DEC-115/121/123 |
+| OI-005 | Open | No | Phase 2 / 3; Phase 4 tests | Applicable CHF 150/250 ceilings, pre-spend forecasts/commitments, lag, warnings and stop feasibility; reconcile actuals. | DEC-110/111 |
+| OI-006 | Open | No | Phase 2 / 3 | Workspace/task isolation, interruption/recovery and concurrency design. | DEC-116 |
+| OI-007 | Open | No | Phase 2 / 3; before setup | Verify current host isolation, contrasting staging controls; no production agents. | DEC-109/113/121 |
+| OI-008 | Open | No | Infrastructure project; Phase 2 interface / Phase 3 assessment | Compare reproducible provisioning inputs, prerequisites, secrets exclusion and safe re-execution; separate project evidence. | DEC-114/118 |
+| OI-009 | Open | No | Infrastructure project; Phase 3 / 4 | Assess representative workload capacity, growth, cost and production non-interference. | DEC-118 |
+| OI-010 | Open | No | Infrastructure/application projects; Phase 2 interface, pre-cutover | Recovery independent of old host; 1–2 h excludes production application data; app backup/data integrity and separately approved cutover. | DEC-109/114 |
+| OI-011 | Open | No | Infrastructure project; Phase 7 pre-cutover | Normal CHF 150, approved migration CHF 250 total, separate spending approval only above ceiling; controlled cutover/retirement separately authorized; no mandatory rollback mechanism. | DEC-110 |
+| OI-012 | Open | No | Phase 2; Phase 4 tests | Safe stop on revocation/termination, stale/conflicting/already-integrated state, traceable lifecycle and renewed approval. | DEC-112/114/120 |
+| OI-013 | Open | No | Phase 2 | Scoped inherited/adapted roles, authoritative dependencies, handover contracts and controlled promotion of generalizable findings. | DEC-117 |
+| OI-014 | Open | No | Phase 2 | Decision metadata, actual timestamp precision, issue phase and blocking flag, documentation templates and project/shared scope. | DEC-117/122 |
+| OI-015 | Open | No | Phase 2 / 3; Phase 4 tests | Threat model, sensitive and stage-specific controls, purpose-bound auth endpoint, protected data and synthetic evidence. | DEC-113/123 |
+| OI-016 | Open | No | Phase 3 conditional only | Parked HVMcpServer; evaluate relevance only if required/authorized. | DEC-105 |
+| OI-017 | Closed | No | Phase 1 closed | English documentation default with approved exceptions. | DEC-054 |
+| OI-018 | Open | No | Phase 4 | Select pilot scope/evidence, separate infrastructure project additional pilot; evaluation candidates not mandatory first pilots. | DEC-101/109 |
+| OI-019 | Open | No | Phase 2 / 3 | Application-owned information standards and cross-app evaluation Desired / Target. | DEC-092 |
+| OI-020 | Open | No | Phase 2; Phase 4 initial tests; Target when realized | Distinguish initial adaptive tasks from target reusable workflows; urgent onboarding scenario. | DEC-119/120/124 |
+| OI-021 | Open | No | Phase 2 | Future authorized administration with agent-free production boundary. | DEC-077/078 |
+| OI-022 | Closed | No | Phase 1 closed | All requirements classified; independent findings accepted; explicit release approval DEC-125. | DEC-109–125 |
+| OI-023 | Open | No | Phase 2 | Desired / Target notification and cross-project overview design. | DEC-059/065–066 |
+| OI-024 | Open | No | Phase 2; Phase 4 tests | Proportionate independent review, approval gate, termination/revocation handling and evidence design. | DEC-112/120 |
+| OI-025 | Open | No | Phase 2 / 3; Phase 4 tests | AI-optimized profiling lifecycle, urgent onboarding minimum context and gap follow-up. | DEC-124 |
+| OI-026 | Open | No | Phase 2; separate project; Phase 4 evidence plan; Phase 7 | Dependency contributor/interface, Milestones 1/2 evidence ownership, valid inputs and authorized specification transfer. Verify isolation before setup. | DEC-109/114 |
+
+## 15. Repository Bootstrap planning handoff (Q126)
+
+All existing issue IDs, statuses, phase assignments and baseline-blocking classifications remain unchanged (24 open, two closed). Bootstrap-specific risks and decisions are maintained in [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md), not duplicated here. DEC-126–131 record the approved project governance direction.
+
+For OI-002 / OI-020 (Phase 2), consider the reference-task observation “AI for reasoning — deterministic tools for execution”: favor existing deterministic mechanisms where no AI reasoning is needed, evaluate reuse versus custom wrappers by quality, risk, effort, maintainability and cost (COST-12). This is a discussion point from Q120/Q125, not a selected architecture, new requirement, mandatory rule, or closing disposition. Evaluate configurable user/project language preferences under the existing context and documentation issues (OI-013/014; DEC-054; Q117). No project issue is added, closed or deferred.

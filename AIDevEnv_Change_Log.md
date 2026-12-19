@@ -1,0 +1,440 @@
+# AIDevEnv — Change Log
+
+| Field | Value |
+| --- | --- |
+| Project | AIDevEnv |
+| Document Type | Traceability / Change Log |
+| Version | 1.0.2 |
+| Last Updated | 2026-12-19 |
+| Status | Public edition candidate — Requirements Baseline 1.0.0 approved; historical change log preserved |
+| Owner | Majo (Product Owner) |
+| Purpose | Track changes to the working documents relative to the initial draft. |
+
+## Baseline reference
+
+The initial source is AIDevEnv_Master_Requirements.md v0.1.0 (2026-12-16, Draft for review). It is preserved as an unchanged historical reference. This change log documents differences from that initial draft; it does not imply overall baseline approval.
+
+## 0.2.0 — 2026-12-16
+
+**Workshop Block:** 1 — Product Vision, Scope & Classification
+
+**Approval:** The product owner accepted Block 1, including its proposed requirements, classifications, decisions and open issues. Final Phase 1 baseline approval remains outstanding.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Added | Ten-block Phase 1 workshop sequence, explicit per-block confirmation and continuous question numbering | DEC-024 |
+| Added | Three-dimensional requirement classification plus separate approval status | DEC-023 |
+| Added | Seven accepted product scope and operating model requirements, with classification | SCOPE-01–07 |
+| Clarified | Initial development, delivery and infrastructure scope; general administration in the target scope only | SCOPE-01–02, DEC-019 |
+| Clarified | Monitoring stays with applications; common standards and cross-app evaluation desired in target scope | SCOPE-03–04, DEC-020, OI-019 |
+| Clarified | Initial single-user operation; multi-user support optional, low-priority future extension | SCOPE-05, DEC-021 |
+| Added | Illustrative task categories, including non-code-changing tasks; workflow design and initial scope remain open | SCOPE-06–07, DEC-022, OI-020 |
+| Separated | Existing Decision Log and Open Issue Log into companion documents; original 18 entries in each retained, with original wording, dates and statuses where available | DEC-025 |
+| Added | Eight confirmed decisions | DEC-019–026 |
+| Added | Four open issues assigned to later Phase 1 blocks | OI-019–022 |
+| Added (proposed only) | Five derived acceptance scenarios for Block 1 requirements | AC-15–19 |
+| Clarified | German workshop discussion, English documentation unless otherwise agreed (Phase 1 instruction) | Master Requirements §2; OI-017 remains open if repository conventions need confirmation |
+| Clarified | ChatGPT project remains the workshop environment; transition to private GitHub documentation repository after Phase 1 approval and separately authorized transfer | DEC-026 |
+| Updated | Metadata, cross-references and resume prompt to reflect current phase and next block; original roadmap preserved except Phase 1 progress | Master Requirements §§1–2, 4, 9–12 |
+
+### Inventory at this checkpoint
+
+- Requirements: 81 (74 unchanged legacy requirements, 7 accepted Block 1 requirements). Legacy classifications remain pending review.
+- Acceptance scenarios: 19 proposed (14 legacy, 5 derived for Block 1).
+- Decisions: 26 (23 accepted, 3 deferred).
+- Open issues: 22 (18 legacy, 4 new; none closed).
+- HVMcpServer remains parked. No source code, repository, server, deployment or infrastructure changes have been authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 2 — Developer Experience & Use Cases. Continue question numbering with question 6. Maintain each working document together; final completion summary and Phase 2 Starter Prompt will be created after final baseline approval.
+
+
+## 0.2.1 — 2026-12-17
+
+**Checkpoint:** AIDevEnv as its own documentation reference project (between Blocks 1 and 2).
+
+**Approval:** The product owner accepted the proposals and recommendations in response to questions 11–13. This approves the project-specific documentation approach only. No change of product requirements, architecture, repository or infrastructure is authorized.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Added | README as the concise human and agent entry point | DEC-027 |
+| Added | Markdown Project Inventory covering current project artifacts and the separate parked reference | DEC-027–028 |
+| Added | Project-specific Documentation Rules: standard metadata, document types, content and history, versioning and maintenance conventions | DEC-029; DOC-04–09 |
+| Updated | All four AIDevEnv core documents have a consistent metadata header and v0.2.1 checkpoint version; Decision and Open Issue Log tables use consistent fields without changing original recorded values. Missing legacy fields are explicitly marked as not recorded or not assigned. | DEC-029 |
+| Updated | Master Requirements entry-point references, documentation workflow and resume instructions; no requirement wording, classification or acceptance scenario changed | DEC-027–029 |
+| Added | Three confirmed documentation checkpoint decisions | DEC-027–029 |
+| Clarified | Documentation governance and inventory artifact-contract follow-up remains open; evaluate wider standards in Block 4 and machine-readable contracts in subsequent review | OI-013–014 |
+| Retained | HVMcpServer checkpoint remains unchanged, as a separate parked project reference | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Project artifacts: seven maintained AIDevEnv Markdown documents and one unchanged external-project reference.
+- Requirements: 81, unchanged from v0.2.0.
+- Acceptance scenarios: 19 proposed, unchanged.
+- Decisions: 29 (26 accepted, three deferred).
+- Open issues: 22, none added or closed.
+- Overall Requirements Baseline approval remains outstanding.
+
+### Next checkpoint
+
+Workshop Block 2 — Developer Experience & Use Cases. Questions 6–10 are still awaiting answers. Questions 11–13 were accepted in the documentation checkpoint; use question 14 onward for new questions. Review the practical documentation rules in Block 4. No repository or implementation activity has been undertaken.
+
+
+## 0.3.0 — 2026-12-17
+
+**Workshop Block:** 2 — Developer Experience & Use Cases
+
+**Approval:** The product owner accepted Block 2 in response to questions 14–15, with DX-10 adjusted to Desired / Initial. The overall Phase 1 Requirements Baseline remains unapproved.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified all seven existing DX requirements. Refined DX-01 and DX-06, with the other five original texts preserved. | DX-01–07; DEC-030, DEC-034 |
+| Added | Seven accepted DX requirements covering agent-led development, exceptional manual intervention, client-independent continuation, critical decision support and approvals, onboarding, notifications and project-wide task visibility. | DX-08–14 |
+| Clarified | DX-10 is Desired / Initial, not a mandatory first-release criterion. Persistence and recoverability remain mandatory; comprehensive background job management is only a future possibility. | DX-10; DEC-032; AI-08, TASK-03–04 |
+| Clarified | Critical decisions must be supported by alternatives, evaluation and a reasoned recommendation; no bypass of approval boundaries. | DX-11; DEC-033 |
+| Added | HVDigitalSafe and HVKeyGuard as the preferred representative evaluation use case candidate. No pilot specification or application changes approved. | DEC-035; OI-018 |
+| Added | Seven derived acceptance scenarios as agreed working proposals; AC-21 is Desired / Initial, AC-25–26 are Desired / Target. | AC-20–26 |
+| Added | Seven confirmed decisions | DEC-030–036 |
+| Updated | Follow-up for five existing open issues and one newly recorded issue; original issue descriptions and statuses preserved; unresolved technical details remain for their assigned phases. | OI-003, 006, 012, 018, 020, 023 |
+| Updated | Four core working documents and README to v0.3.0; Inventory and Documentation Rules remain at v0.2.1 because their substantive content is unchanged. | DEC-025, DEC-027–029 |
+| Retained | Parked HVMcpServer checkpoint and all other existing requirements, acceptance scenarios, decisions and historic change records unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Eight project sources: seven AIDevEnv documents and one parked external-project reference.
+- Requirements: 88 (74 legacy IDs, seven scope additions, seven DX additions).
+- Acceptance scenarios: 26 working scenarios; final acceptance baseline pending.
+- Decisions: 36 (33 accepted, three deferred).
+- Open issues: 23; none closed.
+- Blocks 1–2 and interim documentation checkpoint accepted; overall baseline not approved. No implementation, repository or infrastructure change was authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 3 — AI Agents & Orchestration. Questions 1–15 have been addressed; use question 16 onward. Review the existing AI requirements, initial agent responsibilities, collaboration and delegation, model-choice autonomy, and governance. Detailed technical tools, architecture and implementation remain for later phases.
+
+
+## 0.4.0 — 2026-12-17
+
+**Workshop Block:** 3 — AI Agents & Orchestration
+
+**Approval:** The product owner accepted Block 3 and the additional Adaptive Task Orchestration requirement (questions 22–23). The overall baseline remains unapproved.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified ten existing AI requirements; refined AI-03 and AI-04, preserving eight original texts. Multi-provider integration is Desired / Initial; model defaults, overrides and replaceability remain mandatory. | AI-01–10 |
+| Added | Ten accepted AI requirements: technology-neutral roles, direct specialist communication, central role definitions, controlled delegation, model overrides, parallel task and agent execution, critical requirements review, independent implementation review and adaptive orchestration. | AI-11–20 |
+| Clarified | Logical role, capability and implementation mechanism are distinct; the catalogue does not mandate ten technical agents or fixed products. | DEC-038–040 |
+| Clarified | Independently identifiable requirements review is mandatory and proportionate; relevant implementation changes require separate review responsibility. | AI-18–19; DEC-039, DEC-044 |
+| Clarified | Roles, capabilities and workflow depth adapt to task type, complexity, risk and impact without omitting mandatory controls. | AI-20; DEC-045 |
+| Added | Nine derived acceptance scenarios as agreed working proposals; AC-31–32 are Desired / Initial. | AC-27–35 |
+| Added | Nine confirmed decisions | DEC-037–045 |
+| Updated | Clarification for six existing open issues; one new open issue; no issue closed. | OI-002, 004, 006, 012, 013, 014, 024 |
+| Updated | Four core working documents and README to v0.4.0; Project Inventory and Documentation Rules remain at v0.2.1 because their substantive content is unchanged. | DEC-025, DEC-027–029 |
+| Retained | All other existing requirements, acceptance scenarios and historic decision and change records; HVMcpServer remains parked. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Eight project sources: seven AIDevEnv documents and one parked external-project reference.
+- Requirements: 98 (74 legacy IDs, seven scope additions, seven DX additions, ten AI additions).
+- Acceptance scenarios: 35 working scenarios; final acceptance baseline pending.
+- Decisions: 45 (42 accepted, three deferred).
+- Open issues: 24; none closed.
+- Blocks 1–3 and interim documentation checkpoint accepted; overall baseline not approved. No implementation, repository or infrastructure change was authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 4 — Project Knowledge & Documentation. Questions 1–23 have been addressed; use question 24 onward. Review CTX and DOC requirements, hierarchy and explicit dependencies, inheritance and context selection, artifact authority, project inventory and documentation standards. Evaluate the practical v0.2.1 conventions before any platform-wide adoption. Do not prescribe physical repository topology or final technical mechanisms.
+
+
+## 0.5.0 — 2026-12-17
+
+**Workshop Block:** 4 — Project Knowledge & Documentation
+
+**Approval:** Product owner accepted Block 4 (question 31), including AI-optimized PROFILE.md and possible future .profile/ directory as an option. Overall baseline remains unapproved.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified 18 existing CTX/DOC requirements; refined CTX-01, preserving the other original wording. CTX-03 is a mandatory architecture-workshop constraint. | CTX-01–09; DOC-01–09 |
+| Added | Eight CTX and six DOC requirements. | CTX-10–17; DOC-10–15 |
+| Clarified | Flexible single-parent hierarchy, explicit dependency ownership, access scope and task authorization; no transitive grants. | DEC-046–049 |
+| Clarified | Inheritance and task policy baseline/reassessment. | DEC-050–051 |
+| Added | AI-optimized PROFILE.md; future .profile/ directory remains optional. Updated inventory, README and documentation rules with approved minimums and defaults. | DEC-052–054; OI-025 |
+| Clarified | Documentation first-class; controlled discrepancies; prioritized legacy profiling and documentation. | DEC-055–057 |
+| Added | Ten derived acceptance scenarios as agreed working proposals and twelve confirmed decisions. | AC-36–45; DEC-046–057 |
+| Updated | Five existing issue clarifications, OI-025 added and OI-017 closed on English default. | OI-001, 012–015, 017, 025 |
+| Updated | Four core files, README, Project Inventory and Documentation Rules to v0.5.0; new PROFILE.md. | DEC-027–029, DEC-053–054 |
+| Retained | All other requirements, scenarios and historic records; HVMcpServer remains parked and unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine stored project artifacts: eight AIDevEnv documents including new PROFILE.md (attach as project source if not automatically available), one parked external-project reference.
+- Requirements: 112 (74 legacy IDs, seven scope additions, seven DX additions, ten AI additions, eight CTX additions, six DOC additions).
+- Acceptance scenarios: 45 working scenarios; final acceptance baseline pending.
+- Decisions: 57 (54 accepted, three deferred).
+- Issues: 25 total (24 open, one closed).
+- Blocks 1–4 and interim documentation checkpoint accepted; overall baseline unapproved. No implementation, repository or infrastructure change authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 5 — Task Lifecycle & Agent Handover. Questions 1–31 addressed; use question 32 onward. Clarify task identity, lifecycle/status, traceable approvals, adaptive workflows, interruption/rework, checkpoints and handover artifacts, preserving existing controls. Technical implementation remains open.
+
+## 0.6.0 — 2026-12-18
+
+**Workshop Block:** 5 — Task Lifecycle & Agent Handover
+
+**Approval:** The product owner accepted the consolidated Block 5 results (questions 32–39), including AI-optimized handover and mandatory recorded rationale for manual task termination. The overall Phase 1 Requirements Baseline remains unapproved. The product owner separately approved the documentation consistency corrections identified during the Project Context Refresh.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified all nine original TASK requirements as Mandatory / Initial without changing their wording; TASK-09 is a constraint. | TASK-01–09 |
+| Added | Nine requirements covering coordinated task hierarchy, common foundational status model, adaptive approval interaction, AI-optimized handover, consistent checkpoints, controlled recovery, manually triggered recovery, task-specific completion and manual termination with recorded rationale. | TASK-10–18; DEC-058–066 |
+| Clarified | Combined requirements/plan approval interaction for simple, low-risk work preserves both approval records and all mandatory controls. | TASK-12; DEC-060; DEC-013–015, DEC-045 |
+| Clarified | AI-optimized, persistent handover supports selective retrieval, authoritative references, evidence, uncertainty and next actions; no full transcript replay required. | TASK-13; DEC-061; CTX-15–17 |
+| Clarified | Manual recovery suffices initially; consistent checkpoints, policy/revision validation and applicable renewed approval remain mandatory. | TASK-14–16; DEC-062–064; DX-10 |
+| Clarified | Successful completion is distinct from reasoned manual termination; incomplete requirements/results remain visible, no automatic integration or cancellation of approved requirements. | TASK-17–18; DEC-065–066; OI-012, OI-020 |
+| Added | Nine derived acceptance scenarios as agreed working proposals and nine confirmed decisions. | AC-46–54; DEC-058–066 |
+| Updated | Refined six open issues and assigned remaining questions to Blocks 6, 8, 9 or Phase 2/3 as appropriate. No issue closed or added. | OI-006, 012–013, 020, 023–024 |
+| Corrected | Open Issue Log header now accurately reflects that OI-017 is closed and the other 24 issues remain open. | OI-017 |
+| Clarified | Current authoritative documents reside in ChatGPT Space /AIDevEnv; verified session-local copies are permitted; refresh and verify revisions and successful write-back under the updated Project Instructions. ChatGPT Project remains the workshop environment; the separately authorized later transition to GitHub remains unchanged. | README, DOCUMENTATION_RULES, Master Requirements §2, PROFILE; DEC-026 |
+| Updated | Four core working documents, README, PROFILE and Documentation Rules to v0.6.0. Project Inventory remains at v0.5.0 because artifact identities, responsibilities, and purposes are unchanged. | DEC-025, DEC-027–029 |
+| Retained | All unrelated requirements, prior decisions, issue histories and acceptance scenarios; HVMcpServer remains parked and unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine stored project artifacts: eight AIDevEnv documents and one parked external-project reference.
+- Requirements: 121 (74 legacy IDs, seven scope additions, seven DX additions, ten AI additions, eight CTX additions, six DOC additions, nine TASK additions); 91 reviewed/classified, 30 original requirements still to review.
+- Acceptance scenarios: 54 working scenarios; final acceptance baseline pending.
+- Decisions: 66 (63 accepted, three deferred).
+- Issues: 25 total (24 open, one closed).
+- Blocks 1–5 and interim documentation checkpoint accepted; overall baseline unapproved. No implementation, repository or infrastructure change authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 6 — Quality & Change Governance. Questions 1–39 addressed; use question 40 onward. Review source control, branches and integration authorization, independently identifiable reviews, testing and documentation evidence, handling failed quality gates and partially integrated multi-repository work. Retain task-specific proportionality, the existing approval model and all security boundaries. Technical tools, state schemas and implementation remain open.
+
+## 0.7.0 — 2026-12-18
+
+**Workshop Block:** 6 — Quality & Change Governance
+
+**Approval:** The product owner accepted the consolidated and revised results (questions 40–51), including controlled quality risk acceptance, legacy project onboarding and scoped overrides, and the two documentation consistency corrections. The overall Phase 1 Requirements Baseline remains unapproved.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified all eight original SCM requirements as Mandatory / Initial without changing their text; SCM-01–04 and SCM-07 are constraints; SCM-05–06 and SCM-08 are requirements. | SCM-01–08 |
+| Added | Nine requirements for risk-based controls, project-specific test objectives, quality risk acceptance, review, integration authorization/execution, partial multi-repository integration, approval packages, legacy quality baselines and scoped overrides. | SCM-09–17; DEC-067–075 |
+| Clarified | Onboarding establishes the quality baseline where feasible, records undefined/unmet objectives and proposes improvements; full legacy remediation is not required before authorized new/changed work. | SCM-10, SCM-16; DEC-068, DEC-074 |
+| Clarified | The product owner may accept risks of project/task quality criteria; actual verification status remains truthful, explicit scope and rationale recorded, project-wide overrides reviewable/revocable and material risk changes reassessed; independent authorization and security boundaries remain in force. | SCM-11, SCM-17; DEC-069, DEC-075 |
+| Clarified | Risk-based controls and independent review; human-oriented evidence-based approval package complements AI-optimized handover. | SCM-09, SCM-12, SCM-15; DEC-067, DEC-070, DEC-073 |
+| Clarified | Integration authorization is separate from automated technical execution; changes after approval require appropriate renewed verification; actual partial multi-repository integration state is tracked and recovery stays within authorization. | SCM-13–14; DEC-071–072 |
+| Added | Nine derived acceptance scenarios as agreed working proposals and nine confirmed decisions. | AC-55–63; DEC-067–075 |
+| Updated | Refined five open issues and remaining work for Blocks 7–9 and Phase 2; no issue closed or added. | OI-012, OI-014–015, OI-020, OI-024 |
+| Corrected | Normalized DX-07 scope label from Future to Future Extension, without changing Optional priority or substantive text. Updated Open Issue Log introduction to refer to Blocks 2–6 and sections 5–9. | DX-07; Master Requirements §4; Open Issue Log §1, §9 |
+| Updated | Four core documents, README, PROFILE and Documentation Rules to v0.7.0; Project Inventory remains v0.5.0 because artifact identities, responsibilities and purposes are unchanged. | DEC-025, DEC-027–029 |
+| Retained | Unrelated requirements, historical decisions, issues and acceptance scenarios; unchanged parked HVMcpServer reference. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine stored project artifacts: eight AIDevEnv documents and one parked external-project reference.
+- Requirements: 130 (74 legacy IDs, seven scope additions, seven DX additions, ten AI additions, eight CTX additions, six DOC additions, nine TASK additions, nine SCM additions); 108 reviewed/classified, 22 original requirements still to review.
+- Acceptance scenarios: 63 working scenarios; final acceptance baseline pending.
+- Decisions: 75 (72 accepted, three deferred).
+- Issues: 25 total (24 open, one closed).
+- Blocks 1–6 and interim documentation checkpoint accepted; overall baseline unapproved. No implementation, repository or infrastructure change authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 7 — Security & Trust Boundaries. Questions 1–51 addressed; use question 52 onward. Review security and authorization boundaries, environment separation, cross-project access, secret handling, external model/provider data flows, scoped execution and traceability. Distinguish product quality risk acceptance from independent security and authorization controls. No technical product selection or implementation authorized.
+
+## 0.8.0 — 2026-12-18
+
+**Workshop Block:** 7 — Security & Trust Boundaries
+
+**Approval:** The product owner accepted the consolidated Block 7 results (questions 52–59), including the agent-free production environment, deterministic production processes, explicit data protection, optional future external AI deployment orchestration and no separate initial dedicated security audit. The overall Phase 1 Requirements Baseline remains unapproved.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Reviewed | Classified all seven original SEC requirements as Mandatory / Initial without changing wording; SEC-01–06 are constraints, SEC-07 is a requirement. | SEC-01–07 |
+| Added | Eight Mandatory / Initial security requirements covering scoped authorization, agent-free production, credentials, provider/data policies, protected production data/secrets, sensitive operations, untrusted context and controlled incident response. | SEC-08–15; DEC-076–084 |
+| Added | Optional / Future Extension AI-assisted deployment orchestration from outside the production trust boundary; current human-triggered deterministic checkout and scripts are sufficient initially. GitHub capabilities remain an option. | SCM-18; SEC-09; DEC-077–078 |
+| Clarified | Production data and secrets must not reach AI models/providers in any environment; ordinary source code and non-sensitive test data do not have additional confidentiality restrictions under the current open-source operating model, within applicable access/provider policies. | SEC-10–12; DEC-079–080 |
+| Clarified | No additional separate security audit or comprehensive command/file-access logging is initially needed. Existing task, approval, change and incident traceability remains; detected violations interrupt affected work, with reasoned recommendations and authorized remediation only. | SEC-15; TASK-07; SCM-08; DEC-083–084 |
+| Clarified | Existing SCOPE-01/02, INF-05 and SCM-07 retain wording/classification (INF-05 review pending); agent-free production boundary governs them. Updated nonbinding architecture hypothesis and lifecycle to depict the distinct human-initiated deterministic production path, not production agent access. | SEC-09; SCM-18; Master Requirements §5–6; DEC-077–078 |
+| Added | Nine derived acceptance scenarios (AC-72 is Optional / Future Extension) and nine confirmed decisions. | AC-64–72; DEC-076–084 |
+| Updated | Refined approved issue handoffs OI-004, OI-007–008, OI-013, OI-015 and related OI-021 administration boundary. No issue closed or added. | Open Issue Log §10 |
+| Updated | Four core documents, README, PROFILE and Documentation Rules to v0.8.0; inventory remains v0.5.0 because artifact identities, responsibilities and purposes are unchanged. | DEC-025, DEC-027–029 |
+| Retained | All unrelated requirements, prior decisions, issue histories and acceptance scenarios; HVMcpServer remains parked and unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine stored project artifacts: eight AIDevEnv documents and one parked external-project reference.
+- Requirements: 139 (74 legacy IDs, seven scope additions, seven DX additions, ten AI additions, eight CTX additions, six DOC additions, nine TASK additions, ten SCM additions, eight SEC additions); 124 reviewed/classified, 15 original requirements still to review.
+- Acceptance scenarios: 72 working scenarios; AC-72 is contingent on the Optional / Future Extension; final acceptance baseline pending.
+- Decisions: 84 (81 accepted, three deferred).
+- Issues: 25 total (24 open, one closed).
+- Blocks 1–7 and interim documentation checkpoint accepted; overall baseline unapproved. No implementation, repository or infrastructure change authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 8 — Infrastructure & Operational Requirements. Questions 1–59 addressed; use question 60 onward. Review deterministic full-environment provisioning, infrastructure restoration objectives, data recovery and backup handling, allowable loss of persisted task progress, separation, sizing, migration/cutover and cross-application operational information. Preserve agent-free production and protected production data/secrets. No technology selection, infrastructure modification or production operation authorized.
+
+## 0.9.0 — 2026-12-18
+
+**Workshop Block:** 8 — Infrastructure & Operational Requirements
+
+**Approval:** The product owner accepted Block 8 (questions 60–68). Final Phase 1 baseline approval remains outstanding.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Classified | All nine existing infrastructure requirements as Mandatory / Initial; INF-05 and INF-07 are constraints. | INF-01–09 |
+| Clarified | Complete infrastructure restoration target of 1–2 hours excludes production application data; documented and verifiable application-specific recovery procedures, manual initiation sufficient. | INF-04, INF-09; DEC-085–086 |
+| Clarified | No fixed checkpoint interval or guaranteed maximum loss of task progress; existing task persistence and user-triggered resume remain mandatory. | TASK-03–04, TASK-14–16; DEC-087 |
+| Added | Five infrastructure requirements covering provisioning inputs and verification, shared hosting preference (Desired / Initial), realistic capacity and controlled migration. | INF-10–14; DEC-088–091 |
+| Clarified | No dedicated migration rollback mechanism; retain old droplet during provisioning, verify migration and data integrity, obtain explicit cutover and separate manual retirement approval. | INF-07, INF-14; DEC-091 |
+| Clarified | Standardized application-owned operational information and cross-application evaluation remain Desired / Target; no initial central monitoring platform. | SCOPE-03–04; DEC-092 |
+| Added | Eight derived acceptance scenarios (AC-80 Desired / Target) and eight accepted decisions. | AC-73–80; DEC-085–092 |
+| Updated | OI-007–012 and OI-019 handoffs; overlap cost remains open in Block 9. No issue closed or added. | Open Issue Log §11 |
+| Updated | Four core documents, README and PROFILE to v0.9.0; Documentation Rules v0.8.0 and inventory v0.5.0 remain unchanged because no documentation rule or artifact authority changed. | DEC-025, DEC-027–029 |
+| Retained | Unrelated requirements, original decisions, issue histories and existing acceptance scenarios; HVMcpServer remains parked and unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine stored project artifacts: eight AIDevEnv documents and one parked external-project reference.
+- Requirements: 144 (138 reviewed/classified, six original COST requirements still to review).
+- Acceptance scenarios: 80 working scenarios; AC-72 optional future and AC-80 Desired / Target; final acceptance baseline pending.
+- Decisions: 92 (89 accepted, three deferred).
+- Issues: 25 total (24 open, one closed).
+- Blocks 1–8 and interim documentation checkpoint accepted; overall baseline unapproved. No implementation, repository or infrastructure change authorized or performed.
+
+### Next checkpoint
+
+Workshop Block 9 — Cost Management & Initial Scope. Questions 1–68 addressed; use question 69 onward. Review COST-01–06, recurring CHF 150 budget boundaries, temporary droplet overlap, cost limits, economic assessment, irregular usage and initial-scope reconciliation (OI-005, OI-011, OI-022). Final baseline approval remains for Block 10.
+
+## 0.10.0 — 2026-12-18
+
+**Workshop Block:** 9 — Cost Management & Initial Scope
+
+**Approval:** Product owner accepted 76a–c and revised 76d; Block 9 accepted. Overall baseline approval remains pending.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Classified | Six existing COST requirements, all Mandatory / Initial; added six COST requirements including Desired / Future Extension project/task attribution. | COST-01–12; DEC-093–097 |
+| Clarified | Common normal CHF 150 monthly budget; open-source software, approved paid exceptions separately funded, simplified currency equality; no separate tax/conversion calculation; explicit temporary migration costs. | COST-01, COST-10–11; DEC-093–094 |
+| Clarified | Provider-level visibility, warning and controlled cost stops, proportionate cost-aware orchestration; no comprehensive cost accounting/optimizer required. | COST-03–04, COST-07–09, COST-12; DEC-095–097 |
+| Added | Requirement Responsibility as fourth classification dimension: Internal, External Dependency, Shared; classified all 150 requirements without removing earlier IDs. Separate infrastructure project retains INF outcomes with external/shared delivery responsibility and provisional reference until approved transfer. | DEC-099–100; INF-01–14; SCOPE-01 |
+| Clarified | AIDevEnv starts on current development environment after isolation verification; infrastructure project additional pilot; later migration/recovery test on new droplet. Existing application review candidates not mandatory first pilots; exact pilot tasks/order deferred. | DEC-035, DEC-101; OI-018, OI-026 |
+| Clarified | General AIDevEnv rules/roles/templates versus specific project context and task work; explicit approved generalization of project learnings. Desired / Initial deferral requires approval. | DEC-098, DEC-102; CTX-04, CTX-07–08, CTX-13; §4.11 |
+| Updated | Executive summary, scope, logical working hypothesis and roadmap to reflect external provisioning; no architecture or product choice. | SCOPE-01; §§1, 4.7, 4.11, 5, 11 |
+| Added | Eight acceptance scenarios; AC-88 Desired / Future Extension; clarified prior external/shared scenario responsibilities. Ten accepted decisions. | AC-81–88; DEC-093–102 |
+| Updated | OI-005, OI-007–011, OI-013–014, OI-018, OI-020, OI-022; added OI-026; no issue closed. | Open Issue Log §12 |
+| Updated | All eight AIDevEnv working artifacts to v0.10.0; documentation rules and inventory reflect responsibility and authority boundary. No new project files or duplicate copies created. | DEC-025, DEC-027–029, DEC-100, DEC-102 |
+| Retained | Historical decisions, original issues and all existing acceptance scenarios; HVMcpServer remains parked and unchanged. | DEC-018 |
+
+### Inventory at this checkpoint
+
+- Nine project artifacts: eight AIDevEnv documents and one parked external-project reference.
+- Requirements: 150 reviewed and classified (including external/shared dependencies); final baseline unapproved.
+- Acceptance scenarios: 88 working proposals; external/shared and non-initial scenarios distinguished; tests not executed.
+- Decisions: 102 (99 accepted, three deferred historical records).
+- Issues: 26 total (25 open, one closed).
+- Blocks 1–9 and interim documentation checkpoint accepted. No implementation, infrastructure, repository changes or separate infrastructure project creation authorized or performed.
+
+### Next checkpoint
+
+Block 10 — Baseline Review & Approval. Questions 1–76d addressed; use question 77 onward. Review requirement consistency, responsibility, scope, acceptance and open issue status; resolve Phase 1 blockers, agree artifact allocation and obtain explicit final baseline approval. Prepare Phase 2 completion handoff only after appropriate authorization; no automatic transition.
+
+## 0.11.0 — 2026-12-19
+
+**Workshop Block:** 10 — Baseline Review & Approval, candidate for independent review
+
+**Approval:** Questions 77–81 and source-only review clarification accepted; no overall baseline release.
+
+| Change | Summary | Traceability |
+| --- | --- | --- |
+| Added | AC-89 (SCM-01) and AC-90 (DX-07, Optional / Future Extension) complete direct requirement-to-acceptance links; no requirement content or classification changed. | DEC-103; AC-89–90 |
+| Clarified | Acceptance strategy by Priority, Scope and Responsibility; detailed test cases Phase 4, no executed tests. | DEC-104; Master Requirements §8.1 |
+| Updated | Conditional Phase 3 handoff for parked OI-016; OI-022 remains open until explicit baseline release; no issue closed. | DEC-105; Open Issue Log §13 |
+| Agreed | Final deliverable allocation: existing logs and consolidated change summary; two new completion/handoff artifacts only at final release. | DEC-106 |
+| Added | Independent Requirement Judge gate before 1.0.0, separate chat and optional alternative model; review limited to verified authoritative documents, no prior chat/memory or external evidence, no modification of reviewed documents. | DEC-107–108; AI-18; Master Requirements §8.2 |
+| Added | AIDevEnv_Requirement_Judge_Starter_Prompt.md as approved review task instructions; review report not yet created. | DEC-107–108 |
+| Updated | All eight previous AIDevEnv documents to candidate 0.11.0; inventory includes the new review prompt; prior decision and acceptance records preserved. | DEC-103–108 |
+
+### Candidate status
+
+- 150 classified requirements; 90 acceptance scenarios, with direct reference coverage. No validation scenario has been executed.
+- 108 decisions (105 accepted, three deferred historical records); 26 issues (25 open, one closed), including OI-022 pending release.
+- Nine AIDevEnv artifacts (including the Judge Starter Prompt) and one unchanged parked reference.
+- No implementation, repository change, infrastructure change, final technology selection or Phase 2 authorization.
+
+### Next checkpoint
+
+Independent Requirement Judge review of candidate 0.11.0 using current authoritative /AIDevEnv documents only. AIDevEnv_Requirement_Judge_Report.md is the planned review output. Evaluate its findings in the Requirements Workshop (question 82 onward), resolve blockers, obtain explicit baseline release approval and complete Phase 1. No Phase 2 commencement or GitHub transfer without separate approval.
+
+## 1.0.0 — 2026-12-19
+
+**Workshop Block:** 10 — Independent review integration and final release
+
+**Approval:** Questions 82–98 including 83a accepted. Product Owner explicitly approved publishing 1.0.0 subject to final consistency verification (DEC-125); confirmed review model ChatGPT 6.3 Astra Max. Original judge report and starter prompt unchanged as historical evidence of candidate 0.11.0.
+
+| Finding | Material change | Decision |
+| --- | --- | --- |
+| RJ-001 | Approve staged acceptance: Milestone 1 on verified existing development environment, with applicable internal Mandatory / Initial and current-host external/shared prerequisites evidenced; Milestone 2 for remaining mandatory new-host rebuild, recovery/migration outcomes. Record contributor, due milestone, evidence and actual status; never count outstanding outcomes as passed. | DEC-109 |
+| RJ-002 | CHF 150 normal recurring monthly total; during explicitly approved migration CHF 250 total including regular cost and overlap, no additional spending approval within applicable ceiling. Separate prior approval above ceiling; return to CHF 150 after migration. Paid software exception and migration/cutover/retirement approvals unchanged. Refines DEC-005/093/094. | DEC-110 |
+| RJ-003 | Include reported, estimated and pending committed cost in pre-spend assessment, disclose lag/uncertainty, warn and stop affected spending on forecast breach or unresolved uncertainty, reconcile actuals and do not silently downgrade model quality. Assess feasibility of provider limits later. | DEC-111 |
+| RJ-004 | For termination or authorization revocation, pending affected actions cannot start; active affected work stops safely. Preserve actual effects, no automatic rollback, no stale checkpoint revival; renewed authorization needed for affected continuation as applicable. | DEC-112 |
+| RJ-005 | Verify contrasting staging policies and deny sensitive operations without distinct authorization, even on an authorized task or approved integration. Rehearse the human-initiated deterministic production path using synthetic/non-production inputs only; dependency-aware review never grants wider access. | DEC-113 |
+| RJ-006 | Rehearse recovery assuming the old host unavailable without disabling it; use valid authorized external credentials/repositories and agreed recovery inputs. Restore coherent task, handover, approvals and revisions; detect stale/conflicting or already-integrated work before resumption; renew approval as required. Measure INF-04 separately; no fixed checkpoint interval. | DEC-114 |
+| RJ-007 | AI-10 Mandatory / Initial replaceability is distinct from AI-02 Desired / Initial actual multi-provider support. Keep provider/model configuration separate from shared roles/task semantics; preserve authorization/context/cost during replacement. If one provider initially, reviewed design and actual model/agent handover evidence suffice for AI-10; test independent providers if AI-02 delivered. | DEC-115 |
+| RJ-008 | Demonstrate same authorized task iPad to desktop to iPad with current source/revisions, status, diffs, tests, documentation and decisions; no ZIP or transcript replay. Recovery/pause allowed if DX-10 deferred; no mandatory identical UI or always-on processing. | DEC-116 |
+| RJ-009 | Scope local role/default adaptations and inherited rules to authorized project context; sibling projects unaffected, mandatory rules cannot be weakened. Approve promotion of generalizable findings explicitly. Parent derived views reference authoritative dependent-project declarations without duplication or access grant. | DEC-117 |
+| RJ-010 | Acceptance includes documented comparison of hierarchy/repository alternatives (CTX-03), infrastructure/subscription/model cost, operational effort and limitations (COST-06), versioned provisioning inputs/prerequisites and secret exclusion (INF-10), capacity expansion and cost (INF-13). Define design/economic assessment evidence and runtime evidence separately. | DEC-118 |
+| RJ-011 | Retain initial adaptive task-specific selection, criteria and common status (AI-20, TASK-11/17). Clarify SCOPE-07 Mandatory / Target as reusable workflow definitions for representative task types specifying steps, deliverables, acceptance criteria and approval points. No custom engine; add target AC-91. | DEC-119 |
+| RJ-012 | Illustrative lifecycle explicitly separates requirements refinement, independent requirements review, requirements approval, plan, implementation approval, implementation/verification, independent implementation review, integration approval, integration/authorized delivery and closure. Retain authorized branch prep, documentation, rework, configurable staging and separate deterministic production approval; low-risk combined approval interaction still separately traceable. | DEC-120 |
+| RJ-013 | Label capability observations as historical with unknown precise provenance explicitly noted; no inference of current connectivity, permissions or provider availability. Replace stale references to completed workshops with later-phase issue references; require current evidence of isolation before existing-host setup. | DEC-121 |
+| RJ-014 | Require stable decision ID, actual timestamp precision (day allowed for workshop history), status, context, decision and new rationale, relevant references. Separate title optional when description clear; preserve historical gaps. Open issues explicitly record current phase, baseline-blocking flag and action/resolution. Precision/schema details deferred to OI-014. | DEC-122 |
+| RJ-015 | Controlled purpose-bound provider-owned authentication credential may be sent only to its intended provider authentication endpoint. This is not permission to supply application/production secrets or production data to AI models/providers. Secret values excluded from prompts, handovers, logs and persistence; synthetic validation only. | DEC-123 |
+| RJ-016 | Urgent work may precede complete onboarding if minimum task-specific understanding is established; stop/clarify if insufficient. Scoped explicit quality overrides only, mandatory security/approvals retained; persist and promptly prioritize profiling/documentation/quality gaps. Add AC-92. | DEC-124 |
+| Release | Updated eight active documents to 1.0.0; create Phase1 Completion Summary and Phase2 Starter Prompt; catalogue unchanged Judge report and new documents. Close OI-022; retain 24 later-phase open issues. | DEC-125 |
+
+### Consolidated Change Summary — initial draft 0.1.0 to approved baseline 1.0.0
+
+- Scope and classification: added SCOPE-01–07, separated type/priority/scope/responsibility and approval; distinguished initial, Target, Future Extension and out-of-scope boundaries. Single-user initial, application-owned monitoring, authorized administration Target.
+- Developer experience: DX-01–14 now cover workspace, both devices, agent-driven work, governed exceptional intervention, onboarding, critical decision participation, session independence (Desired / Initial), notifications and overview (Desired / Target).
+- AI orchestration: AI-01–20 cover logical roles independent of mechanism, default/override, scoped persistent handover, provider replaceability, proportionate independent requirements/implementation review, adaptive workflow and desired parallel work.
+- Context/documentation: CTX-01–17 and DOC-01–15 establish hierarchy independent of declarations and authorization, inherited mandatory/default/additive rules, AI-optimized profile, durable documentation/decisions, controlled shared/project/task scope, onboarding gaps and first-class product/user documentation. Added README, Inventory, Documentation Rules and PROFILE as practical reference.
+- Task and governance: TASK-01–18 and SCM-01–18 define status, handover, recovery, traceable approvals, reasoned manual termination, branch-based workflow, independent review, legacy quality baseline and explicit scoped quality risk acceptance; optional future external AI-assisted production deployment, never agent production access.
+- Infrastructure/security: INF-01–14 and SEC-01–15 retain reproducible 1–2 h infrastructure restoration excluding production data, agent-free production, deterministic operations, controlled credential handling and authorization, no real production data/secrets to AI; infrastructure is external/shared, bootstrap existing verified environment and later migration with staged acceptance.
+- Cost: COST-01–12 establish common CHF 150/month recurring, temporary CHF 250 total in approved migration, simplified planning currency, open-source default, justified paid exceptions, provider visibility and cost alerts/stops with forecasts and lag.
+- Traceability: 150 stable classified requirements, 92 approved scenarios (unexecuted; AC-89–92 added in Block 10), 125 decisions (122 accepted, 3 historical deferred), 26 issues (24 open, 2 closed). Retain original IDs/historical records; review of 0.11.0 identified 16 findings whose dispositions were accepted and integrated in 1.0.0. Exact detailed cases, designs/technology choices and technical evidence remain for later phases.
+- Scope terminology DX-07 normalized to Future Extension at 0.7.0; issue introductory references include Block 5 / section 8 and the final disposition map.
+- No code, repositories, hosting, actual security controls, cost measurements or deployment changed. No Phase 2 start.
+
+### Next checkpoint
+
+Phase 1 complete; initiate Phase 2 — Logical Architecture only by explicit Product Owner action in a new chat using AIDevEnv_Phase2_Starter_Prompt.md. Space remains authoritative unless separately authorized transfer occurs. No final technology selection, implementation, infrastructure or repository action authorized by baseline release.
+
+## 1.0.1 — 2026-12-19 — Repository Bootstrap governance checkpoint
+
+**Approval:** Q126 authorizes consolidation of Q99–125 and the described planning/governance documentation, including the draft Project Instructions. Q119 approved the independently reviewed Task Requirements Candidate 0.2.0. Implementation Approval, repository creation, publication/integration, authority transition and task closure remain separately pending.
+
+| Change | Description | Reference |
+| --- | --- | --- |
+| Administrative governance | Record DEC-126–131 (separate pre-Phase 2 bootstrap, manual reference task, provisional persistent task document, critical sparring partner, Always Open Source/public HVboom/AIDevEnv, MIT and confirmed attribution). Correct the former private proposal in current README and Master Requirements; DEC-026 and all historical entries remain intact. Space remains authoritative. | Q99–102; Q106/109/121; Q126; TR-003 |
+| Task and review traceability | Consolidate creation/registration of the task document and the separate independent requirements review (Q112/Q118), accepted dispositions Q113–117, verified focused re-review and Requirements Approval Q119. Task Document 0.3.0 records decisions Q120–125, C plan, preliminary manifest, access limitations and handover; scope and acceptance criteria unchanged. | AIDevEnv-TASK-001; TR-003–006 |
+| Navigation and draft instructions | Update README/PROFILE to 1.0.1 and Inventory to 1.0.3, register AIDevEnv_ChatGPT_Project_Instructions.md 0.1.0 (draft for GitHub authority transition; not active), plan Phase 2 Starter Prompt and Documentation Rules updates during the controlled transition. | Q124/126 |
+| Baseline and issue preservation | Advance four core working document versions to 1.0.1, without changing any of the 150 requirement definitions/classifications or 92 approved acceptance scenarios. Preserve all original decisions, issues, approval statuses and historical Space revisions; 24 issues open, two closed. Record deterministic-first and configurable language discussion points for Phase 2 only. | DEC-125; Q117/125/126; OI-002/013/014/020; COST-12 |
+
+The approved Requirements Baseline remains 1.0.0. The original Phase 1 completion summary, historical judge materials, requirements review, Phase 2 starter, Documentation Rules and parked HVMcpServer checkpoint are not modified by this checkpoint. The planned initial public edition v1.0.0-public will have its approved adaptations/exclusion recorded collectively with source provenance, not represented as an exact copy of the original baseline. No Git repository, release, tag, publication, implementation, infrastructure change or authority switch is authorized by this checkpoint.
+
+## 1.0.2 — 2026-12-19 — proposed initial public edition (v1.0.0-public)
+
+**Scope and status:** Q125–130 authorize governance consolidation, task implementation/private preparation, empty repository creation and a private Git review candidate; not public-content publication, integration or authority transition. This is the single consolidated public-edition adaptations entry for Q105/Q108/Q110. Requirements Baseline 1.0.0 remains approved (DEC-125); this adapted edition must not be represented as an exact historical Space copy. Original Space revisions remain intact.
+
+| Change | Description | Reference |
+| --- | --- | --- |
+| Public baseline and governance | Preserve all 150 requirement rows, 92 acceptance scenario rows, 125 original decisions (plus DEC-126–131) and 26 issue IDs/statuses, rationale and historic log entries. Four core candidate versions synchronized at 1.0.2; current README/PROFILE, Inventory, Documentation Rules and Phase 2 Starter Prompt adapted to explicitly distinguish candidate, Space authority and future GitHub authority. Project Instructions remain draft/not active. No Phase 2 start. | Q105, Q126–130; DEC-125–131; TC-05–10 |
+| Public release | Historical Judge Report public copy 0.1.1 from original 0.1.0 / Space rev 0: omit 18 internal Space file identities (Q108), preserve substantive technical/project information and original source versions/revisions/evidence; label adapted copy. Other original historical review and release evidence retained unchanged. HVMcpServer checkpoint excluded, original retained in Space, current navigation links replaced by safe logical references (Q104). | TD-002/003/005; Q104/105/108 |
+| Artifact and version control | Include standard MIT LICENSE (Copyright (c) 2026 HVboom), maintain flat paths and 16 candidate files, task snapshot and independent requirements review, proposed future versioned Project Instructions; no private Git bundle or restricted artifacts in the public Git tree. Prepare one local root commit and lightweight candidate tag v1.0.0-public; precise Git commit, tree, bundle verification and review references live in the authoritative Space Task Document until approved publication and transition. | Q109–111/121–124/129–130; DEC-131; TC-03–07 |
+| Review and approval | Publication Manifest in Task Document §5.4 traces original Phase 1 Space revisions, refreshed source revisions, candidate versions and dispositions. This frozen candidate and metadata are subject to independent Implementation Review and explicit publication/integration approval before upload. The effective authority transition and post-transition recovery are separate. Subsequent checkpoint deltas will record actual approvals, publication evidence, review report, transition and closure. | TR-001–005; TC-04–12 |
+
+No repository contents, commit or tag have been publicly uploaded at candidate freeze. No new platform requirements or architecture decisions. After review, the exact Git commit/tag may be published only under explicit applicable approval; further changes require renewed review/approval.
