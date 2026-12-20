@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-20 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 Block 1 checkpoint; issue statuses unchanged |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 Block 2 accepted; controlled integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -194,7 +194,7 @@ The separate Requirement Judge report is evidence for review, not an approved de
 
 ## 14. Final current issue disposition — baseline 1.0.0
 
-The following map is the current status and phase-routing authority; earlier section entries preserve the historical checkpoint descriptions and decisions. OI-017 and OI-022 are closed; all other issues are open for the indicated later phases. None blocks Phase 1 release; later phases retain their own gates and prerequisite checks.
+The following map is the current status and phase-routing authority; earlier section entries preserve the historical checkpoint descriptions and decisions. OI-017 and OI-022 closed in Phase 1; OI-021 logical boundary resolved under Q182 upon verified Block 2 checkpoint integration. All other issues remain open (23 open, three closed after integration). None blocks Phase 1 release; later phases retain their own gates and prerequisite checks.
 
 | ID | Current status | Phase 1 baseline-blocking | Intended phase | Current action / resolution | Decision references |
 | --- | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ The following map is the current status and phase-routing authority; earlier sec
 | OI-004 | Open | No | Phase 2 / 3; Phase 4 tests | Separate mandatory replaceability from desired multi-provider support; assess credentials/auth endpoint and provider data flows; current capabilities. | DEC-115/121/123 |
 | OI-005 | Open | No | Phase 2 / 3; Phase 4 tests | Applicable CHF 150/250 ceilings, pre-spend forecasts/commitments, lag, warnings and stop feasibility; reconcile actuals. | DEC-110/111 |
 | OI-006 | Open | No | Phase 2 / 3 | Workspace/task isolation, interruption/recovery and concurrency design. | DEC-116 |
-| OI-007 | Open | No | Phase 2 / 3; before setup | Verify current host isolation, contrasting staging controls; no production agents. | DEC-109/113/121 |
+| OI-007 | Open | No | Phase 3 / 4; before setup; Phase 2 Block 7 evidence interfaces | Logical environment and authorization boundary defined in Logical Architecture §3. Verify current-host isolation, indirect privileged paths, contrasting staging controls and no production agents. | DEC-109/113/121; DEC-143/144/149–150 |
 | OI-008 | Open | No | Infrastructure project; Phase 2 interface / Phase 3 assessment | Compare reproducible provisioning inputs, prerequisites, secrets exclusion and safe re-execution; separate project evidence. | DEC-114/118 |
 | OI-009 | Open | No | Infrastructure project; Phase 3 / 4 | Assess representative workload capacity, growth, cost and production non-interference. | DEC-118 |
 | OI-010 | Open | No | Infrastructure/application projects; Phase 2 interface, pre-cutover | Recovery independent of old host; 1–2 h excludes production application data; app backup/data integrity and separately approved cutover. | DEC-109/114 |
@@ -212,13 +212,13 @@ The following map is the current status and phase-routing authority; earlier sec
 | OI-012 | Open | No | Phase 2; Phase 4 tests | Safe stop on revocation/termination, stale/conflicting/already-integrated state, traceable lifecycle and renewed approval. | DEC-112/114/120 |
 | OI-013 | Open | No | Phase 2 | Scoped inherited/adapted roles, authoritative dependencies, handover contracts and controlled promotion of generalizable findings. | DEC-117 |
 | OI-014 | Open | No | Phase 2 | Decision metadata, actual timestamp precision, issue phase and blocking flag, documentation templates and project/shared scope. | DEC-117/122 |
-| OI-015 | Open | No | Phase 2 / 3; Phase 4 tests | Threat model, sensitive and stage-specific controls, purpose-bound auth endpoint, protected data and synthetic evidence. | DEC-113/123 |
+| OI-015 | Open | No | Phase 2 remaining blocks / 3; Phase 4 tests | Logical threat model and controls defined in Logical Architecture §3; finish context/task/agent contracts, assess technical controls and provider/auth flows, verify sensitive and stage-specific controls and synthetic evidence. | DEC-113/123; DEC-143–150 |
 | OI-016 | Open | No | Phase 3 conditional only | Parked HVMcpServer; evaluate relevance only if required/authorized. | DEC-105 |
 | OI-017 | Closed | No | Phase 1 closed | English documentation default with approved exceptions. | DEC-054 |
 | OI-018 | Open | No | Phase 4 | Select pilot scope/evidence, separate infrastructure project additional pilot; evaluation candidates not mandatory first pilots. | DEC-101/109 |
 | OI-019 | Open | No | Phase 2 / 3 | Application-owned information standards and cross-app evaluation Desired / Target. | DEC-092 |
 | OI-020 | Open | No | Phase 2; Phase 4 initial tests; Target when realized | Distinguish initial adaptive tasks from target reusable workflows; urgent onboarding scenario. | DEC-119/120/124 |
-| OI-021 | Open | No | Phase 2 | Future authorized administration with agent-free production boundary. | DEC-077/078 |
+| OI-021 | Closed (logical scope) | No | Phase 2 Block 2 — complete upon verified integration | Q181/Q182 define future authorized non-production administration while preventing direct and indirect production access; Logical Architecture §3.5. Technical assessment/validation under OI-007/015; no implementation. | DEC-077/078; DEC-149/150 |
 | OI-022 | Closed | No | Phase 1 closed | All requirements classified; independent findings accepted; explicit release approval DEC-125. | DEC-109–125 |
 | OI-023 | Open | No | Phase 2 | Desired / Target notification and cross-project overview design. | DEC-059/065–066 |
 | OI-024 | Open | No | Phase 2; Phase 4 tests | Proportionate independent review, approval gate, termination/revocation handling and evidence design. | DEC-112/120 |
@@ -227,10 +227,14 @@ The following map is the current status and phase-routing authority; earlier sec
 
 ## 15. Repository Bootstrap planning handoff (Q126)
 
-All existing issue IDs, statuses, phase assignments and baseline-blocking classifications remain unchanged (24 open, two closed). Bootstrap-specific risks and decisions are maintained in [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md), not duplicated here. DEC-126–131 record the approved project governance direction.
+At the bootstrap checkpoint all existing issue IDs, statuses, phase assignments and baseline-blocking classifications remained unchanged (24 open, two closed). Bootstrap-specific risks and decisions are maintained in [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md), not duplicated here. DEC-126–131 record the approved project governance direction.
 
 For OI-002 / OI-020 (Phase 2), consider the reference-task observation “AI for reasoning — deterministic tools for execution”: favor existing deterministic mechanisms where no AI reasoning is needed, evaluate reuse versus custom wrappers by quality, risk, effort, maintainability and cost (COST-12). This is a discussion point from Q120/Q125, not a selected architecture, new requirement, mandatory rule, or closing disposition. Evaluate configurable user/project language preferences under the existing context and documentation issues (OI-013/014; DEC-054; Q117). No project issue is added, closed or deferred.
 
 ## 16. Phase 2 — Block 1 architecture handoff
 
-Q161–164 establish high-level logical system, dependency, acceptance and production delivery boundaries (Logical Architecture §2, DEC-134–137). OI-001/025 continue in Block 3; OI-007/015 in Block 2; OI-012/024 in Block 4; OI-026 retains detailed interface, external specification transfer and evidence work in Block 7 and its previously assigned later phases. All current issue dispositions in §14 remain authoritative: 24 open, two closed; no issue added, closed, or reclassified by this discussion. Q165 retains one cross-phase Open Issue Log with stable IDs. Educational examples (Q167) are a future project-documentation opportunity, not an additional product requirement or open issue.
+Q161–164 establish high-level logical system, dependency, acceptance and production delivery boundaries (Logical Architecture §2, DEC-134–137). OI-001/025 continue in Block 3; OI-007/015 in Block 2; OI-012/024 in Block 4; OI-026 retains detailed interface, external specification transfer and evidence work in Block 7 and its previously assigned later phases. At Block 1 checkpoint 24 were open and two closed; no issue was added, closed or reclassified by that discussion. See §14 for the current disposition. Q165 retains one cross-phase Open Issue Log with stable IDs. Educational examples (Q167) are a future project-documentation opportunity, not an additional product requirement or open issue.
+
+## 17. Phase 2 — Block 2 architecture handoff
+
+Q174–181 and Q182 acceptance (DEC-143–150; Logical Architecture §3) establish logical authorization, staging roles and validation, classification, credentials, common threats, controlled fallback and future administration boundary. OI-021 logical question is resolved on verified integration of this checkpoint; no new issue. OI-007 and OI-015 remain open for actual isolation, enforcement and synthetic evidence; OI-004 provider/model and auth evaluation and OI-012/013 remaining contracts stay assigned. No implementation, actual production test, acceptance waiver or technology choice. Current status is in §14; earlier sections retain historical checkpoint context.

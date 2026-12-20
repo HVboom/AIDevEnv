@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-20 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 Block 1 governance checkpoint; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 Block 2 governance checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -819,7 +819,7 @@ The judge was instructed to use only verified authoritative /AIDevEnv documents 
 
 ## 9. Open Issue Log — separate document
 
-See [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md). All legacy entries OI-001–OI-018 are retained; Block 1 added OI-019–OI-022 and Block 2 added OI-023 and refined the planned treatment of OI-003, OI-006, OI-012, OI-018 and OI-020. Block 3 added OI-024 and refined OI-002, OI-004, OI-006, OI-012, OI-013 and OI-014. Block 4 added OI-025, refined OI-001, OI-012–015 and closed OI-017 on the approved English default. Block 5 refined OI-006, OI-012–013, OI-020 and OI-023–024; no issue was closed. Block 6 refined OI-012, OI-014–015, OI-020 and OI-024; no issue was closed. Block 7 refined OI-004, OI-007–008, OI-013, OI-015 and the related OI-021 administration boundary; no issue was closed. Block 8 refined OI-007–012 and OI-019; no issue was closed. Block 9 adds OI-026 and refines OI-005, OI-007–011, OI-013–014, OI-018, OI-020 and OI-022; no issue closed. Block 10 assigns OI-016 conditionally to Phase 3; OI-022 closes at release under DEC-125. Final finding dispositions/handoffs are in Open Issue Log §14; OI-017 remains closed and 24 issues remain open for later phases. Open issue status, requirement-phase blockers and later-phase handoffs are maintained there.
+See [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md). All legacy entries OI-001–OI-018 are retained; Block 1 added OI-019–OI-022 and Block 2 added OI-023 and refined the planned treatment of OI-003, OI-006, OI-012, OI-018 and OI-020. Block 3 added OI-024 and refined OI-002, OI-004, OI-006, OI-012, OI-013 and OI-014. Block 4 added OI-025, refined OI-001, OI-012–015 and closed OI-017 on the approved English default. Block 5 refined OI-006, OI-012–013, OI-020 and OI-023–024; no issue was closed. Block 6 refined OI-012, OI-014–015, OI-020 and OI-024; no issue was closed. Block 7 refined OI-004, OI-007–008, OI-013, OI-015 and the related OI-021 administration boundary; no issue was closed. Block 8 refined OI-007–012 and OI-019; no issue was closed. Block 9 adds OI-026 and refines OI-005, OI-007–011, OI-013–014, OI-018, OI-020 and OI-022; no issue closed. Block 10 assigns OI-016 conditionally to Phase 3; OI-022 closes at release under DEC-125. At baseline release OI-017 and OI-022 were closed and 24 issues remained open. Current open issue status, requirement-phase blockers, subsequent architecture dispositions and later-phase handoffs are maintained in Open Issue Log §14.
 
 ## 10. Decision Log — separate document
 
@@ -834,7 +834,7 @@ All ten blocks accepted; independent review of candidate 0.11.0 complete; findin
 The manual documentation migration and reference task [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) (DEC-126–131) closed under Q158 after verified exact integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 and unchanged baseline tag. Preserve historical records; no AIDevEnv platform implementation or infrastructure change.
 
 ### Phase 2 — Product-neutral logical architecture
-Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2 and accepted Block 1 (Q164). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 2 Security & Trust Boundaries is next after verified Block 1 checkpoint integration.
+Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2, accepted Block 1 (Q164; integration verified under Q168–169) and Block 2 (Q182). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 3 Project Context & Knowledge is next after verified Block 2 checkpoint integration. Approved requirements and acceptance scenarios remain unchanged.
 
 ### Phase 3 — Technology and economic assessment
 Research current official documentation and verify relevant feature availability, model access, licensing, cost limits, code-server support, orchestration and security properties. Compare at least three coherent setups:

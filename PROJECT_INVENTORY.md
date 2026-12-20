@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.10 |
+| Version | 1.0.11 |
 | Last Updated | 2026-12-20 |
-| Status | GitHub authoritative catalogue — Phase 2 Block 1 checkpoint |
+| Status | GitHub authoritative catalogue — Phase 2 Block 2 checkpoint |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -47,10 +47,21 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 
 **Excluded historical reference (not a file in this public collection):** HVMcpServer_Project_Checkpoint.md remains unchanged in the authorized Space location /AIDevEnv, Q104. It belongs to a separate parked project; do not reactivate or infer access. See the Task Document publication manifest. Private review bundles are temporary task evidence, never part of the public Git tree or an additional documentation authority.
 
-## 3. Potential inventory categories
+## 3. Repository maintenance tools
+
+Local reusable tools approved for inclusion under Q170–173/Q182; not AIDevEnv product implementation, platform-wide topology or authority to execute. Retrieve only for relevant maintenance tasks.
+
+| Artifact / Path | Purpose | Type | Scope | Owner | Authority / Usage |
+| --- | --- | --- | --- | --- | --- |
+| [scripts/README.md](scripts/README.md) | Script conventions, index and navigation | Tool governance | Local repository maintenance | Product Owner | Approved local conventions; no execution grant |
+| [scripts/git/publish_checkpoint.sh](scripts/git/publish_checkpoint.sh) | Reproduce approved patch/tree and publish/integrate via authorized Git | Deterministic tool | Local checkpoint transport | Product Owner | Exact approved manifest and explicit apply required |
+| [scripts/git/publish_checkpoint.md](scripts/git/publish_checkpoint.md) | Manifest contract, prerequisites, verification and recovery | Tool documentation | Local checkpoint transport | Product Owner | Companion tool documentation; limitations preserved |
+| [scripts/test/git/publish_checkpoint_test.sh](scripts/test/git/publish_checkpoint_test.sh) | Disposable local fixture verification | Tool tests | Local checkpoint transport | Product Owner | No live repository access; not product acceptance evidence |
+
+## 4. Potential inventory categories
 
 The current inventory covers existing artifacts only. Planned educational reference material (Q167) is Desired / Future Extension for project documentation, not a product requirement. Proposed path `examples/ai-interactions/` is non-authoritative, excluded from normal context retrieval, accessible only for explicitly authorized learning/analysis; no such folder or artifacts exist or are authorized for publication. See Documentation Rules §9. The separate infrastructure provisioning project is an additional planned pilot and external/shared dependency, not an existing artifact or repository. Its own authoritative documentation and transfer of referenced requirements are pending separate authorization (DEC-099–102, OI-026). AI-oriented PROFILE.md is distinct from the inventory; possible future dedicated profile files (e.g. .profile/) are an architecture option under OI-025. Possible future categories for review are repositories, agent definitions, prompts and templates, project dependencies, infrastructure and services, and quality/test artifacts. Inclusion of these categories and any machine-readable representation is subject to later requirements and architecture review. Do not create placeholder entries for artifacts that do not exist. The historical Judge report and Phase 1 completion artifacts are included at release (DEC-106–108, DEC-125).
 
-## 4. Maintenance
+## 5. Maintenance
 
 Update this inventory when an artifact is introduced, retired, renamed, moved or its purpose, scope, responsibility or authority changes. Do not duplicate per-document content, approval status or version numbers. Maintain references relative to the logical document collection and record material changes in the Change Log. Preserve historical context in the applicable log.

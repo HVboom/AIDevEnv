@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 1 checkpoint; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 2 checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -467,3 +467,9 @@ Q152/Q153 synchronization published and actual remote e05ca81a6a59add1be05efca25
 ## 1.0.7 — 2026-12-20 — Phase 2 Block 1 architecture checkpoint
 
 TASK-001 effective closure verified under Q158 at actual main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 with unchanged v1.0.0-public; PO explicitly invoked the approved Phase 2 starter. Q159–160 settle workshop order and modular central architecture document; Q161–163 settle project/dependency relationships, decentralized evidence/acceptance, and standard logical release handover; Q164 accepts Block 1 and authorizes private documentation preparation. Record DEC-132–137 and the initial Logical Architecture. Q165–166 approve phase-specific Decision Logs with continuous IDs, move the earlier log into decisions/ with navigation updates, retain one cross-phase Open Issue Log and defer further folders until needed (DEC-138). Q167 accepts educational interaction examples as Desired / Future Extension at project-documentation level (DEC-139); no material exported or published. Preserve all 150 requirements, 92 acceptance scenarios, 131 earlier decision rows, and §14 issue dispositions. Preserve independent review reports, approved instructions payload and historical task and release records byte-for-byte; historical relative links are resolved against their original pinned repository revision. No implementation, technology selection, infrastructure, subscription, new archive/example directory or Phase 3 authorization. Update living navigation, Documentation Rules and Phase 2 resume guidance; next Block 2 only after approved exact checkpoint integration. Public upload and main integration require separate traceable approvals and actual ref/content verification; record delivery with the next ordinary checkpoint if needed, not a verification-only commit.
+
+## 1.0.8 — 2026-12-20 — Phase 2 Block 2 architecture and tooling checkpoint
+
+Q168 authorized exact Block 1 publication/integration; connector write denied, verified unchanged remote before Q169 alternate authorized development Git transport. Actual main and phase2/block-01-system-context verified at df16221c99aab2b20a67a4b18f574eb34be8aa6c, expected tree 1306fa213b9571150a382f2237605fca3bf8f3c3 and unchanged baseline tag. Q170–173 agreed local deterministic script structure, language preference, parameters and documentation; include reusable publication helper, test and two documentation files only (DEC-140–142), preserve private transport manifests/patches outside public repository. The helper passed 18 disposable fixture cases and a verified real Block 1 transport; no product implementation or autonomous write-back proven.
+
+Q174–181 define logical authorization/enforcement and fallback, distinct staging validation and optional test environment, information classification, credential/identity separation, common threat model, and future administration boundaries. Q182 approves Block 2, OI-021 logical resolution and private candidate preparation. Record DEC-143–150 and Logical Architecture §3; OI-007/015 remain open and technical verification is still required. On verified integration: 23 open and three closed issues, preserve all 26 IDs and original historical records. All 150 approved requirements and 92 acceptance scenarios unchanged; tag v1.0.0-public unchanged. Update current navigation, Documentation Rules pointer, inventory/profile and resume guidance; Block 3 next only after separately authorized verified exact checkpoint integration. No product implementation, infrastructure change, purchase, final technology choice or Phase 3 authorization.

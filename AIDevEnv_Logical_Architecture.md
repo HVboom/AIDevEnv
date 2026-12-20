@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Last Updated | 2026-12-20 |
-| Status | Phase 2 working architecture — Block 1 accepted (Q164); later blocks open; controlled integration required |
+| Status | Phase 2 working architecture — Blocks 1–2 accepted (Q164, Q182); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -26,9 +26,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 
 | Block | Topic | Chapter | Status |
 | --- | --- | --- | --- |
-| 1 | System Context & Boundaries | §2 | Accepted Q164 |
-| 2 | Security & Trust Boundaries | §3 | Next |
-| 3 | Project Context & Knowledge | §4 | Open |
+| 1 | System Context & Boundaries | §2 | Integrated; Q164/Q168–169 |
+| 2 | Security & Trust Boundaries | §3 | Accepted Q182; integration required |
+| 3 | Project Context & Knowledge | §4 | Next after verified Block 2 integration |
 | 4 | Task Lifecycle & Governance | §5 | Open |
 | 5 | AI Orchestration | §6 | Open |
 | 6 | Developer Experience | §7 | Open |
@@ -77,7 +77,7 @@ flowchart TD
   DD --> PR
 ```
 
-Arrows represent logical interactions or exchanges, not credentials, unrestricted access, guaranteed connectivity or selected mechanisms. The production path is physically and logically protected according to SEC-09; no agent access or execution in production is authorized. Security enforcement, detailed data flows, identities and authorization contracts remain to be designed in Blocks 2 and 4.
+Arrows represent logical interactions or exchanges, not credentials, unrestricted access, guaranteed connectivity or selected mechanisms. The production path is physically and logically protected according to SEC-09; no agent access or execution in production is authorized. See §3 for logical trust controls and information flows, §5 for the remaining detailed task/authorization contracts.
 
 ### 2.2 Actor and responsibility boundaries
 
@@ -127,7 +127,85 @@ Block 1 settles the high-level boundaries only; all unresolved project issues re
 
 ## 3. Security & Trust Boundaries
 
-Reserved for Block 2; no design decision recorded here yet.
+### 3.1 Authorization and enforcement (Q174, Q180)
+
+AIDevEnv coordinates a common logical authorization decision covering the authorized role, task, project, environment and permitted operation. Actual enforcement occurs independently at each resource or execution boundary; policy decisions, granted capabilities and actual effects are distinct. The applicable approved policies and human authorization constrain the decision; a model, context document, dependency, output, quality override or tool capability cannot enlarge it. Routine operations within scope may proceed autonomously; sensitive, destructive, privilege-expanding or otherwise unauthorized operations require applicable explicit authorization. Unknown or conflicting policy, identity, scope or evidence does not grant permission. No particular central service, policy engine or custom implementation is implied.
+
+```mermaid
+flowchart TD
+  PO["Product Owner / approved policies"] --> AZ["Logical authorization decision"]
+  TASK["Verified task, role, project, environment, operation"] --> AZ
+  AZ --> AG["AI orchestration / agents"]
+  AG --> GUARD["Independent enforcement at resource boundary"]
+  AZ -->|"Applicable authorization"| GUARD
+  GUARD -->|"Authorized operation only"| DEV["Development / optional test"]
+  GUARD -->|"Distinct staging context and policy"| ST["Staging"]
+  GUARD --> EXT["Scoped repository / dependency / external service access"]
+  GUARD --> AUTH["Controlled credential mechanism"]
+  AG --> H["Approved release handover"]
+  H --> HUMAN["Separate human authorization and initiation"]
+  HUMAN --> DET["Project-owned deterministic production procedure"]
+  DET --> PROD["Production — agent-free"]
+```
+
+The arrows express responsibilities and permitted logical interactions, not connectivity or privileges. No AI access to the production trust boundary (including via a shared host or indirect execution path). If an AI operation cannot be independently constrained or its required data flows cannot be protected, block that operation. A separately authorized controlled human or deterministic alternative may fulfill the operation only if all applicable controls remain effective; verify the actual result. Do not mark unmet mandatory outcomes passed, replace enforcement with prompt promises, or use the alternative to widen access. See §5 for scoped grant lifetime, revocation, interruption, approval and handover contracts.
+
+### 3.2 Environment roles and release validation (Q175, Q177)
+
+| Logical environment | Responsibility | AI / authorization boundary |
+| --- | --- | --- |
+| Development | Development, functional tests, review, prepare release and deployment procedures | Scoped agent work and routine automation under approved task context |
+| Optional dedicated test | Additional test needs when development is insufficient | Separate applicable non-production scope and data policy; no mandatory initial additional environment |
+| Staging | Rehearse production-like installation, migration and deployment; validate installation using synthetic/non-production inputs | Distinct task and authorization context; default project practice is deterministic deployment and validation, with AI assistance for preparation or validation when deterministic checks are insufficient. Prefer AI assistance outside the environment; explicitly permitted staging-specific operations remain configurable (SCM-07), never inferred from development or integration approval |
+| Production | Operate the released product through approved deterministic execution and authorized humans | Agent-free; separate human approval and initiation initially; production data and secrets never become AI inputs; §2.5 |
+
+Functional tests belong in development or, if warranted, a dedicated test environment. Staging checks focus on successful deployment/installation and production-path rehearsal, not an additional ordinary development environment. Prefer reliable reproducible script-based validation when available; use scoped AI-assisted validation as a complement when deterministic checks are unavailable or insufficient, only with permitted non-production data and explicit staging authorization for activities inside staging. The default is not a universal ban on authorized staging operations: contrasting configurable policies and denial of unauthorized sensitive operations remain required (DEC-113). Staging evidence supports but cannot grant production approval. Retain the approved release/revision, procedure reference and permitted validation evidence for §2.5 handover. No hosting topology or initial extra environment selected.
+
+### 3.3 Information classification and credentials (Q176, Q178)
+
+Use risk-proportionate information classification based on origin, category, sensitivity, project policy and task context. More granular classification is appropriate when risk requires it; no universal per-file or per-field catalog is implied.
+
+| Information flow | Logical permission boundary |
+| --- | --- |
+| Ordinary open-source code, non-sensitive test information | Allowed only for approved task, project and provider/model policy |
+| Protected project information | Only within applicable explicitly permitted processing and disclosure boundaries; otherwise deny |
+| Unknown classification | Hold the affected transfer or action pending clarification |
+| Production data, credentials and other secrets | Prohibited as AI inputs in any environment; secret values excluded from prompts, handovers, logs and persistent development artifacts |
+| Purpose-bound provider-owned authentication credential | Narrow exception only through controlled authentication to the intended provider authentication endpoint (SEC-10/12; DEC-123); never model input, never application/production secrets or unrelated endpoints |
+
+A functional authorization is not knowledge of credentials. Separate the scoped task authorization, technical identity executing the operation and controlled credential mechanism. Reuse appropriately purpose- and environment-bound technical identities where effective; temporary credentials are preferred where justified and supported, not necessarily a new identity for every task. Revocation of task authorization must be effective independently of identity/credential lifetime. Controlled credential renewal, revocation and recovery remain required; do not embed credentials in task/project artifacts. Evaluate actual enforcement and provider-specific flows in Phase 3, and validate with synthetic markers in Phase 4 (AC-66–68). Do not claim that any current provider or tool implements these protections.
+
+### 3.4 Threat model and response (Q179)
+
+Common AIDevEnv threats and logical controls are described here; project owners supplement them with project-specific risk analysis and controls where justified (including security-sensitive applications). The model is an initial logical assessment, not demonstrated technical effectiveness or a comprehensive project-specific threat inventory.
+
+| Threat / affected boundary | Logical control and evidence focus |
+| --- | --- |
+| Unauthorized action, excessive privileges, stale/revoked task authorization | Independently enforce scope, current authority and sensitive-operation gates; deny unauthorized or revoked operations |
+| Untrusted instructions in context, dependency or tool output | Verified authority and scoped retrieval; untrusted content cannot change policy or permissions |
+| Exposure of protected data, credentials or authentication misrouting | Classification and controlled data/credential path; synthetic negative tests and recovery/renewal evidence |
+| Cross-project or cross-environment access, indirect production execution | Explicit dependencies and separate environment identities/execution paths; negative tests including shared-host privileged paths |
+| Bypassed review/integration gates, stale or manipulated revisions/dependencies | Verify exact approved refs, scope, review and approval evidence; stop on mismatches |
+| Suspected violation or ambiguous effect | Stop affected activities, record safe evidence, notify appropriate owner, assess alternatives and recommend; only authorized protective or remediation actions |
+
+Existing task, approval, change and incident traceability supports response; no dedicated initial security audit, comprehensive command/file-access logging or incident platform is implied (DEC-083/084). Phase 3 assesses concrete mechanisms and risks; Phase 4 defines tests using synthetic/non-production inputs. §4 handles trust of contextual information, §5 task revocation and interruption, §6 agent responsibilities, §7 notification, §8 infrastructure ownership and recovery. Quality risk acceptance cannot override security constraints.
+
+### 3.5 Future administration boundary (Q181)
+
+SCOPE-02 is Mandatory / Target, not an initial implementation deliverable. Future authorized AI-assisted administrative execution in non-production is permitted only where effective scoping prevents indirect or direct production access or execution, including privileged shared-host operations that could affect production. If isolation or privilege boundaries cannot guarantee this, no AI access to those operations; prepare/review eligible non-sensitive instructions outside the production boundary and use separately authorized humans or deterministic processes. Production remains agent-free, with no protected production data sent to AI. Optional / Future Extension SCM-18 remains distinct from SCOPE-02 and requires separate selection and approval. No administration capability, host change, live production validation or implementation is authorized by this design.
+
+### 3.6 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Common authorization, enforcement and controlled fallback | DEC-143, DEC-148 / Q174, Q180 | SEC-02–04/06/08/13–15; DX-09/11; AC-10/65/69–71 | OI-007/015; task contracts §5; Phase 3/4 |
+| Environment roles and staging validation | DEC-144 / Q175, Q177 | SCM-07; INF-05–06; SEC-01/04/09/13; AC-10/15/65/69 | OI-007/015; compare configurations, verify isolation before setup; Phase 3/4 |
+| Classified data and controlled technical identities | DEC-145–146 / Q176, Q178 | SEC-05/07/10–12; AC-66–68 | OI-004/013/015; provider/auth mechanisms and synthetic evidence |
+| Common threat model and project-specific risk controls | DEC-147 / Q179 | SEC-01–15; AC-65–71 | OI-015; §§4–8, Phase 3/4 |
+| Future administrative scope | DEC-149 / Q181 | SCOPE-02; SEC-03/08/09/13; SCM-18; AC-65/72 if applicable | OI-021 logical question resolved on Q182 checkpoint integration; technical verification under OI-007/015, no implementation |
+| Block 2 acceptance | DEC-150 / Q182 | SEC-01–15; approved Baseline 1.0.0 unchanged | Technical feasibility and acceptance evidence not demonstrated; see Open Issue Log §14 |
+
+The common and external/shared evidence ownership established in §2.4 applies. Isolation prerequisites remain due before Milestone 1 setup; new-host isolation and remaining outcomes are due at Milestone 2. No baseline requirement or acceptance scenario is waived. The use of a deterministic repository maintenance helper (DEC-142) is a local workshop practice, not evidence of the implemented logical architecture or tool choice for the product.
 
 ## 4. Project Context & Knowledge
 

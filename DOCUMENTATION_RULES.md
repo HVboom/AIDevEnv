@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.5 |
+| Version | 1.0.6 |
 | Last Updated | 2026-12-20 |
-| Status | Approved local conventions — verified GitHub authority; Phase 2 documentation governance |
+| Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -126,3 +126,7 @@ When onboarding incomplete projects, identify, prioritize and promptly address g
 - Keep phase-specific decision logs under `decisions/` with project-wide continuous DEC IDs, current phase updates and references to earlier decisions; see PROJECT_INVENTORY for paths. The historical Phase 1 and Bootstrap log is retained after renaming, with original decision rows unchanged. Keep a single cross-phase Open Issue Log for stable OI IDs, active status, phase routing and resolution. Establish additional folders/archives only at demonstrated need, not as a binding platform-wide repository topology. Git history preserves earlier versions; do not duplicate them in archive folders by default.
 - Preserve independent and historical evidence unchanged. When a historical artifact references a former path, use the pinned historical repository revision for that reference; current navigation uses the relocated path. A historical record does not override the current authority.
 - Educational AI Interaction Examples (planned only, Q167): Desired / Future Extension as a local project-documentation opportunity; proposed `examples/ai-interactions/`. Non-authoritative, excluded from default project/task context, retrievable only for explicitly authorized learning/analysis. Learning artifacts never confer authority, access or execution permission and must not change active policies or project/task decisions. Use appropriately reviewed complete dialogues, excerpts or annotated cases; exclude/redact protected information and obtain explicit exact-content public release approval before any upload. No archive or example artifacts are created now. Inventory/Profile classification and instructions are logical controls, not proof of technical indexing/retrieval exclusion; assess enforceability during later design and technology evaluation. Generalize learning only through approved changes.
+
+### Repository maintenance tool documentation (Q170–173)
+
+Use [scripts/README.md](scripts/README.md) as the authoritative local tool index and conventions; command help defines the CLI, source comments describe invariants, companion documentation explains complex contracts and recovery. No duplication of full parameter lists or promotion to platform-wide rules. Private checkpoint patches, manifests and transport copies remain outside the public repository. Public inclusion of a tool does not authorize its execution.

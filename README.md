@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.8 |
+| Version | 1.0.9 |
 | Last Updated | 2026-12-20 |
-| Status | GitHub authoritative — Phase 1 complete; TASK-001 closed; Phase 2 Block 1 accepted |
+| Status | GitHub authoritative — Phase 1 complete; TASK-001 closed; Phase 2 Block 2 accepted |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -26,7 +26,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 ## 3. Project Status
 
-Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority and Q155 independent recovery accepted. Repository Bootstrap closed under Q158 upon verified final integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). The Product Owner explicitly initiated Phase 2; Block 1 System Context & Boundaries is accepted (Q164). Continue with Block 2 Security & Trust Boundaries after approved exact checkpoint integration. See [Logical Architecture](AIDevEnv_Logical_Architecture.md) for current scope and block status, and the [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for the recorded choices. No implementation or later phase authorization.
+Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority and Q155 independent recovery accepted. Repository Bootstrap closed under Q158 upon verified final integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). The Product Owner explicitly initiated Phase 2; Block 1 System Context & Boundaries was integrated and verified (Q164, Q168–169). Block 2 Security & Trust Boundaries is accepted (Q182). Continue with Block 3 Project Context & Knowledge after approved exact Block 2 checkpoint integration. See [Logical Architecture](AIDevEnv_Logical_Architecture.md) for current scope and block status, and the [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for the recorded choices. No implementation or later phase authorization.
 
 ## 4. Getting Started
 
@@ -41,7 +41,7 @@ The ChatGPT project remains the workshop environment. The authority transition u
 
 ## 5. Project Documentation
 
-The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifacts and their purpose. The core requirements, decision, issue and change documents are linked from that inventory. Phase-specific decision records now reside in `decisions/` (continuous DEC IDs); one cross-phase Open Issue Log remains active. Historical original reports retain their prior relative links: consult the pinned pre-move revision when following those links. [PROFILE.md](PROFILE.md) is a compact AI-oriented knowledge map, distinct from Product and User Documentation. Living Product Documentation and User Documentation are distinct future deliverables; this README and the approved Requirements Baseline do not replace them.
+The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifacts and their purpose. The core requirements, decision, issue and change documents are linked from that inventory. [Repository maintenance scripts](scripts/README.md) are local reusable tools, not product implementation or execution authorization. Phase-specific decision records now reside in `decisions/` (continuous DEC IDs); one cross-phase Open Issue Log remains active. Historical original reports retain their prior relative links: consult the pinned pre-move revision when following those links. [PROFILE.md](PROFILE.md) is a compact AI-oriented knowledge map, distinct from Product and User Documentation. Living Product Documentation and User Documentation are distinct future deliverables; this README and the approved Requirements Baseline do not replace them.
 
 ## 6. Working Principles
 
