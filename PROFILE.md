@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.5 |
+| Version | 1.0.6 |
 | Last Updated | 2026-12-20 |
-| Status | Conditional authority transition profile — approved Baseline 1.0.0; task ongoing |
+| Status | GitHub authority profile — approved Baseline 1.0.0; task ongoing |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -16,12 +16,12 @@
 | --- | --- |
 | Type | Personal AI-assisted development environment; requirements engineering complete; separate Repository Bootstrap before logical architecture |
 | Project context | Logical root; flat initial public import layout approved Q122/TD-012; final platform repository topology undecided |
-| Authoritative working docs | Space until explicit approved and verified effective transition; thereafter canonical GitHub main only. See Task Document §7.4, §10 and Documentation Rules §2, §5 |
+| Authoritative working docs | Verified current GitHub main (Q149 effective transition); Space historical only. Task Document §7.4, §8, §10; Documentation Rules |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 Work Package E; pre-transition recovery accepted Q144, transition and active instructions verification gated; Phase 2 not started |
-| Authorization | Task Document §7.4 / §8: Q143 recovery completed; Q144 dispositions accepted; Q145 existing Git path; Q146 private preparation. Verify separate publication, integration and authority approval and actual remote content before effective transition. No Phase 2 or implementation authorization |
+| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 Work Package E, authority verified Q149; instructions 0.3.0 Q150; post-transition synchronization/recovery and closure pending; Phase 2 not started |
+| Authorization | Task Document §7.4 / §8: Q149 effective; Q145 authorized manual Git path; Q150 compact settings approved; Q151 private synchronization preparation. Verify actual release/integration record and main before independent recovery. No Phase 2 or implementation authorization |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
-| Source repository | https://github.com/HVboom/AIDevEnv public; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; main subject to verified effective transition rule |
+| Source repository | https://github.com/HVboom/AIDevEnv public and authoritative; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; verify current main |
 | Profile form | Reference PROFILE.md; possible future .profile/ directory (OI-025); no chosen schema |
 
 ## 2. Capability and responsibility map
@@ -69,10 +69,10 @@ Hierarchy != dependency != required access scope != task authorization. See CTX-
 | Candidate review evidence | [AIDevEnv_Requirement_Judge_Report.md](AIDevEnv_Requirement_Judge_Report.md); dispositions DEC-109–124 |
 | Release and Phase 2 handoff | [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md); [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) |
 | Repository Bootstrap task / approvals / evidence | [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md); [independent requirements review](AIDevEnv_TASK_001_Requirements_Review.md); [independent implementation review](AIDevEnv_TASK_001_Implementation_Review.md) |
-| Draft future ChatGPT instructions | [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md); not active before approved transition |
+| ChatGPT Project Instructions | [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md); 0.3.0 approved; current-context delivery observed, independent fresh-session recovery pending |
 | Parked context only when relevant | HVMcpServer Project Checkpoint — separate project, retained unchanged in Space, excluded from public edition (Q104); no access grant or reactivation |
 
-Context selection: mandatory policies + relevant requirements, decisions, issue records, task and source references. Expand only as needed and authorized. Prefer section/stable-ID retrieval over full document duplication. Resolve and verify actual current authority before retrieving current artifact revisions; at this candidate checkpoint Space remains authoritative, GitHub is candidate only. After the verified authorized transition use the canonical GitHub repository, current ref/commit and paths. The approved Requirements Baseline remains 1.0.0; v1.0.0-public will identify the adapted public import only once published and verified.
+Context selection: mandatory policies + relevant requirements, decisions, issue records, task and source references. Expand only as needed and authorized. Prefer section/stable-ID retrieval over full document duplication. Resolve and verify current GitHub ref/commit; Space historical only after Q149. v1.0.0-public identifies the verified adapted public baseline, not current main.
 
 ## 5. Source, interface, test and knowledge gaps
 

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.4 |
+| Version | 1.0.5 |
 | Last Updated | 2026-12-20 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — authority transition governance checkpoint; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — post-transition governance checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -52,9 +52,9 @@ Phase 1 is organized into the following confirmed workshop blocks:
 
 Questions are numbered continuously across blocks. After each block, summarize requirements, decisions and open issues, obtain product owner approval, and update the four core versioned working documents and any affected supporting artifacts. No baseline is approved until independent requirements review findings have been assessed, Phase 1 blockers resolved and the complete baseline explicitly released by the product owner.
 
-The ChatGPT project is the workshop environment. The authority transition takes effect only when the Product Owner has explicitly approved publication, integration and authority transition (see Task Document §7.4), the exact approved transition checkpoint is integrated into main, and its actual remote refs, content, access and governance have been verified. Until then ChatGPT Space /AIDevEnv remains authoritative. After effective transition the canonical working documentation is https://github.com/HVboom/AIDevEnv on verified main; Space is historical (including retained original revisions and separately authorized restricted evidence), not a parallel authority. Verify actual transition status before acting; stop on uncertainty. Follow Documentation Rules for verified context initialization, revisions and controlled write-back.
+The ChatGPT project is the workshop environment. The authority transition under Q149 was verified on 2026-12-20 at commit a07f411a083b1f839f5fc9533bc0f6f8810d8b0c. The single current authority is https://github.com/HVboom/AIDevEnv on verified governing main. ChatGPT Space /AIDevEnv is historical only; preserve historical revisions and separately authorized restricted evidence. Verify current ref/commit, artifact revisions and approvals before acting; stop on uncertainty, never fall back to Space as current authority. Follow Documentation Rules for verified context and controlled write-back.
 
-The approved adapted public baseline import is verified in GitHub (v1.0.0-public); subsequent pre-transition checkpoint verified, independent context recovery accepted Q144. The conditional transition checkpoint changes governance only, not approved requirements. Consult the continuing Task Document for current approval and verification status.
+The adapted public baseline import v1.0.0-public is verified and preserved. The effective authority transition Q149 and compact instructions Q150 change governance only, not approved requirements. Consult the continuing Task Document for current evidence and remaining closure gates.
 
 AIDevEnv also serves as its own initial reference project for documentation and project knowledge management. During Phase 1, use the approved project-specific conventions in [DOCUMENTATION_RULES.md](DOCUMENTATION_RULES.md). Block 4 confirmed cross-project mandatory documentation minimums and overridable defaults; apply the local working conventions without treating their detailed schemas and implementation mechanisms as final platform architecture (OI-014). Machine-readable inventory and profile contracts remain open for subsequent assessment (OI-013, OI-025). The parked HVMcpServer checkpoint is a reference from a separate project and is preserved unchanged.
 
