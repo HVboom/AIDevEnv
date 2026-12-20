@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Workshop Starter Prompt |
-| Version | 1.0.1 |
-| Last Updated | 2026-12-19 |
-| Status | Updated handover candidate — not activated; bootstrap closure and explicit Phase 2 initiation required |
+| Version | 1.0.2 |
+| Last Updated | 2026-12-20 |
+| Status | Updated conditional Phase 2 handoff — not activated; verified bootstrap closure and explicit initiation required |
 | Owner | Majo (Product Owner) |
 | Purpose | Initialize the product-neutral logical architecture workshop in a new project chat |
 
@@ -16,7 +16,7 @@ Act as experienced Software Architect, AI Engineering Expert, Requirements Engin
 
 ## 2. Initialize authoritative context (read-only)
 
-1. Resolve the canonical GitHub repository https://github.com/HVboom/AIDevEnv, verify the effective authority transition and task closure, actual current governing ref/commit, and that the updated Project Instructions are active. Retrieve README.md, PROJECT_INVENTORY.md and PROFILE.md; verify identities, current revisions, statuses and authority. Verify v1.0.0-public identifies the adapted public edition of the approved baseline, not the exact historical Space bytes or the current working ref. No prior-chat fallback; if GitHub authority has not been established, stop rather than start Phase 2.
+1. Resolve the canonical GitHub repository https://github.com/HVboom/AIDevEnv, verify the effective authority transition and task closure, actual current governing ref/commit, and that the updated Project Instructions are active. Retrieve README.md, PROJECT_INVENTORY.md and PROFILE.md; verify identities, current revisions, statuses and authority. Check the current Task Document for the accepted pre-transition review, actual transition verification, applied instructions, post-transition recovery and explicit closure. Verify v1.0.0-public identifies the adapted public edition of the approved baseline, not the exact historical Space bytes or the current working ref. No prior-chat fallback; if GitHub authority has not been established, stop rather than start Phase 2.
 2. Read relevant Master Requirements sections, Decision Log, Open Issue Log (especially current §14), DOCUMENTATION_RULES.md and AIDevEnv_Phase1_Completion_Summary.md. Select relevant sections using PROFILE. Review Change Log and historical judge report only as needed to understand approved changes, not as authority overriding accepted decisions. The HVMcpServer checkpoint remains in historical Space context and is excluded from the public repository; retrieve only if separately authorized and justified, parked conditional Phase 3 assessment.
 3. Verify current baseline, identities/revisions and consistency. If missing or conflicting, stop affected work and request clarification; no outdated fallback. Report checkpoint, open issues by phase and authorization boundaries.
 4. Present interpretation of logical architecture scope, key constraints and initial proposed workshop order. Ask numbered questions continuing at the next unused question number after the verified Repository Bootstrap closure, using the Task Document and Decision Log; do not reset or assume a fixed number. Wait for explicit confirmation that answers are complete before analysis.

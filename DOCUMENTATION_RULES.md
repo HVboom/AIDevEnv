@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.2 |
+| Version | 1.0.3 |
 | Last Updated | 2026-12-20 |
-| Status | Original approved conventions plus conditional repository-transition adaptations; initial public import verified, Space remains authoritative |
+| Status | Approved local conventions with conditional verified authority transition rule |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -25,7 +25,7 @@ The terms **must**, **should** and **may** distinguish required local convention
 | Structure | Use a descriptive title, a standard metadata header, meaningful numbered sections where useful, and the document-specific content defined below. |
 | Naming | Retain established names and stable identifiers. Use clear, consistent names for new artifacts; widely recognized entry points such as README.md are acceptable. Detailed repository organization remains open. |
 | Versioning | Record document version and last-updated date. Keep previous saved revisions; increment versions for approved working checkpoints and record material changes. A working checkpoint is not a released requirements baseline. |
-| Authoritative working location | ChatGPT Space /AIDevEnv remains authoritative until successful approved publication, verification of content/access/governance, independent pre-transition recovery and explicit effective authority transition. Thereafter current working documentation is authoritative in https://github.com/HVboom/AIDevEnv; Space retains historical revisions and separately authorized restricted evidence. The ChatGPT Project remains the workshop. Verify current authoritative location, document identity/revision, applicable Git ref/commit/path and approval status. Candidate snapshots and prior chats are not authorities. |
+| Authoritative working location | The authority transition takes effect only when the Product Owner has explicitly approved publication, integration and authority transition (see Task Document §7.4), the exact approved transition checkpoint is integrated into main, and its actual remote refs, content, access and governance have been verified. Until then ChatGPT Space /AIDevEnv remains authoritative. After effective transition the canonical working documentation is https://github.com/HVboom/AIDevEnv on verified main; Space is historical (including retained original revisions and separately authorized restricted evidence), not a parallel authority. Verify actual transition status before acting; stop on uncertainty. The ChatGPT Project remains the workshop environment. |
 | References | Use stable requirement, decision and issue IDs and relative file links where available. Do not infer authorization from a link or dependency. |
 | Approval | Label each document's applicability and approval status explicitly. Distinguish a draft, an approved working decision or convention, a verified result, and an approved baseline. |
 | Consistency and redundancy | Give each kind of information a clear authoritative source. Use references or brief orientation summaries rather than duplicating detailed specifications, versions or log history. Correct inconsistencies through explicit review. |

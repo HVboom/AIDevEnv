@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.6 |
+| Version | 1.0.7 |
 | Last Updated | 2026-12-20 |
-| Status | Pre-transition public catalogue candidate — not a declaration of GitHub authority |
+| Status | Conditional authority transition catalogue — governing location per Task Document |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -33,10 +33,10 @@ The inventory remains a Markdown catalogue (DEC-028); this candidate includes th
 | [AIDevEnv_Requirement_Judge_Report.md](AIDevEnv_Requirement_Judge_Report.md) | Independent source-only candidate review, findings and evidence | Historical review report | Phase 1 candidate 0.11.0 | Product Owner | Historical independent evidence; adapted public copy removes only internal Space file identities; original unchanged in Space; resolve dispositions through Decision Log |
 | [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md) | Phase 1 outcomes, release, findings disposition and handover | Completion summary | Phase 1 | Product Owner | Derived release/handoff summary; requirements/decisions remain authoritative in their own documents |
 | [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) | Context initialization and logical architecture workshop instructions | Workshop starter prompt | Phase 2 | Product Owner | Updated conditional handoff candidate; activate only after verified bootstrap closure and explicit Phase 2 initiative; no technology/implementation authorization |
-| [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) | Persistent task definition, progress, task decisions, approvals, evidence and handover for the Repository Bootstrap reference task | Provisional Task Document | AIDevEnv-TASK-001 | Product Owner | Pre-transition checkpoint snapshot derived from the continuing authoritative Space task record; current record moves to GitHub only after verified explicit transition; provisional, not a platform-wide standard |
+| [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) | Persistent task definition, progress, task decisions, approvals, evidence and handover for the Repository Bootstrap reference task | Provisional Task Document | AIDevEnv-TASK-001 | Product Owner | Continuing task record including independent context recovery report and dispositions; authority follows the approved and verified effective transition rule; provisional, not a platform-wide standard |
 | [AIDevEnv_TASK_001_Requirements_Review.md](AIDevEnv_TASK_001_Requirements_Review.md) | Independent task requirements review and authorized follow-up evidence | Independent Task Review Report | AIDevEnv-TASK-001 | Product Owner | Independent review evidence and handover; not requirements approval or execution authorization; preserve the original assessment and trace dispositions in the Task Document |
 | [AIDevEnv_TASK_001_Implementation_Review.md](AIDevEnv_TASK_001_Implementation_Review.md) | Independent implementation review of initial exact candidate; findings, evidence and recommendation | Independent Implementation Review Report | AIDevEnv-TASK-001 | Product Owner | Original independent report, not approval or access grant; dispositions and actual execution in continuing Task Document |
-| [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md) | Versioned future ChatGPT project instructions for reproducible context initialization, controlled repository write-back and critical sparring | Governance / Project Instructions | AIDevEnv | Product Owner | Draft for the approved authority transition; not active project settings, not execution authorization or a platform-wide template |
+| [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md) | Versioned ChatGPT project instructions for the verified transition for reproducible context initialization, controlled repository write-back and critical sparring | Governance / Project Instructions | AIDevEnv | Product Owner | Draft for the approved authority transition; not active project settings, not execution authorization or a platform-wide template |
 
 **Private review transport:** Temporary Git bundles are retained in the authorized Space context; they are not part of this public tree or ongoing authoritative documentation. See Task Document for evidence and disposition.
 

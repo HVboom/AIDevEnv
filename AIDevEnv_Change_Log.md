@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.3 |
+| Version | 1.0.4 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; pre-transition governance checkpoint candidate; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; conditional authority transition checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -451,3 +451,7 @@ No repository contents, commit or tag have been publicly uploaded at candidate f
 
 The initial public tag identifies the original adapted import. This working checkpoint is a separate descendant, not a replacement baseline. Historical Space revisions remain preserved. No private bundle is published.
 
+
+## 1.0.4 — 2026-12-20 — Authority Transition Checkpoint (conditional)
+
+Q143 authorized independent pre-transition context recovery; Q144 accepted PASS WITH LIMITATIONS and CR-01–04 dispositions; Q145 accepted existing authorized Git write-back for the manual reference task; Q146 authorized persistence of the review in the continuing Task Document and private transition preparation only. The effective transition requires separate explicit publication, integration and authority approval plus verification of actual remote main, content, access and governance. See Task Document §7.4, §8 and §10. After successful transition GitHub main alone is current authority; Space retains all historical revisions and separately authorized restricted evidence. Apply and verify Project Instructions and perform post-transition recovery before task closure. Phase 2 requires explicit initiation after closure. No requirement, project decision or issue status change; v1.0.0-public remains unchanged.

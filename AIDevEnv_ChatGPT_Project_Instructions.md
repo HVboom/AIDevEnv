@@ -4,13 +4,13 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / ChatGPT Project Instructions |
-| Version | 0.1.0 |
-| Last Updated | 2026-12-19 |
-| Status | Draft — proposed GitHub-authority instructions; not active |
+| Version | 0.2.0 |
+| Last Updated | 2026-12-20 |
+| Status | Conditional application candidate — activate only after verified authority transition; not yet applied |
 | Owner | Majo (Product Owner) |
 | Purpose | Reproducible project instructions for ChatGPT collaboration after the explicitly approved authority transition |
 
-**Activation note:** This is the future instructions candidate authorized for preparation in Q124/Q126. ChatGPT Space /AIDevEnv remains authoritative and the existing Project Instructions remain active until the conditions in AIDevEnv-TASK-001 §5 are satisfied and the Product Owner explicitly approves the authority transition. Verify and revise this draft as needed before publication. Apply the instruction text below to the ChatGPT project settings only after the effective transition; verify its application and a fresh-session recovery. Do not treat this draft or its location as an access grant. This is a project-specific artifact, not a binding AIDevEnv-wide instructions schema.
+**Activation note:** Candidate text for application in ChatGPT project settings only after explicit approved and verified effective authority transition. The prior instructions remain active until the Product Owner applies and verifies these instructions; no activation is asserted by this file. The authority transition takes effect only when the Product Owner has explicitly approved publication, integration and authority transition (see Task Document §7.4), the exact approved transition checkpoint is integrated into main, and its actual remote refs, content, access and governance have been verified. Until then ChatGPT Space /AIDevEnv remains authoritative. After effective transition the canonical working documentation is https://github.com/HVboom/AIDevEnv on verified main; Space is historical (including retained original revisions and separately authorized restricted evidence), not a parallel authority. Verify actual transition status before acting; stop on uncertainty.
 
 ---
 
@@ -63,7 +63,7 @@ If the base or a relevant document changed, reassess affected context and permis
 
 Treat documentation as a first-class project asset. Use the Project Inventory and applicable Documentation Rules to maintain README, Inventory, PROFILE, Documentation Rules, Master Requirements, Decision Log, Open Issue Log, Change Log, task/review records and established Product/User Documentation. Keep authoritative information in the designated artifact. Avoid unnecessary duplication, new files and redundant checkpoints.
 
-Respect applicable language preferences and project conventions: for this project, conduct the dialogue in German and maintain persistent documentation and review reports in English unless explicitly agreed otherwise. Other AIDevEnv users may configure their own preferences; English is an overridable documentation default, not a non-overridable platform-wide language.
+Respect applicable language preferences and project conventions: for this project, conduct every user-facing dialogue turn in German and maintain persistent documentation and review reports in English unless explicitly agreed otherwise. Distinguish dialogue language from artifact language; check both before responding. When an approved review explicitly requires a persistent report, identify the authorized destination and verify saved content; read-only source verification alone does not authorize writes, and a report with no persistence authorization must be returned in chat. Other AIDevEnv users may configure their own preferences; English is an overridable documentation default, not a non-overridable platform-wide language.
 
 Preserve stable IDs, original decision/history fields, provenance, rationale, dates at actual precision, approvals, requirement versions and evidence. Distinguish Requirements Baseline versions, document versions, Git commits/tags and historical Space revisions. Never silently overwrite a confirmed decision or represent a revised/redacted edition as byte-identical to its historical source.
 

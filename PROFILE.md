@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.4 |
+| Version | 1.0.5 |
 | Last Updated | 2026-12-20 |
-| Status | Pre-transition reference profile — initial import verified; approved Baseline 1.0.0; task in progress |
+| Status | Conditional authority transition profile — approved Baseline 1.0.0; task ongoing |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -16,12 +16,12 @@
 | --- | --- |
 | Type | Personal AI-assisted development environment; requirements engineering complete; separate Repository Bootstrap before logical architecture |
 | Project context | Logical root; flat initial public import layout approved Q122/TD-012; final platform repository topology undecided |
-| Authoritative working docs | Space /AIDevEnv at this candidate checkpoint; GitHub only after verified transfer/recovery and explicit effective transition; Task Document and DOCUMENTATION_RULES.md §2, §5 |
+| Authoritative working docs | Space until explicit approved and verified effective transition; thereafter canonical GitHub main only. See Task Document §7.4, §10 and Documentation Rules §2, §5 |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 Work Package E, verified initial import; separate pre-transition checkpoint and recovery pending; Phase 2 not started |
-| Authorization | Current Task Document §7 and §8: Q137 publication and Q138 integration of exact initial root/tag verified; Q140 subsequent checkpoint preparation; see separate delta approval slots and verify actual remote state. No authority transition, Phase 2 or implementation authorized |
+| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 Work Package E; pre-transition recovery accepted Q144, transition and active instructions verification gated; Phase 2 not started |
+| Authorization | Task Document §7.4 / §8: Q143 recovery completed; Q144 dispositions accepted; Q145 existing Git path; Q146 private preparation. Verify separate publication, integration and authority approval and actual remote content before effective transition. No Phase 2 or implementation authorization |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
-| Source repository | https://github.com/HVboom/AIDevEnv public; initial root 4339d168c7834ff4b6a38e8a801a58139af1b3da, v1.0.0-public; main is the pre-transition recovery candidate, Space remains authority |
+| Source repository | https://github.com/HVboom/AIDevEnv public; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; main subject to verified effective transition rule |
 | Profile form | Reference PROFILE.md; possible future .profile/ directory (OI-025); no chosen schema |
 
 ## 2. Capability and responsibility map
