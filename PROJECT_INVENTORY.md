@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.8 |
+| Version | 1.0.9 |
 | Last Updated | 2026-12-20 |
-| Status | GitHub authoritative catalogue — post-transition synchronization |
+| Status | GitHub authoritative catalogue — final closure checkpoint |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -36,7 +36,8 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 | [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) | Persistent task definition, progress, task decisions, approvals, evidence and handover for the Repository Bootstrap reference task | Provisional Task Document | AIDevEnv-TASK-001 | Product Owner | Continuing task record including independent context recovery report and dispositions; current authority is verified GitHub main after Q149; provisional, not a platform-wide standard |
 | [AIDevEnv_TASK_001_Requirements_Review.md](AIDevEnv_TASK_001_Requirements_Review.md) | Independent task requirements review and authorized follow-up evidence | Independent Task Review Report | AIDevEnv-TASK-001 | Product Owner | Independent review evidence and handover; not requirements approval or execution authorization; preserve the original assessment and trace dispositions in the Task Document |
 | [AIDevEnv_TASK_001_Implementation_Review.md](AIDevEnv_TASK_001_Implementation_Review.md) | Independent implementation review of initial exact candidate; findings, evidence and recommendation | Independent Implementation Review Report | AIDevEnv-TASK-001 | Product Owner | Original independent report, not approval or access grant; dispositions and actual execution in continuing Task Document |
-| [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md) | Versioned compact ChatGPT project instructions for reproducible context initialization, controlled repository write-back and critical sparring | Governance / Project Instructions | AIDevEnv | Product Owner | Approved compact 0.3.0 settings payload Q150; observed in current context; independently verify fresh-session behavior; not execution authorization or a platform-wide template |
+| [AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md](AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md) | Independent post-transition recovery, findings and evidence | Historical independent review report | AIDevEnv-TASK-001 | Product Owner | Original report unchanged, Q156; preserve independent findings; dispositions Q155 in Task Document; not approval or authorization. Original reviewer format retained for provenance |
+| [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md) | Versioned compact ChatGPT project instructions for reproducible context initialization, controlled repository write-back and critical sparring | Governance / Project Instructions | AIDevEnv | Product Owner | Approved payload 0.3.0 Q150; independent fresh-session verification accepted with limitations Q155; metadata revision 0.3.1 does not require reapplication; not authorization or a platform-wide template |
 
 **Private review transport:** Prior temporary Git bundles remain in historical Space. Subsequent private transport copies are outside the authoritative repository and are not current documentation; no Space writes. See Task Document for evidence and disposition.
 

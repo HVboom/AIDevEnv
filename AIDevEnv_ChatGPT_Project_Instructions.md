@@ -4,13 +4,13 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / ChatGPT Project Instructions |
-| Version | 0.3.0 |
+| Version | 0.3.1 |
 | Last Updated | 2026-12-20 |
-| Status | Approved Q150; exact compact settings text received in current project context; independent fresh-session verification pending |
+| Status | Metadata-only update — approved settings payload 0.3.0; independent session-level verification accepted Q155 |
 | Owner | Majo (Product Owner) |
 | Purpose | Reproducible project instructions for GitHub-authoritative ChatGPT collaboration |
 
-**Application note:** The effective authority transition Q149 has been verified. The PO reported an 8000-character settings limit; Q150 approved the 7544-character payload below and the subsequent project context provided the exact version 0.3.0 text. No direct settings UI inspection or independent post-transition recovery is asserted. Copy only the payload after the separator (including its heading), not this metadata. Version 0.2.0 remains in Git history; detailed governing conventions remain in the relevant authoritative project documents.
+**Application note:** The effective Q149 transition is verified. The PO reported 8000-character settings capacity; Q150 approved the exact 7544-character 0.3.0 payload below. Q154 independent fresh-session recovery observed substantive agreement, correct German dialogue and saved English report; Q155 accepted observed session-level verification and the limitation that direct UI/store inspection and hidden byte identity were unavailable. Document metadata revision 0.3.1 only; settings payload below remains 0.3.0 and byte-identical, no reapplication required. Copy only the payload after the separator (including its heading), not metadata. Earlier versions remain in Git history.
 
 ---
 

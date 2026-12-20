@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.5 |
+| Version | 1.0.6 |
 | Last Updated | 2026-12-20 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — post-transition governance checkpoint; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — final bootstrap governance checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -857,7 +857,7 @@ After explicit approval, coordinate with the separate infrastructure and applica
 
 ## 12. Phase 1 completion and handover
 
-Read [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md) and complete the separate [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. The Phase 2 starter is to be updated during the bootstrap; it does not authorize Phase 2 now. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE at Space before the effective transition, or at the canonical GitHub repository after the verified authorized transition; verify actual identities/revisions and authority. Preserve requirements and decisions, later-phase issues and authorization boundaries. Questions 1–98 (including subquestions) addressed. No automatic Phase 2 transition, repository transfer, implementation or infrastructure action.
+Read [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md) and verify effective closure of [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) under its explicit approval and actual integration gate before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. Starter prompt updated; no Phase 2 or implementation authorization. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE on verified GitHub main; Space historical only.
 
 ---
 

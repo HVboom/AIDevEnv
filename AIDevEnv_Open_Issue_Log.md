@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.5 |
+| Version | 1.0.6 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; post-transition governance checkpoint; project issue statuses unchanged |
+| Status | Living log — approved Baseline 1.0.0; closure governance checkpoint; project issue statuses unchanged |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
