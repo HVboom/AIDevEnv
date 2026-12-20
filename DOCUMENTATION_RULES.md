@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.1 |
-| Last Updated | 2026-12-19 |
-| Status | Approved original local conventions plus proposed repository-transition adaptations; candidate pending publication approval |
+| Version | 1.0.2 |
+| Last Updated | 2026-12-20 |
+| Status | Original approved conventions plus conditional repository-transition adaptations; initial public import verified, Space remains authoritative |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 

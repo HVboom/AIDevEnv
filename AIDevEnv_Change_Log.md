@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.2 |
-| Last Updated | 2026-12-19 |
-| Status | Public edition candidate — Requirements Baseline 1.0.0 approved; historical change log preserved |
+| Version | 1.0.3 |
+| Last Updated | 2026-12-20 |
+| Status | Living log — approved Baseline 1.0.0; pre-transition governance checkpoint candidate; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -438,3 +438,16 @@ The approved Requirements Baseline remains 1.0.0. The original Phase 1 completio
 | Review and approval | Publication Manifest in Task Document §5.4 traces original Phase 1 Space revisions, refreshed source revisions, candidate versions and dispositions. This frozen candidate and metadata are subject to independent Implementation Review and explicit publication/integration approval before upload. The effective authority transition and post-transition recovery are separate. Subsequent checkpoint deltas will record actual approvals, publication evidence, review report, transition and closure. | TR-001–005; TC-04–12 |
 
 No repository contents, commit or tag have been publicly uploaded at candidate freeze. No new platform requirements or architecture decisions. After review, the exact Git commit/tag may be published only under explicit applicable approval; further changes require renewed review/approval.
+
+## 1.0.3 — 2026-12-20 — pre-transition governance checkpoint candidate
+
+**Scope:** Q135 registered the independent Implementation Review in Space and aligned current task/navigation status; Q139 selected existing authorized Git access; Q137/Q138 exact initial publication and integration executed and independently verified on 2026-12-20. Q140 authorizes private preparation of this separate checkpoint, not public release or authority transition. The previous 1.0.2 public-edition adaptation entry and v1.0.0-public tag remain intact; no baseline or requirement changes.
+
+| Change | Description | References |
+| --- | --- | --- |
+| Current evidence | Include original independent Implementation Review 0.1.0, continuing Task Document checkpoint through 0.4.3, actual remote verification, recorded dispositions/approvals, and bounded subsequent checkpoint approval record. | Q131–140; IR-001–004; AIDevEnv-TASK-001 |
+| Navigation and governance | Align README, PROJECT_INVENTORY, PROFILE, Documentation Rules and Master Requirements status/routing; preserve Space as authority. Register the new review report; retain historical records, excluded parked reference, draft future Project Instructions and Phase 2 Starter Prompt, and separate private review transport. Synchronize four core document versions to 1.0.3, without altering any approved requirements, acceptance scenarios, project decisions or issue states. | Q134–135; TC-08–11; Q140 |
+| Next gates | Consult the Task Document for the subsequent checkpoint's specific release/integration approval record and actual remote verification. Independent pre-transition recovery and explicit authority transition remain separate; no Phase 2 start. | TR-001/005; DEC-026 |
+
+The initial public tag identifies the original adapted import. This working checkpoint is a separate descendant, not a replacement baseline. Historical Space revisions remain preserved. No private bundle is published.
+

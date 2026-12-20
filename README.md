@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.2 |
-| Last Updated | 2026-12-19 |
-| Status | Public edition candidate — Phase 1 complete; Repository Bootstrap in progress; Space authority until verified transition |
+| Version | 1.0.4 |
+| Last Updated | 2026-12-20 |
+| Status | Pre-transition working checkpoint candidate — initial public import verified; Space remains authoritative; Phase 2 not started |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -26,7 +26,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 ## 3. Project Status
 
-Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 is approved (DEC-125, 2026-12-19). Independent review of candidate 0.11.0 is documented separately; all 16 finding dispositions accepted and integrated. See [Phase 1 Completion Summary](AIDevEnv_Phase1_Completion_Summary.md). The separate [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) records current task decisions, evidence, approval boundaries and next authorized actions (DEC-126–131). The public HVboom/AIDevEnv repository was created empty under Q128. This is the proposed adapted public edition of the approved Requirements Baseline 1.0.0 (planned tag v1.0.0-public), not a byte-identical historical Space copy. See the Task Document publication manifest and Change Log. At this candidate checkpoint, independent implementation review and publication/integration approval remain pending. Phase 2 — Logical Architecture has not started; no AIDevEnv implementation or infrastructure changes are authorized.
+Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 is approved (DEC-125). The adapted public baseline import is published and independently verified at commit 4339d168c7834ff4b6a38e8a801a58139af1b3da, tagged v1.0.0-public; the original Space history is preserved. [AIDevEnv-TASK-001](AIDevEnv_TASK_001_Repository_Bootstrap.md) is in Work Package E. The separate [Implementation Review](AIDevEnv_TASK_001_Implementation_Review.md), dispositions Q131–134 and initial publication/integration approvals Q137–138 are recorded, and the actual remote import passed verification. This subsequent governance checkpoint is prepared under Q140. Consult the Task Document for its approval record, actual integration/verification and the next authorized action. Space remains authoritative; Phase 2, infrastructure and platform implementation are not authorized.
 
 ## 4. Getting Started
 
@@ -37,7 +37,7 @@ Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 is
 5. Read the Phase 1 Completion Summary and the current [Repository Bootstrap Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md). Complete the separately authorized bootstrap before using the updated [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. Obtain approval before altering scope or undertaking execution.
 6. Historical review evidence: [Judge Report](AIDevEnv_Requirement_Judge_Report.md) (adapted public copy omitting only internal Space identifiers; original historical report unchanged in Space) and [review instructions](AIDevEnv_Requirement_Judge_Starter_Prompt.md) for candidate 0.11.0. The [Task Requirements Review](AIDevEnv_TASK_001_Requirements_Review.md) remains original independent evidence; its historical pending status is superseded by the current task approval record Q119, not by rewriting the reviewer’s report.
 
-The ChatGPT project is the workshop environment; ChatGPT Space /AIDevEnv remains authoritative at this candidate checkpoint. Use the Task Document and applicable instructions to verify the actual approval/authority state. This private Git candidate and any subsequently approved pre-transition GitHub snapshots are read-only candidate evidence, not a competing authority. After successful approved transfer, verification of content/access/governance, independent pre-transition context recovery and explicit Product Owner authority transition approval, the canonical current repository will be https://github.com/HVboom/AIDevEnv (Always Open Source; DEC-026/126/130–131). Verify current authoritative reference/commit and document status; if a required source cannot be verified, stop rather than using an outdated copy. [Draft future Project Instructions](AIDevEnv_ChatGPT_Project_Instructions.md) are not active before the effective transition, application and verification. See Documentation Rules and the Task Document for controlled write-back and recovery.
+The ChatGPT project is the workshop environment; ChatGPT Space /AIDevEnv remains authoritative until explicit effective transition. This GitHub collection is a candidate for independent read-only context recovery, not a competing authority. For recovery, retrieve README, Inventory, PROFILE, relevant authoritative-policy documents and the continuing Task Document directly from verified GitHub main (not historical tag alone), verify current commit/versions, report the approval state and next permitted action without prior conversations or Space fallback. Do not claim GitHub authority, perform writes or proceed to Phase 2. After verified content/access/governance and independent pre-transition recovery, obtain separate authority-transition approval, then apply and verify the [draft future Project Instructions](AIDevEnv_ChatGPT_Project_Instructions.md). See Documentation Rules and the Task Document.
 
 ## 5. Project Documentation
 

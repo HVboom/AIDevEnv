@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.2 |
-| Last Updated | 2026-12-19 |
-| Status | Reference profile — public edition candidate; approved baseline 1.0.0; Repository Bootstrap in progress; Phase 2 not started |
+| Version | 1.0.4 |
+| Last Updated | 2026-12-20 |
+| Status | Pre-transition reference profile — initial import verified; approved Baseline 1.0.0; task in progress |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -15,13 +15,13 @@
 | Key | Value / pointer |
 | --- | --- |
 | Type | Personal AI-assisted development environment; requirements engineering complete; separate Repository Bootstrap before logical architecture |
-| Project context | Logical root; no physical repository layout implemented or approved |
+| Project context | Logical root; flat initial public import layout approved Q122/TD-012; final platform repository topology undecided |
 | Authoritative working docs | Space /AIDevEnv at this candidate checkpoint; GitHub only after verified transfer/recovery and explicit effective transition; Task Document and DOCUMENTATION_RULES.md §2, §5 |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete; baseline 1.0.0 approved DEC-125; AIDevEnv-TASK-001 in progress (resolve actual status at authoritative task record); Phase 2 not started; DEC-126–131 |
-| Authorization | Task Document approval record: Q119 requirements, Q126 governance, Q127 plan, Q128 empty repository creation, Q129–130 private Git candidate; public release and authority transition approvals pending at freeze; no AIDevEnv implementation, Phase 2 start, infrastructure or production changes |
+| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 Work Package E, verified initial import; separate pre-transition checkpoint and recovery pending; Phase 2 not started |
+| Authorization | Current Task Document §7 and §8: Q137 publication and Q138 integration of exact initial root/tag verified; Q140 subsequent checkpoint preparation; see separate delta approval slots and verify actual remote state. No authority transition, Phase 2 or implementation authorized |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
-| Source repository | https://github.com/HVboom/AIDevEnv — public, created empty under Q128; intended MIT license included in private candidate; Space authority retained until explicitly approved verified transition (Task Document §5) |
+| Source repository | https://github.com/HVboom/AIDevEnv public; initial root 4339d168c7834ff4b6a38e8a801a58139af1b3da, v1.0.0-public; main is the pre-transition recovery candidate, Space remains authority |
 | Profile form | Reference PROFILE.md; possible future .profile/ directory (OI-025); no chosen schema |
 
 ## 2. Capability and responsibility map
@@ -68,7 +68,7 @@ Hierarchy != dependency != required access scope != task authorization. See CTX-
 | Historical independent requirements review task | [AIDevEnv_Requirement_Judge_Starter_Prompt.md](AIDevEnv_Requirement_Judge_Starter_Prompt.md) |
 | Candidate review evidence | [AIDevEnv_Requirement_Judge_Report.md](AIDevEnv_Requirement_Judge_Report.md); dispositions DEC-109–124 |
 | Release and Phase 2 handoff | [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md); [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) |
-| Repository Bootstrap task / approvals / evidence | [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md); [independent requirements review](AIDevEnv_TASK_001_Requirements_Review.md) |
+| Repository Bootstrap task / approvals / evidence | [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md); [independent requirements review](AIDevEnv_TASK_001_Requirements_Review.md); [independent implementation review](AIDevEnv_TASK_001_Implementation_Review.md) |
 | Draft future ChatGPT instructions | [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md); not active before approved transition |
 | Parked context only when relevant | HVMcpServer Project Checkpoint — separate project, retained unchanged in Space, excluded from public edition (Q104); no access grant or reactivation |
 

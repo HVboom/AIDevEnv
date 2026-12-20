@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.2 |
-| Last Updated | 2026-12-19 |
-| Status | Living log — approved baseline 1.0.0; public edition governance candidate; original decisions preserved |
+| Version | 1.0.3 |
+| Last Updated | 2026-12-20 |
+| Status | Living log — approved Baseline 1.0.0 and post-baseline decisions; pre-transition governance checkpoint, no decision changes |
 | Owner | Majo (Product Owner) |
 | Purpose | Record decisions, rationale, status and history without rewriting prior decisions. |
 
