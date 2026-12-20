@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.6 |
+| Version | 1.0.7 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; closure governance checkpoint; project issue statuses unchanged |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 Block 1 checkpoint; issue statuses unchanged |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -230,3 +230,7 @@ The following map is the current status and phase-routing authority; earlier sec
 All existing issue IDs, statuses, phase assignments and baseline-blocking classifications remain unchanged (24 open, two closed). Bootstrap-specific risks and decisions are maintained in [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md), not duplicated here. DEC-126–131 record the approved project governance direction.
 
 For OI-002 / OI-020 (Phase 2), consider the reference-task observation “AI for reasoning — deterministic tools for execution”: favor existing deterministic mechanisms where no AI reasoning is needed, evaluate reuse versus custom wrappers by quality, risk, effort, maintainability and cost (COST-12). This is a discussion point from Q120/Q125, not a selected architecture, new requirement, mandatory rule, or closing disposition. Evaluate configurable user/project language preferences under the existing context and documentation issues (OI-013/014; DEC-054; Q117). No project issue is added, closed or deferred.
+
+## 16. Phase 2 — Block 1 architecture handoff
+
+Q161–164 establish high-level logical system, dependency, acceptance and production delivery boundaries (Logical Architecture §2, DEC-134–137). OI-001/025 continue in Block 3; OI-007/015 in Block 2; OI-012/024 in Block 4; OI-026 retains detailed interface, external specification transfer and evidence work in Block 7 and its previously assigned later phases. All current issue dispositions in §14 remain authoritative: 24 open, two closed; no issue added, closed, or reclassified by this discussion. Q165 retains one cross-phase Open Issue Log with stable IDs. Educational examples (Q167) are a future project-documentation opportunity, not an additional product requirement or open issue.

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-20 |
-| Status | GitHub authority profile — approved Baseline 1.0.0; final closure checkpoint |
+| Status | GitHub authority profile — approved Baseline 1.0.0; Phase 2 Block 1 accepted |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -14,12 +14,12 @@
 
 | Key | Value / pointer |
 | --- | --- |
-| Type | Personal AI-assisted development environment; requirements engineering complete; separate Repository Bootstrap before logical architecture |
-| Project context | Logical root; flat initial public import layout approved Q122/TD-012; final platform repository topology undecided |
+| Type | Personal AI-assisted development environment; Phase 1 complete; TASK-001 closed; Phase 2 logical architecture under way |
+| Project context | Logical root; Phase 1 flat import evolved locally to phase-specific decision logs under decisions/ (Q165–166); platform repository topology undecided |
 | Authoritative working docs | Verified current GitHub main (Q149 effective transition); Space historical only. Task Document §7.4, §8, §10; Documentation Rules |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 final Work Package F; Q155 recovery accepted; closure effective only with explicit §7.4 approval and verified exact final integration; Phase 2 not started |
-| Authorization | Task Document §7.4 / §8: Q149 authority effective, Q145 authorized manual Git path, Q150 applied compact instructions, Q154/155 independent recovery accepted, Q156 report disposition, Q157 retrospective and private closure prep. Closure/publication/integration governed by actual §7.4 approvals/verified refs. No Phase 2 or implementation authorization |
+| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 closed under Q158 at 90b1ebffda66f981b06c66a0b20b1cf88b98cb26; Phase 2 explicitly initiated; Block 1 accepted Q164; next Block 2 after verified checkpoint integration |
+| Authorization | Q149 effective authority; Q150/Q155 applied compact instructions and accepted session-level recovery; Q158 closure effective; Q164 accepts Block 1 and private preparation, Q165–167 local documentation decisions; all public upload/integration requires exact separate authorization. Phase 2 discussion only; no implementation, spending or other phase authorization |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
 | Source repository | https://github.com/HVboom/AIDevEnv public and authoritative; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; verify current main |
 | Profile form | Reference PROFILE.md; possible future .profile/ directory (OI-025); no chosen schema |
@@ -62,24 +62,25 @@ Hierarchy != dependency != required access scope != task authorization. See CTX-
 | Artifact identity, responsibility, authority | [PROJECT_INVENTORY.md](PROJECT_INVENTORY.md) |
 | Local rules, minimums/defaults | [DOCUMENTATION_RULES.md](DOCUMENTATION_RULES.md) |
 | Requirements, scope, acceptance, handoff | [AIDevEnv_Master_Requirements.md](AIDevEnv_Master_Requirements.md) |
-| Confirmed/deferred decisions and history | [AIDevEnv_Decision_Log.md](AIDevEnv_Decision_Log.md) |
+| Phase 2 logical design and resume position | [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) |
+| Confirmed/deferred decisions and history | [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) (active); [Phase 1 and Bootstrap Decision Log](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) (DEC-001–131; retrieve selectively) |
 | Unresolved issues and handoffs | [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md) |
 | Checkpoint delta and history | [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) |
 | Historical independent requirements review task | [AIDevEnv_Requirement_Judge_Starter_Prompt.md](AIDevEnv_Requirement_Judge_Starter_Prompt.md) |
-| Candidate review evidence | [AIDevEnv_Requirement_Judge_Report.md](AIDevEnv_Requirement_Judge_Report.md); dispositions DEC-109–124 |
-| Release and Phase 2 handoff | [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md); [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) |
-| Repository Bootstrap task / approvals / evidence | [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md); [independent requirements review](AIDevEnv_TASK_001_Requirements_Review.md); [independent implementation review](AIDevEnv_TASK_001_Implementation_Review.md); [independent post-transition recovery](AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md); closure and retrospective in Task Document |
+| Candidate review evidence | [AIDevEnv_Requirement_Judge_Report.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Requirement_Judge_Report.md); dispositions DEC-109–124 |
+| Release and Phase 2 handoff | [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md); [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) |
+| Repository Bootstrap task / approvals / evidence | [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md); [independent requirements review](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_TASK_001_Requirements_Review.md); [independent implementation review](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_TASK_001_Implementation_Review.md); [independent post-transition recovery](AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md); closure and retrospective in Task Document |
 | ChatGPT Project Instructions | [AIDevEnv_ChatGPT_Project_Instructions.md](AIDevEnv_ChatGPT_Project_Instructions.md); exact payload 0.3.0 approved Q150, session-level fresh recovery verified and accepted Q155; file metadata revision 0.3.1 only |
 | Parked context only when relevant | HVMcpServer Project Checkpoint — separate project, retained unchanged in Space, excluded from public edition (Q104); no access grant or reactivation |
 
-Context selection: mandatory policies + relevant requirements, decisions, issue records, task and source references. Expand only as needed and authorized. Prefer section/stable-ID retrieval over full document duplication. Resolve and verify current GitHub ref/commit; Space historical only after Q149. v1.0.0-public identifies the verified adapted public baseline, not current main.
+Context selection: mandatory policies + relevant requirements, architecture, decisions, issue records, task and source references. **Default retrieval exclusion:** proposed `examples/ai-interactions/` (Q167, no artifacts exist) is non-authoritative educational material; retrieve only for explicitly authorized learning/analysis, never as current project/task authority. Logical exclusion, not a technical enforcement claim. Historical reports are linked at their pre-move revision for original relative path resolution. Expand only as needed and authorized. Prefer section/stable-ID retrieval over full document duplication. Resolve and verify current GitHub ref/commit; Space historical only after Q149. v1.0.0-public identifies the verified adapted public baseline, not current main.
 
 ## 5. Source, interface, test and knowledge gaps
 
 | Area | Status / next reference |
 | --- | --- |
 | Source-code map | No implemented source in this project at planning checkpoint |
-| Components, interfaces, data flows, security topology | Not selected; OI-001–004, 007, 015; Phase 2–3 |
+| Components, interfaces, data flows, security topology | High-level context boundaries accepted in Logical Architecture §2; detailed components, interfaces, trust and technologies not selected; OI-001–004, 007, 015; Phase 2–3 |
 | Product/User Documentation | Separate planned artifacts; no implemented system yet |
 | Test map | AC-01–92 in Master Requirements (AC-72/90 optional future; AC-80 Desired / Target; AC-88 Desired / Future Extension; AC-91 Mandatory / Target; AC-92 urgent onboarding Mandatory / Initial; external/shared staged evidence.); not executed; Phase 4 pilot unselected |
 | Profile schema/lifecycle | Unselected; OI-025, OI-013 |
@@ -90,6 +91,6 @@ Context selection: mandatory policies + relevant requirements, decisions, issue 
 | Cost and initial scope | Block 9 accepted; common CHF 150 recurring monthly total, CHF 250 total during explicitly approved migration, automatic return to CHF 150; forecasts include commitments and lag (DEC-110–111); open-source software, paid exceptions separately approved; provider-level visibility initially, project/task attribution Desired / Future Extension; controlled warnings/stops. COST-01–12, DEC-093–098, OI-005, OI-011, OI-022; Master Requirements §3.3, §4.9–4.11 |
 | Context ownership | Shared AI instructions/roles/rules/templates, project-specific requirements and technical knowledge, task-specific plans/results/handovers; generalize project learnings only by approved change. CTX-04, CTX-07–08, CTX-13, DEC-102; OI-013–014 |
 | Independent Judge | Completed independent review of 0.11.0; report preserved; PO confirms ChatGPT 6.3 Astra Max (DEC-125); 16 dispositions DEC-109–124; source-only review (DEC-107–108), no 1.0.0 independent rerun |
-| Overall baseline | Approved 1.0.0; questions 1–98 addressed, OI-022 closed, 24 later-phase open issues; no implementation authorization |
+| Overall baseline | Approved 1.0.0; Phase 2 Q159–167 addressed (Block 1 accepted Q164); OI-017/022 closed, 24 open issues unchanged; no implementation authorization |
 
 Never fill gaps with invented components, code paths, dependencies, interfaces, evidence or capabilities. Update affected profile entries when approved documents or project evidence change.

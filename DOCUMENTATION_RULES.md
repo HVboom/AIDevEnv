@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.4 |
+| Version | 1.0.5 |
 | Last Updated | 2026-12-20 |
-| Status | Approved local conventions — verified GitHub authority; historical Space retained |
+| Status | Approved local conventions — verified GitHub authority; Phase 2 documentation governance |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -78,7 +78,7 @@ Product Documentation and User Documentation must remain distinct from the READM
 6. Maintain the inventory and Change Log as appropriate; record new decisions and open issues in their respective logs. Update affected Product Documentation, User Documentation and Project Profile and include them in applicable review before integration approval.
 7. Write changes back only to the verified current authority within explicitly approved scope. Use authorized Git operations on the verified base ref/commit and approved branch, preserving history and logical names. Candidate review must precede applicable integration approval; assess all publicly accessible content, metadata and reachable history before any public upload, including development branches. Do not expose protected information; material changes require renewed applicable approval. Resolve revision conflicts before overwriting, stop on ambiguous or failed outcomes and verify actual persisted files, commit/ref, versions and approval status. No force push, history rewrite, deletion, infrastructure or implementation change without distinct explicit authorization. Report verified results and outstanding issues.
 
-Distinguish document versions, Requirements Baseline versions, Git refs/commits/tags and historical Space revisions. Preserve original 1.0.0 Space history; v1.0.0-public identifies the adapted public import, not an exact original byte copy. Maintain the four core working documents at a consistent approved checkpoint revision and update supporting documents when affected. The v0.2.1 checkpoint introduced the common header; v0.5.0 adds the eighth AIDevEnv document, PROFILE.md. The Change Log records checkpoint changes; the Master Requirements records the workshop position and resume instructions. The separate HVMcpServer reference retains its original metadata.
+Distinguish document versions, Requirements Baseline versions, Git refs/commits/tags and historical Space revisions. Preserve original 1.0.0 Space history; v1.0.0-public identifies the adapted public import, not an exact original byte copy. Maintain the four active core working documents (Master Requirements, current phase Decision Log, Open Issue Log and Change Log) at a consistent approved checkpoint revision; update supporting documents when affected. Closed phase decision logs retain their history and are not repeatedly revised. The v0.2.1 checkpoint introduced the common header; v0.5.0 adds the eighth AIDevEnv document, PROFILE.md. The Change Log records checkpoint changes; the Master Requirements records the workshop position and resume instructions. The separate HVMcpServer reference retains its original metadata.
 
 ## 6. Evolution
 
@@ -119,3 +119,10 @@ When onboarding incomplete projects, identify, prioritize and promptly address g
 ## 8. AIDevEnv profile convention
 
 [PROFILE.md](PROFILE.md) is the approved initial reference artifact name. Optimize for AI context selection: high information density, explicit references, compact structures, grounded facts, gaps and uncertainty. Do not invent code paths, interfaces, relationships or architectural decisions. The profile is not a substitute for authoritative requirements/specifications or an access grant. A future .profile/ directory with dedicated files is an architecture option under OI-025, not a prescribed structure.
+
+## 9. Phase 2 project-local organization (Q160, Q165–167)
+
+- Maintain one modular [Logical Architecture](AIDevEnv_Logical_Architecture.md) initially; distinct chapter responsibility, stable references, minimal necessary redundancy, selective retrieval and approved extraction where demonstrably useful. Current product/architecture documents express effective specifications; Decision Logs retain rationale, approvals and traceable supersession without duplicating specifications.
+- Keep phase-specific decision logs under `decisions/` with project-wide continuous DEC IDs, current phase updates and references to earlier decisions; see PROJECT_INVENTORY for paths. The historical Phase 1 and Bootstrap log is retained after renaming, with original decision rows unchanged. Keep a single cross-phase Open Issue Log for stable OI IDs, active status, phase routing and resolution. Establish additional folders/archives only at demonstrated need, not as a binding platform-wide repository topology. Git history preserves earlier versions; do not duplicate them in archive folders by default.
+- Preserve independent and historical evidence unchanged. When a historical artifact references a former path, use the pinned historical repository revision for that reference; current navigation uses the relocated path. A historical record does not override the current authority.
+- Educational AI Interaction Examples (planned only, Q167): Desired / Future Extension as a local project-documentation opportunity; proposed `examples/ai-interactions/`. Non-authoritative, excluded from default project/task context, retrievable only for explicitly authorized learning/analysis. Learning artifacts never confer authority, access or execution permission and must not change active policies or project/task decisions. Use appropriately reviewed complete dialogues, excerpts or annotated cases; exclude/redact protected information and obtain explicit exact-content public release approval before any upload. No archive or example artifacts are created now. Inventory/Profile classification and instructions are logical controls, not proof of technical indexing/retrieval exclusion; assess enforceability during later design and technology evaluation. Generalize learning only through approved changes.

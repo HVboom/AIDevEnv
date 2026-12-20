@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.6 |
+| Version | 1.0.7 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; final bootstrap closure checkpoint; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 1 checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -463,3 +463,7 @@ Q147–149 authorized the exact conditional authority-transition release/integra
 ## 1.0.6 — 2026-12-20 — Repository Bootstrap final closure checkpoint
 
 Q152/Q153 synchronization published and actual remote e05ca81a6a59add1be05efca25bedae866dc00e9 verified; baseline unchanged. Q154 independent post-transition recovery PASS WITH LIMITATIONS; Q155 accepted all dispositions and session-level 0.3.0 instruction verification, Q156 approved original review report with Inventory registration, Q157 accepted retrospective and private closure preparation. Record actual integration and lessons, including PO feedback on excessive confirmations, repeated bundle handovers, repeated reads/comparisons and lengthy process, in Task Document. Publication, integration and closure remain separately traceable approvals with effective closure conditional on verified exact final GitHub integration; no recursive verification-only commit. No changes to approved requirements, project decisions or project issue statuses. Phase 2 is separately initiated by the PO after verified closure. See Task Document and updated Phase 2 Starter Prompt.
+
+## 1.0.7 — 2026-12-20 — Phase 2 Block 1 architecture checkpoint
+
+TASK-001 effective closure verified under Q158 at actual main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 with unchanged v1.0.0-public; PO explicitly invoked the approved Phase 2 starter. Q159–160 settle workshop order and modular central architecture document; Q161–163 settle project/dependency relationships, decentralized evidence/acceptance, and standard logical release handover; Q164 accepts Block 1 and authorizes private documentation preparation. Record DEC-132–137 and the initial Logical Architecture. Q165–166 approve phase-specific Decision Logs with continuous IDs, move the earlier log into decisions/ with navigation updates, retain one cross-phase Open Issue Log and defer further folders until needed (DEC-138). Q167 accepts educational interaction examples as Desired / Future Extension at project-documentation level (DEC-139); no material exported or published. Preserve all 150 requirements, 92 acceptance scenarios, 131 earlier decision rows, and §14 issue dispositions. Preserve independent review reports, approved instructions payload and historical task and release records byte-for-byte; historical relative links are resolved against their original pinned repository revision. No implementation, technology selection, infrastructure, subscription, new archive/example directory or Phase 3 authorization. Update living navigation, Documentation Rules and Phase 2 resume guidance; next Block 2 only after approved exact checkpoint integration. Public upload and main integration require separate traceable approvals and actual ref/content verification; record delivery with the next ordinary checkpoint if needed, not a verification-only commit.

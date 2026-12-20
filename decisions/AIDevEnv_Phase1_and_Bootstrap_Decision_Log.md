@@ -1,14 +1,16 @@
-# AIDevEnv — Decision Log
+# AIDevEnv — Phase 1 and Repository Bootstrap Decision Log
 
 | Field | Value |
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.6 |
+| Version | 1.0.7 |
 | Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0 and post-baseline decisions; closure governance checkpoint; decision rows unchanged |
+| Status | Historical Phase 1 and post-baseline Bootstrap decisions DEC-001–131 — closed for new entries; existing decision status and history preserved |
 | Owner | Majo (Product Owner) |
 | Purpose | Record decisions, rationale, status and history without rewriting prior decisions. |
+
+**Continuity note (Q165–166):** Moved from the repository root at the first Phase 2 checkpoint. This log preserves all DEC-001–131 decision rows and their original applicability. New decisions start with DEC-132 in the [Phase 2 Decision Log](AIDevEnv_Phase2_Decision_Log.md). Only title, header, this note and relocated navigation links are changed.
 
 ## 1. Legacy decisions from v0.1.0
 
@@ -56,7 +58,7 @@ Explicitly accepted by Majo on 2026-12-16, in response to question 5. No impleme
 
 DEC-001–DEC-018 retain their original records; subsequent refinements are explicitly linked, including DEC-110 for the migration budget. DEC-019–DEC-026 add new scope and workshop governance decisions. DEC-026 records the intended documentation transition only; physical repository topology remains deferred under DEC-016 and OI-001. Creation of a new repository and transfer of files require explicit authorization after Phase 1.
 
-Future decisions must be appended with stable IDs, dates, rationale, status and relevant references. Changes or reversals must cite the original decision and preserve historical states. The definitive platform-wide decision schema and transitions remain open under OI-014. The project-specific conventions are defined in [DOCUMENTATION_RULES.md](DOCUMENTATION_RULES.md).
+Future decisions must be appended with stable IDs, dates, rationale, status and relevant references. Changes or reversals must cite the original decision and preserve historical states. The definitive platform-wide decision schema and transitions remain open under OI-014. The project-specific conventions are defined in [DOCUMENTATION_RULES.md](../DOCUMENTATION_RULES.md).
 
 ## 4. Documentation checkpoint decisions
 
@@ -218,7 +220,7 @@ Accepted by Majo on 2026-12-19 (questions 77–81 including the source-only revi
 
 ## 14. Block 10 — independent Requirement Judge dispositions and release
 
-Majo accepted the finding resolutions in questions 82–97 (including 83a) on 2026-12-19. Findings reference the unchanged [AIDevEnv_Requirement_Judge_Report.md](AIDevEnv_Requirement_Judge_Report.md), review of candidate 0.11.0. Dates retain actual day precision. The new decisions refine earlier decisions where indicated; historical records remain unchanged. Technical evidence and later design work remain pending.
+Majo accepted the finding resolutions in questions 82–97 (including 83a) on 2026-12-19. Findings reference the unchanged [AIDevEnv_Requirement_Judge_Report.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Requirement_Judge_Report.md), review of candidate 0.11.0. Dates retain actual day precision. The new decisions refine earlier decisions where indicated; historical records remain unchanged. Technical evidence and later design work remain pending.
 
 | ID | Date | Status | Context | Decision | Rationale | References |
 | --- | --- | --- | --- | --- | --- | --- |

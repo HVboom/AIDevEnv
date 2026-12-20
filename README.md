@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-20 |
-| Status | GitHub authoritative — Phase 1 complete; Repository Bootstrap closure gate; Phase 2 not started |
+| Status | GitHub authoritative — Phase 1 complete; TASK-001 closed; Phase 2 Block 1 accepted |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -26,7 +26,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 ## 3. Project Status
 
-Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition v1.0.0-public preserved. Q149 authority verified; Q155 independent post-transition recovery and instruction application accepted with limitations. Final Repository Bootstrap closure: Closure is effective only after the explicit PO closure, publication and integration approvals in Task Document §7.4 and verification of the exact finalized closure checkpoint on GitHub main with unchanged v1.0.0-public. Until then Task-001 remains open. No further confirmation is necessary if these already-approved conditions pass; stop and seek a decision only on a material deviation or failed gate. Phase 2 still requires separate explicit PO initiation. Consult [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md) for evidence, exact closure gate and [Phase 2 Starter Prompt](AIDevEnv_Phase2_Starter_Prompt.md).
+Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority and Q155 independent recovery accepted. Repository Bootstrap closed under Q158 upon verified final integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). The Product Owner explicitly initiated Phase 2; Block 1 System Context & Boundaries is accepted (Q164). Continue with Block 2 Security & Trust Boundaries after approved exact checkpoint integration. See [Logical Architecture](AIDevEnv_Logical_Architecture.md) for current scope and block status, and the [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for the recorded choices. No implementation or later phase authorization.
 
 ## 4. Getting Started
 
@@ -34,14 +34,14 @@ Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 ap
 2. Consult the [Project Inventory](PROJECT_INVENTORY.md) for artifact purpose and authority, and the AI-oriented [Project Profile](PROFILE.md) for targeted context selection; select relevant material.
 3. Follow the [Documentation Rules](DOCUMENTATION_RULES.md) for maintaining project files.
 4. Read the relevant current requirements, confirmed decisions and open issues before proposing changes.
-5. Read the Phase 1 Completion Summary and the current [Repository Bootstrap Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md). Complete the separately authorized bootstrap before using the updated [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. Obtain approval before altering scope or undertaking execution.
-6. Historical review evidence: [Judge Report](AIDevEnv_Requirement_Judge_Report.md) (adapted public copy omitting only internal Space identifiers; original historical report unchanged in Space) and [review instructions](AIDevEnv_Requirement_Judge_Starter_Prompt.md) for candidate 0.11.0. The [Task Requirements Review](AIDevEnv_TASK_001_Requirements_Review.md) remains original independent evidence; its historical pending status is superseded by the current task approval record Q119, not by rewriting the reviewer’s report.
+5. Read the [Phase 1 Completion Summary](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md) and [Repository Bootstrap Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md) as applicable for release/closure evidence; use the [Phase 2 Starter Prompt](AIDevEnv_Phase2_Starter_Prompt.md), current Logical Architecture and Phase 2 Decision Log for resumption. Do not repeat accepted startup or workshop decisions. Obtain approval before altering scope or undertaking execution.
+6. Historical review evidence: [Judge Report](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Requirement_Judge_Report.md) (adapted public copy omitting only internal Space identifiers; original historical report unchanged in Space) and [review instructions](AIDevEnv_Requirement_Judge_Starter_Prompt.md) for candidate 0.11.0. The [Task Requirements Review](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_TASK_001_Requirements_Review.md) remains original independent evidence; its historical pending status is superseded by the current task approval record Q119, not by rewriting the reviewer’s report.
 
 The ChatGPT project remains the workshop environment. The authority transition under Q149 was verified on 2026-12-20 at commit a07f411a083b1f839f5fc9533bc0f6f8810d8b0c. The single current authority is https://github.com/HVboom/AIDevEnv on verified governing main. ChatGPT Space /AIDevEnv is historical only; preserve historical revisions and separately authorized restricted evidence. Verify current ref/commit, artifact revisions and approvals before acting; stop on uncertainty, never fall back to Space as current authority. Initialize with this README, Inventory, PROFILE and relevant policies and Task Document. [Project Instructions](AIDevEnv_ChatGPT_Project_Instructions.md) 0.3.0 is the approved compact settings payload; independent fresh-session application verified with limitations accepted Q155.
 
 ## 5. Project Documentation
 
-The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifacts and their purpose. The core requirements, decision, issue and change documents are linked from that inventory. [PROFILE.md](PROFILE.md) is a compact AI-oriented knowledge map, distinct from Product and User Documentation. Living Product Documentation and User Documentation are distinct future deliverables; this README and the approved Requirements Baseline do not replace them.
+The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifacts and their purpose. The core requirements, decision, issue and change documents are linked from that inventory. Phase-specific decision records now reside in `decisions/` (continuous DEC IDs); one cross-phase Open Issue Log remains active. Historical original reports retain their prior relative links: consult the pinned pre-move revision when following those links. [PROFILE.md](PROFILE.md) is a compact AI-oriented knowledge map, distinct from Product and User Documentation. Living Product Documentation and User Documentation are distinct future deliverables; this README and the approved Requirements Baseline do not replace them.
 
 ## 6. Working Principles
 

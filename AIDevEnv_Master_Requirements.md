@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.6 |
+| Version | 1.0.7 |
 | Last Updated | 2026-12-20 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — final bootstrap governance checkpoint; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 Block 1 governance checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -54,14 +54,16 @@ Questions are numbered continuously across blocks. After each block, summarize r
 
 The ChatGPT project is the workshop environment. The authority transition under Q149 was verified on 2026-12-20 at commit a07f411a083b1f839f5fc9533bc0f6f8810d8b0c. The single current authority is https://github.com/HVboom/AIDevEnv on verified governing main. ChatGPT Space /AIDevEnv is historical only; preserve historical revisions and separately authorized restricted evidence. Verify current ref/commit, artifact revisions and approvals before acting; stop on uncertainty, never fall back to Space as current authority. Follow Documentation Rules for verified context and controlled write-back.
 
-The adapted public baseline import v1.0.0-public is verified and preserved. The effective authority transition Q149 and compact instructions Q150 change governance only, not approved requirements. Consult the continuing Task Document for current evidence and remaining closure gates.
+The adapted public baseline import v1.0.0-public is verified and preserved. The effective authority transition Q149 and compact instructions Q150 change governance only, not approved requirements. Consult the closed Task Document for historical evidence and the current Logical Architecture and Phase 2 Decision Log for the workshop position.
 
 AIDevEnv also serves as its own initial reference project for documentation and project knowledge management. During Phase 1, use the approved project-specific conventions in [DOCUMENTATION_RULES.md](DOCUMENTATION_RULES.md). Block 4 confirmed cross-project mandatory documentation minimums and overridable defaults; apply the local working conventions without treating their detailed schemas and implementation mechanisms as final platform architecture (OI-014). Machine-readable inventory and profile contracts remain open for subsequent assessment (OI-013, OI-025). The parked HVMcpServer checkpoint is a reference from a separate project and is preserved unchanged.
 
 Start with [README.md](README.md). The authoritative catalogue of current project artifacts, purposes and scope is [PROJECT_INVENTORY.md](PROJECT_INVENTORY.md). The inventory is maintained in Markdown only for this checkpoint. [PROFILE.md](PROFILE.md) is a compact AI-oriented Project Profile for this reference project; its format is provisional. A future .profile/ directory with dedicated profile artifacts is an architecture option, not a selected layout.
 
 Companion working documents for this checkpoint:
-- [AIDevEnv_Decision_Log.md](AIDevEnv_Decision_Log.md)
+- [Phase 1 and Bootstrap Decision Log](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) (DEC-001–131)
+- [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) (DEC-132 onward)
+- [Logical Architecture](AIDevEnv_Logical_Architecture.md) (Phase 2, separate from the requirements baseline)
 - [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md)
 - [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md)
 
@@ -821,18 +823,18 @@ See [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md). All legacy entries
 
 ## 10. Decision Log — separate document
 
-See [AIDevEnv_Decision_Log.md](AIDevEnv_Decision_Log.md). Original entries DEC-001–DEC-018 remain intact; Block 1 added accepted entries DEC-019–DEC-026, including the agreed classification and workshop governance. The documentation checkpoint added DEC-027–DEC-029, and Block 2 added DEC-030–DEC-036; Block 3 added DEC-037–DEC-045; Block 4 added DEC-046–DEC-057; Block 5 added DEC-058–DEC-066; Block 6 added DEC-067–DEC-075; Block 7 added DEC-076–DEC-084; Block 8 added DEC-085–DEC-092; Block 9 added DEC-093–DEC-102; Block 10 added DEC-103–108 for the candidate, DEC-109–124 for finding resolution, and DEC-125 for release. After the approved Phase 1 release, DEC-126–131 record the Repository Bootstrap and project governance direction; these are administrative/project decisions, not modifications to Requirements Baseline 1.0.0. See [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) for changes from v0.1.0.
+See [Phase 1 and Bootstrap Decision Log](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) for DEC-001–131 and [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for subsequent decisions. Original entries DEC-001–DEC-018 remain intact; Block 1 added accepted entries DEC-019–DEC-026, including the agreed classification and workshop governance. The documentation checkpoint added DEC-027–DEC-029, and Block 2 added DEC-030–DEC-036; Block 3 added DEC-037–DEC-045; Block 4 added DEC-046–DEC-057; Block 5 added DEC-058–DEC-066; Block 6 added DEC-067–DEC-075; Block 7 added DEC-076–DEC-084; Block 8 added DEC-085–DEC-092; Block 9 added DEC-093–DEC-102; Block 10 added DEC-103–108 for the candidate, DEC-109–124 for finding resolution, and DEC-125 for release. After the approved Phase 1 release, DEC-126–131 record the Repository Bootstrap and project governance direction; these are administrative/project decisions, not modifications to Requirements Baseline 1.0.0. Phase 2 decisions are recorded separately with continuous IDs; the current agreed logical design is in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md). See [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) for changes from v0.1.0.
 
 ## 11. Roadmap for the workshop
 
 ### Phase 1 — Requirements baseline (complete)
-All ten blocks accepted; independent review of candidate 0.11.0 complete; findings resolved through DEC-109–124; Requirements Baseline 1.0.0 approved by Product Owner in question 98 (DEC-125). OI-022 closed; remaining later-phase matters remain open. See [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md). Phase 2 not started; no implementation authorization.
+All ten blocks accepted; independent review of candidate 0.11.0 complete; findings resolved through DEC-109–124; Requirements Baseline 1.0.0 approved by Product Owner in question 98 (DEC-125). OI-022 closed; remaining later-phase matters remain open. See [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md). Phase 2 is separately initiated after verified bootstrap closure; no implementation authorization.
 
-### Repository Bootstrap — separate pre-Phase 2 work package (in progress)
-Complete the manual documentation migration and reference task under [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) (DEC-126–131). Preserve the approved requirements baseline, historical revisions and explicit approval gates. No AIDevEnv implementation or infrastructure change. Phase 2 starts only after task closure and separate Product Owner initiative.
+### Repository Bootstrap — separate pre-Phase 2 work package (closed)
+The manual documentation migration and reference task [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) (DEC-126–131) closed under Q158 after verified exact integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 and unchanged baseline tag. Preserve historical records; no AIDevEnv platform implementation or infrastructure change.
 
 ### Phase 2 — Product-neutral logical architecture
-Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding.
+Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2 and accepted Block 1 (Q164). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 2 Security & Trust Boundaries is next after verified Block 1 checkpoint integration.
 
 ### Phase 3 — Technology and economic assessment
 Research current official documentation and verify relevant feature availability, model access, licensing, cost limits, code-server support, orchestration and security properties. Compare at least three coherent setups:
@@ -857,7 +859,7 @@ After explicit approval, coordinate with the separate infrastructure and applica
 
 ## 12. Phase 1 completion and handover
 
-Read [AIDevEnv_Phase1_Completion_Summary.md](AIDevEnv_Phase1_Completion_Summary.md) and verify effective closure of [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) under its explicit approval and actual integration gate before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. Starter prompt updated; no Phase 2 or implementation authorization. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE on verified GitHub main; Space historical only.
+Read [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md) and verify effective closure of [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) under its explicit approval and actual integration gate before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. The bootstrap closure and explicit Phase 2 initiation have been verified; use the current Logical Architecture and Phase 2 Decision Log to resume at the accepted workshop position without repeating already approved questions. No implementation authorization. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE on verified GitHub main; Space historical only.
 
 ---
 
