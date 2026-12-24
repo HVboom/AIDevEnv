@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.9 |
+| Version | 1.0.10 |
 | Last Updated | 2026-12-24 |
-| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 3 checkpoint; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 4 checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -479,3 +479,9 @@ Q174–181 define logical authorization/enforcement and fallback, distinct stagi
 Q183 authorized exact Block 2 publication/integration via the existing deterministic Git transport; actual main and phase2/block-02-security independently verified on 2026-12-20 at a4e0b40df699ca7e395239d2d616ec7433b3baae, expected tree 999b1be215de54c06f56cea5da1d87ddd95e2a89, unchanged baseline tag and four reusable tool artifacts included (DEC-151). OI-021 logical closure effective. The PO identified that the ZIP unpacked loose files; record local convention of one same-named top-level folder per transport ZIP (DEC-152). PO paused Block 3 then explicitly resumed on 2026-12-24.
 
 Q184–195 establish logical grouping hierarchy, explicit overrides, reference-based task context, compact metadata/preferred Markdown front matter, modular profile and incremental maintenance/full rebuild, combined deterministic/AI retrieval, separate repository investigation hypothesis, dynamic dialogue/persistent project language and controlled migration, versioned shared templates, scoped suggestions and optional desired future central improvement collection. Q196 explicitly accepts Block 3 and authorizes private checkpoint preparation (DEC-153–163; Logical Architecture §4). OI-001/013/014/025 remain open for remaining task/agent contracts, technical assessment and evidence; no new issue or closure; 23 open and three closed. All 150 approved requirements and 92 acceptance scenarios unchanged; tag v1.0.0-public unchanged. Update active architecture, navigation, profile, inventory, documentation rule references and resume guidance; no existing Front Matter conversion, project-language migration, project settings update, code change, implementation, infrastructure, spending, final technology or Phase 3 authorization. Block 4 only after separately authorized verified exact checkpoint integration.
+
+## 1.0.10 — 2026-12-24 — Phase 2 Block 4 architecture checkpoint
+
+Q197 authorized exact Block 3 publication/integration using existing deterministic transport; actual main and phase2/block-03-project-context independently verified on 2026-12-24 at 2902b68aed6ec8b90eba9d324d7df92bcfdeeeef, expected tree 4dfc9c7b2971a068489dff46c598be178cd71ab1, unchanged baseline tag. Same-named root directory verified in private ZIP package prior to handover. Record DEC-164; no verification-only commit.
+
+Q198–212 and Q213 acceptance with final execution-state minimization define compact logical task status dimensions (Idle/Running/Suspended, cause and resumption conditions separate), current state/history separation, task-specific adaptive workflows and scoped work packages, combined permissible approval interactions, validity conditions, distinct quality results/overrides, persistent reference handovers and coherent checkpoints, risk-oriented pre/post critical impact records, user-triggered verified recovery, scoped multi-repo recovery, completion and termination/revocation. Record DEC-165–178 and Logical Architecture §5. OI-012/013/014/020/024 remain open for remaining agent responsibilities, technical evaluation and evidence; no issue closure/addition, no requirements change (150 requirements and 92 acceptance scenarios preserved; 23 open and three closed). Update architecture and affected navigation, inventory/profile, rules/transport documentation pointers and resume guidance. No technical enum/schema, workflow engine, implementation, infrastructure change, spending or Phase 3 authorization. Block 5 next only after separately authorized verified exact integration.

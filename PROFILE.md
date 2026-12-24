@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.10 |
+| Version | 1.0.11 |
 | Last Updated | 2026-12-24 |
-| Status | GitHub authority profile — approved Baseline 1.0.0; Phase 2 Block 3 accepted |
+| Status | GitHub authority profile — approved Baseline 1.0.0; Phase 2 Block 4 accepted |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -18,8 +18,8 @@
 | Project context | Logical root; Phase 1 flat import evolved locally to phase-specific decision logs under decisions/ (Q165–166); platform repository topology undecided |
 | Authoritative working docs | Verified current GitHub main (Q149 effective transition); Space historical only. Task Document §7.4, §8, §10; Documentation Rules |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 closed under Q158 at 90b1ebffda66f981b06c66a0b20b1cf88b98cb26; Phase 2 explicitly initiated; Block 1 integrated (Q164/Q168–169); Block 2 integrated (Q182/Q183); Block 3 accepted Q196; next Block 4 after verified checkpoint integration |
-| Authorization | Q149 effective authority; Q150/Q155 applied compact instructions and accepted session-level recovery; Q158 closure effective; Q164/Q168–169 Block 1 integrated; Q165–167 local documentation; Q170–173 reusable script conventions; Q182/Q183 accept and integrate Block 2; Q196 accepts Block 3 and private preparation, not public upload/integration. Exact separate authorizations required. Phase 2 logical architecture only; no product implementation, spending or other phase authorization |
+| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 closed under Q158 at 90b1ebffda66f981b06c66a0b20b1cf88b98cb26; Phase 2 explicitly initiated; Block 1 integrated (Q164/Q168–169); Block 2 integrated (Q182/Q183); Block 3 integrated (Q196/Q197); Block 4 accepted Q213; next Block 5 after verified checkpoint integration |
+| Authorization | Q149 effective authority; Q150/Q155 applied compact instructions and accepted session-level recovery; Q158 closure effective; Q164/Q168–169 Block 1 integrated; Q165–167 local documentation; Q170–173 reusable script conventions; Q182/Q183 accept and integrate Block 2; Q196/Q197 accept and integrate Block 3; Q213 accepts Block 4 and private preparation, not public upload/integration. Exact separate authorizations required. Phase 2 logical architecture only; no product implementation, spending or other phase authorization |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
 | Source repository | https://github.com/HVboom/AIDevEnv public and authoritative; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; verify current main |
 | Profile form | Stable profile entry point and optional thematic fragments (Logical Architecture §4; Q188/Q190); reference PROFILE.md; possible .profile/ directory not selected; OI-025 format/evidence |
@@ -81,17 +81,17 @@ Context selection: mandatory policies + relevant requirements, architecture, dec
 | Area | Status / next reference |
 | --- | --- |
 | Source-code map | No AIDevEnv product implementation; local repository maintenance helper and fixture tests indexed in [scripts/README.md](scripts/README.md) |
-| Components, interfaces, data flows, security topology | Context, logical trust and project knowledge boundaries accepted in Logical Architecture §§2–4; remaining task/agent contracts, technical controls, interfaces and technologies not selected; OI-001–004, 007, 015; Phase 2–3 |
+| Components, interfaces, data flows, security topology | Context, logical trust, project knowledge and task governance accepted in Logical Architecture §§2–5; remaining agent responsibility, technical controls, interfaces and technologies not selected; OI-001–004, 007, 015; Phase 2–3 |
 | Product/User Documentation | Separate planned artifacts; no implemented system yet |
 | Test map | AC-01–92 in Master Requirements (AC-72/90 optional future; AC-80 Desired / Target; AC-88 Desired / Future Extension; AC-91 Mandatory / Target; AC-92 urgent onboarding Mandatory / Initial; external/shared staged evidence.); not executed; Phase 4 pilot unselected |
 | Profile schema/lifecycle | Logical incremental lifecycle/full rebuild, stable entry and optional fragments accepted; compact metadata/preferred Markdown front matter and hybrid retrieval, no chosen final schema/format; OI-025, OI-013; Logical Architecture §4 |
-| Task lifecycle, state, handover | Block 5 accepted; logical requirements TASK-01–18, DEC-058–066; detailed contracts, status transitions, quality/recovery rules and isolation open (OI-006, 012–013, 020, 023) |
-| Quality gates | Block 6 accepted; SCM-01–17, DEC-067–075; detailed workflow, metrics, templates and enforcement open (OI-024, OI-014, OI-012, OI-020). Quality override is not authorization. |
+| Task lifecycle, state, handover | Phase 1 Block 5 requirements accepted; Phase 2 Block 4 logical task, minimal status, approval, work-package, checkpoint and recovery contracts accepted (§5, DEC-165–178); agent-specific contracts, technical enforcement/schema, workspace isolation and evidence open (OI-006, 012–014, 020, 023) |
+| Quality gates | Phase 1 Block 6 requirements accepted; Phase 2 Block 4 logical adaptive workflow, approval/gate/override and actual verification semantics accepted (§5); independent review/agent roles and technical metrics, schema, enforcement/evidence open (OI-024, 014, 012, 020). Quality override is not authorization. |
 | Security enforcement | Phase 1 Block 7 requirements accepted; Phase 2 Block 2 logical security accepted (Logical Architecture §3, DEC-143–150); OI-021 logical resolution, technical enforcement, credential/provider flows and remaining contracts open (OI-007/015, OI-004/013); no AI access to production |
 | Infrastructure and operations | Blocks 8–9 accepted; INF-01–14 external/shared; 1–2 h infrastructure restoration excludes production data; current-host setup after isolation verification, separate infrastructure project additional pilot, later migration; Milestone 1 existing verified environment acceptance and Milestone 2 remaining mandatory infrastructure/migration outcomes (DEC-109/114); no fixed task checkpoint interval or dedicated rollback. See DEC-085–092, DEC-099–101, TASK-03–04, TASK-14–16, SEC-09–12, OI-007–012, OI-019, OI-026 |
 | Cost and initial scope | Block 9 accepted; common CHF 150 recurring monthly total, CHF 250 total during explicitly approved migration, automatic return to CHF 150; forecasts include commitments and lag (DEC-110–111); open-source software, paid exceptions separately approved; provider-level visibility initially, project/task attribution Desired / Future Extension; controlled warnings/stops. COST-01–12, DEC-093–098, OI-005, OI-011, OI-022; Master Requirements §3.3, §4.9–4.11 |
 | Context ownership | Logical hierarchy, scoped provenance and knowledge ownership; reference-based task context, hybrid retrieval, local-to-shared controlled promotion and language/template governance accepted in Logical Architecture §4; CTX-04/07–08/13/16–17, DEC-153–163; OI-013–014 |
 | Independent Judge | Completed independent review of 0.11.0; report preserved; PO confirms ChatGPT 6.3 Astra Max (DEC-125); 16 dispositions DEC-109–124; source-only review (DEC-107–108), no 1.0.0 independent rerun |
-| Overall baseline | Approved 1.0.0; Phase 2 Q159–196 addressed (Blocks 1–3 accepted; Blocks 1–2 integrated); OI-017/021/022 closed, 23 open; no product implementation authorization |
+| Overall baseline | Approved 1.0.0; Phase 2 Q159–213 addressed (Blocks 1–4 accepted; Blocks 1–3 integrated); OI-017/021/022 closed, 23 open; no product implementation authorization |
 
 Never fill gaps with invented components, code paths, dependencies, interfaces, evidence or capabilities. Update affected profile entries when approved documents or project evidence change.

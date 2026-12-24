@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.3.0 |
+| Version | 0.4.0 |
 | Last Updated | 2026-12-24 |
-| Status | Phase 2 working architecture — Blocks 1–3 accepted (Q164, Q182, Q196); controlled checkpoint integration required |
+| Status | Phase 2 working architecture — Blocks 1–4 accepted (Q164, Q182, Q196, Q213); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -28,9 +28,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 | --- | --- | --- | --- |
 | 1 | System Context & Boundaries | §2 | Integrated; Q164/Q168–169 |
 | 2 | Security & Trust Boundaries | §3 | Integrated; Q182/Q183 |
-| 3 | Project Context & Knowledge | §4 | Accepted Q196; integration required |
-| 4 | Task Lifecycle & Governance | §5 | Next after verified Block 3 integration |
-| 5 | AI Orchestration | §6 | Open |
+| 3 | Project Context & Knowledge | §4 | Integrated; Q196/Q197 |
+| 4 | Task Lifecycle & Governance | §5 | Accepted Q213; integration required |
+| 5 | AI Orchestration | §6 | Next after verified Block 4 integration |
 | 6 | Developer Experience | §7 | Open |
 | 7 | Infrastructure Interfaces & Cost | §8 | Open |
 | 8 | Architecture Consolidation | §9 | Open |
@@ -319,7 +319,146 @@ Existing decision/issue logical minimum fields and history rules (DEC-122, Maste
 
 ## 5. Task Lifecycle & Governance
 
-Reserved for Block 4; no design decision recorded here yet.
+### 5.1 Task definition, work packages and adaptive workflow (Q200, Q203)
+
+A task is a stable, individually identifiable authorized work context with objective, type, scope, applicable policies/requirements, expected deliverables and explicit task-specific completion criteria. Its definition and authorization are distinct: capturing/activating a work item does not authorize implementation, integration, protected publication or production delivery. Keep approved product knowledge in project-owned artifacts (§4.3); task context references it and records the work, evidence and approvals. An overall task may coordinate work packages/subtasks with stable identities, parent association, objective, assigned responsibility, scoped inputs/outputs, dependencies, own progress/results and completion conditions. Package delegation stays within explicit applicable authorization; no access enlargement through hierarchy, dependency or delegation. Additional approval only when required by scope, risk, changed conditions or a mandatory control. Independent follow-on work needs its own task identity and authorization; arbitrary recursive hierarchy is not required (DEC-058). Parallel independent activities remain Desired / Initial (AI-16–17), subject to safe isolation and authorization.
+
+Use common logical workflow building blocks, assembled proportionately by purpose, complexity, risk and impact, not a rigid identical pipeline with redundant steps. Assess applicable mandatory reviews, approvals and quality controls; record applicability and reasons for omitted steps. Task-specific work sequence, prerequisites, assigned roles, expected evidence and completion criteria are explicit. Reassessment/rework changes the affected plan or gate evidence and requires appropriate renewed review/approval where material. Master Requirements §6 and DEC-120 establish the required control dependencies, not a fixed engine:
+
+```mermaid
+flowchart TD
+  C["Capture & refine task / requirements"] --> RR["Applicable independent requirements review"]
+  RR --> RA["Requirements approval"]
+  RA --> P["Plan scope, workflow, work packages, checks"]
+  P --> PA["Plan / implementation approval"]
+  PA --> X["Authorized execution, verification, docs/profile"]
+  X --> IR["Applicable independent implementation review"]
+  IR --> IA["Applicable exact change / integration approval"]
+  IA --> INT["Authorized integration / applicable delivery"]
+  INT --> F["Verify task-specific completion criteria"]
+  F --> CL["Completed"]
+  X -.->|"Rework or exception"| P
+  IR -.->|"Findings / material changes"| X
+  INT -.->|"Partial or ambiguous effects"| RX["Stop affected; reconcile and assess recovery"]
+  RX -.->|"Valid authorization / assessed plan"| X
+```
+
+Arrows express logical ordering where applicable, not one mandatory sequence of technical agents. Requirements refinement and independently identifiable requirements review precede applicable requirements approval; plan/implementation authorization precedes changes; independently identifiable implementation review required for relevant changes, simplified editorial review permitted (AI-18/19, SCM-12). The allowed low-risk combined requirements and implementation-plan approval interaction preserves both recorded approvals and all prerequisites. A non-code task need not integrate or deploy. Production remains separate, agent-free, deterministic and explicitly approved/human-initiated initially (§2.5/§3). Staging has distinct task/authorization context (§3.2). Initial adaptive selection and common state (AI-20, TASK-11/17) are distinct from SCOPE-07 Mandatory / Target reusable task-type workflow definitions (AC-91); no custom workflow engine or one runtime per logical role implied.
+
+### 5.2 Compact common status semantics (Q198, Q212 as refined with Q213)
+
+Use independent dimensions and minimal persisted logical state values with actual results, applicability, cause, validity and provenance as separate information. The status vocabulary below is the accepted logical model, not selected machine enums/schema or technical state engine. A state may be represented or derived deterministically from the applicable verified facts, but never inferred solely from chat history or file existence. Record transitions and their guards/evidence. Per-work-package and per-resource/target state remain visible; aggregate status may not obscure partial, failed or uncertain effects.
+
+| Dimension | Logical values and meaning |
+| --- | --- |
+| Task lifecycle | Draft (captured/prepared), Open (active work context, not a blanket authorization), Completed (task-specific completion criteria verified including applicable approvals), Terminated (premature conclusion; not success). Completed/Terminated are terminal for execution of that task; new authorized task for further work. |
+| Execution | Idle (no active or suspended execution; readiness derived from prerequisites), Running (active), Suspended (affected execution held until explicit resume conditions are satisfied). Preserve reason(s), required action, current effects and applicable recovery/authorization conditions, rather than distinct Waiting, Blocked or Interrupted status values. |
+| Approval | Pending (applicable requested decision outstanding), Approved (valid grant subject to conditions), Rejected (decision not granted), Invalid (previous grant no longer effective; reason and history distinguish revocation, supersession, expiry or material invalidation). Applicability, absence of request and validity conditions recorded separately. |
+| Integration | Pending, In Progress, Integrated (actual approved change verified), Partial (some required target effects achieved, others outstanding/failed), Failed, Uncertain (actual effect not reliably determined). Preserve per-repository actual refs/results, pending changes and failed attempts; a partial result can also contain failed/uncertain operations. |
+| Delivery | Separate per authorized target environment, using shared status semantics where meaningful; no assumption that integration, staging validation or production deployment are equivalent. Applicability and authority each distinct. |
+| Workflow | Current applicable task-specific step(s), responsibility, prerequisite/result and next action, not separate lifecycle states for every step. |
+
+```mermaid
+stateDiagram-v2
+  [*] --> Draft
+  Draft --> Open: activate defined task
+  Draft --> Terminated: terminate
+  Open --> Completed: criteria and applicable approvals verified
+  Open --> Terminated: authorized early termination and safe stop
+  Completed --> [*]
+  Terminated --> [*]
+```
+
+Execution may move Idle to Running only when current scope, approval, prerequisite and policy guards allow; routine completed execution returns Idle, with actual result/evidence. Running or Idle may be Suspended for an expected wait, missing prerequisite, blocked dependency, interruption, authorization withdrawal or recovery requirement. Suspended is not itself a permission to execute: record reason(s), affected scope, next action, resume conditions and whether actual effects need reconciliation, including safe-stop progress if active work has not stopped yet. Resume only after these conditions and current authority are verified (§5.5); readiness is derived, not a persisted Ready state. An approval request, rejection or invalidation need not terminate the task, but cannot allow affected unauthorized work. Terminal lifecycle does not erase existing results, issues, history or uncertain effects, and cannot be revived by old status/checkpoint. A termination/revocation directive immediately blocks pending affected starts even while active work is stopping (§5.7). Actual state and claimed state must be reconciled before resuming; no artificial success or blind transition.
+
+An expected approval wait, unforeseen obstruction and interrupted execution retain different reasons/next actions (e.g. wait for explicit approval, resolve dependency, verify interrupted effects and recover), not extra execution status values. Not Applicable is an applicability determination, not a state; not-requested approval is absence of an outstanding request. No separate Ready, Waiting, Blocked, Interrupted, Not Requested, Revoked, Superseded or Expired execution/approval state is needed beyond the accepted semantics and provenance. Quality result, override, exception and execution event information remain separately traceable (§5.4).
+
+### 5.3 Task information contract and handover (Q199, Q205)
+
+Distinguish compact current verified state from traceable historical events, decisions and referenced supporting evidence. This does not mandate separate physical files, an event-store, database or replay of every event. Persist current state and consistent results regularly in Git in accordance with TASK-03/09/14, using scope-appropriate protected-data controls (§3). Never require full chat histories for recovery or agent handover.
+
+| Logical information group | Minimum responsibility / content |
+| --- | --- |
+| Task definition | Stable identity and parent/related task references, objective/type, project/dependency/environment/operation scope, applicable requirements and completion criteria, deliverable and risk/quality context |
+| Current task state | Lifecycle and execution, suspension cause/next action/resume conditions, current workflow step(s), work packages and their actual results/status, approval and integration/delivery dimensions by applicable scope |
+| Authoritative inputs | Referenced current/pinned source and policy baselines (verified identity, resolved revisions/digests, relevant artifact locations/IDs), applicable scope and controlled context selection (§4.4) |
+| Governance and results | Applicable controls, references to approval/gate/override records, actual verification and results, open issues/gaps/uncertainty, approved deviation and relevant docs/profile changes |
+| Recovery checkpoint | Stable identity, coherent persisted task state plus referenced work/results/revisions, authority and handover evidence; validity/completeness and actual external effects |
+| Task history / evidence | Stable event/decision/review/approval/evidence identities or references, actual timestamp precision and responsible role/actor, relevant state transitions, rationale, outcomes/failures and recovery/termination actions; preserve original history and status changes, no unnecessary duplication |
+
+Persist a structured AI-optimized handover for relevant role or model changes: task and (if applicable) work-package identity, sender/receiving responsibility and scoped assignment, expected deliverables/results, relevant task/source/policy/authorization references, previous outcomes and evidence, unresolved issues/uncertainties, required next actions and applicable controls. Reference existing authoritative task state and evidence rather than copying all content; add recipient-specific information needed to continue. Stable references and selected revisions support agent/model replacement; verify actual current context/authorization before action. The handover describes scope, never grants additional access; no protected data or credentials in persisted artifacts. A human-oriented approval summary can be derived from relevant evidence, not a duplicate full agent transcript or second independent source of truth. Final storage, serialization, schemas and agent-specific responsibility boundaries remain OI-013/014 and §6.
+
+### 5.4 Authorization, approvals, quality and interaction (Q201, Q202, Q204)
+
+Distinguish three human interactions: a decision selects a meaningful alternative or exception; an approval explicitly authorizes defined activity based on its satisfied prerequisites; a notification reports verified state/results and does not by itself require confirmation or grant permission. Proceed with already authorized routine operations without redundant acknowledgement. Where valid and prerequisites met, combine distinct approvals in one user interaction, retaining each independently traceable grant and actual scope, notably low-risk requirements/plan approvals (TASK-12), and exact protected publication and integration approvals where applicable. Do not combine in a way that anticipates missing review, grants production access, elides distinct mandatory gates, converts a status acknowledgment into approval, or broadens spending/permissions.
+
+| Authorization record information | Logical meaning |
+| --- | --- |
+| Identity and decision | Stable approval/gate reference, explicit approver/authority and actual date/time precision, grant/denial/current validity and rationale where relevant |
+| Scope and targets | Permitted role, task/work package, project/repository, environment, operation, affected changes and revision or exact candidate references as applicable (§3.1) |
+| Preconditions / evidence | Applicable requirements, plan, reviewed change set and quality/evidence references, dependencies, risks, permitted exceptions, and required effects |
+| Validity | Conditions that must remain satisfied (including relevant unchanged facts/policies), optional risk-based time limit, scope of recovery alternatives if expressly included; no blanket expiry or repeat approval solely for elapsed time |
+| Invalidation / revision | Cause, effective event, affected scope; revocation, substantive change, supersession, expiry or conflict requires reassessment and renewed approval as applicable. Preserve original record and actual effects; no retroactive proof of consent |
+
+A valid authorization never substitutes for independent technical enforcement (§3), current provider/data rules, applicable review or mandatory approval of another activity. Material change to an approved change set or relevant risk/policy requires appropriate renewed verification and authorization; no blanket permission from task status. Quality risk acceptance is not access permission:
+
+| Quality gate information | Required logical distinction |
+| --- | --- |
+| Criterion and applicability | Mandatory control process and relevant project/task-specific objective; why applicable, risk-based review depth, expected evidence and scope |
+| Actual verification | Executed/not executed, observed result and evidence (e.g. pass, fail or unknown); preserve truthful result, never convert a failure to pass |
+| Quality override | Separate explicit PO decision identifying affected criterion, actual verification, risk, recommendation, rationale, applicable scope, follow-up, review/revocation and reassessment conditions (SCM-17) |
+| Continuation decision | Derived from applicable satisfied criteria or valid scoped accepted risk and all independent authorization/security guards; otherwise block affected activity |
+
+Project-wide overrides remain permitted only when explicitly approved, applicable, reviewable and revocable; default task scope, reassess material risk changes (DEC-075). Legacy gaps remain visible and assessed; no universal coverage threshold or mandatory full remediation before eligible urgent work (SCM-10/16, AC-92). Present risk-proportionate human-readable approval package with exact scope/revisions/change and expected effects, traceable review/verification and documentation references, outstanding deviations/risks, relevant alternatives and justified recommendation. Required independent review responsibility remains distinct from implementation, role selection in §6; no dedicated technical agent or provider implied by this contract.
+
+### 5.5 Consistent persistence, critical effects and recovery (Q206–208)
+
+Persist coherent recovery points at relevant work steps, handovers, approvals, material changes and appropriate intervals during longer activities. A logical checkpoint connects current task state, actual persisted supporting work/results, applicable policy/approval and handover/evidence references to exact verifiable revisions across involved repositories or authorized sources. Verify completeness and recoverability; incomplete/unverified checkpoint cannot be used as if valid. No fixed checkpoint interval, guaranteed maximum work-loss interval, commit per minor action or technical cross-repository atomic transaction mandated. Respect version-controlled task persistence and separate authorization/public disclosure boundaries; use scoped authorized artifact references rather than storing secrets or production data.
+
+Risk-proportionate pre/post evidence for critical or non-reliably-repeatable effects: persist intended operation, authorized scope, applicable approval, expected base/effect and prerequisites before execution; after execution independently verify and persist observed actual effects/revisions and result. Routine eligible activities can be grouped. If outcome is uncertain, stop affected actions, reconcile actual external state and do not blindly repeat or assume rollback. Deterministic checks of refs/digests and known effects are preferred over repeated AI rereading; the local verified checkpoint helper is reference evidence only, not a chosen product implementation.
+
+```mermaid
+flowchart TD
+  U["Explicit user-triggered resume"] --> C["Load latest valid coherent checkpoint"]
+  C --> V["Verify current authority, policies, approvals, refs and actual effects"]
+  V --> D{"Current state reconciled and scope valid?"}
+  D -->|"Yes"| A{"Expected effect already verified?"}
+  A -->|"Yes"| S["Record actual result; skip duplicate action"]
+  A -->|"No; pending eligible work"| N["Resume within valid scope"]
+  S --> N
+  D -->|"Conflict / unknown / invalid / terminated"| E["Hold affected work; report facts, alternatives and required decision"]
+  E -.->|"Reconciled and valid renewed authorization if needed"| V
+```
+
+Recovery starts only with explicit user trigger in the Initial Scope (TASK-16); a second routine approval is unnecessary when compatible current state, authorization, checkpoint completeness, applicable controls and effect verification are established. Reassess relevant scope/revision/policy/quality changes and request renewed authorization where necessary. Distinguish already achieved exact effect, eligible pending operation, partial effect, conflict and unknown outcome; a prior successful effect is not executed again, nor is an ambiguous operation blindly retried. Reapply only when safely established as eligible within current valid scope. If persisted state is inadequate, retain evidence, report the gap, reconcile from authorized sources or obtain a new recovery decision, not invented facts or outdated fallback. No automatic restart/recovery, fixed checkpoint interval or dedicated background manager required initially. Recovery after host loss relies on authorized persisted inputs, external credentials used only through approved mechanisms, and shared infrastructure outcomes; test with old host assumed unavailable without disabling it (DEC-114, AC-11/12/50–52); §8 handles infrastructure responsibilities.
+
+### 5.6 Multi-repository integration and recovery boundaries (Q209)
+
+For coordinated change, record participating repositories, target branches, actual base and reviewed/approved candidate revisions, task/dependency scope, ordered integration steps/prerequisites, expected effects, criteria and independently verified actual effects per repository. Explicitly approve exact reviewed change set and relevant revisions; material subsequent changes require renewed verification/approval (SCM-04/05/13). Publication controls and normal branch-based work remain; PR optional initially. Separate production approval and deterministic production path remain (§3.2).
+
+Plan foreseeable, scoped recovery alternatives where useful, with explicit separate authorization of eligible recovery effects if the PO agrees. A general task/integration approval is not unrestricted rollback or permission to write other repositories. Partial failure or uncertain effect stops affected further integration, including dependent operations; reconcile actual refs/status per target, document verified partial effects and unknowns, evaluate recovery alternatives and recommend; execute recovery only if current authorization explicitly covers that exact case/operation and all guards hold, otherwise seek decision. Do not assume atomicity of multi-repository changes or blanket automatic rollback. Unaffected separately authorized work may continue only if proven independent; aggregate result cannot conceal partial/failed/unknown effects. No automatic retry of an ambiguous write. Verify actual remote state and record resulting effects/revisions before further action or closure.
+
+### 5.7 Completion, termination and scope revocation (Q210, Q211)
+
+Successful completion occurs only when all applicable agreed task-specific completion criteria including necessary reviews/approvals, deliverable persistence and applicable integration/delivery verification are satisfied. If an applicable quality deviation is authorized, preserve actual results and accepted risk; no false success. No separate routine closure approval when closure criteria do not require one; where explicitly required, obtain it. Record actual outcome, evidence references, unresolved issues/follow-up, final applicable revisions and current state. Non-code tasks may complete without an integration/deployment irrelevant to their scope. No automatic next phase or independent follow-on work.
+
+On explicit task termination, immediately prevent pending affected operations from starting; stop active work at safe points, record actual effect or uncertain stop status and preserve results, pending criteria, outstanding requirements, risks, related work packages and follow-up. Request and record PO rationale, identity and actual timestamp precision; termination is distinct from success and does not approve incomplete work, integrate it, delete results, automatically roll back, or cancel approved requirements. Further work needs a new authorized task, not resurrection from an earlier checkpoint.
+
+Revocation of specific approval, role/scope or authorization stops affected and dependent activities; block new affected actions immediately and safe-stop active execution. Independently authorized demonstrably unaffected activities may continue, otherwise conservatively suspend potential affected scope. Preserve actual effects and revocation reason, current state (Suspended while applicable, authorization Invalid) and required recovery/renewal; no continuation until valid renewed authority as required. A scope revocation does not automatically terminate all tasks, approve remediation or erase evidence. Chapter 3 enforcement and §5.5 recovery guard apply. No automatic rollback or unsupported assertion that remote effects have stopped.
+
+### 5.8 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Minimal independent status dimensions and task/work-package structure | DEC-165/170 / Q198, Q203, Q212–213 | TASK-01–02/06/10–11/17–18; AC-46/47/53/54 | OI-012/014; technical state/transition semantics verification; Phase 3/4 |
+| State/history, scoped adaptive workflows, reference handover | DEC-166/167/172 / Q199–200, Q205 | AI-05–08/18–20; TASK-03–05/07–08/11–13/17; SCOPE-06–07; AC-16/35/47/49/53/91 | OI-013/020/024, §6; schemas/mechanisms, Phase 4 initial/target evidence |
+| Approval interactions, validity, quality result/override | DEC-168/169/171 / Q201–202, Q204 | TASK-02/12; SCM-09–13/15–17; SEC-08/13; AC-48/55–59/61–64 | OI-012/014/024; independent review responsibilities §6; Phase 3/4 |
+| Coherent checkpoints, critical intent/effects, recovery | DEC-173/174 / Q206–208 | TASK-03–04/09/14–16; CTX-14; AI-08; AC-11/12/50–52 | OI-006/012/013; §7–8; Phase 3 controls/Phase 4 recovery evidence |
+| Multi-repo integration and recovery | DEC-175 / Q209 | TASK-06/15; SCM-04–05/13–14; AC-59/60/65 | OI-012/024; Phase 3/4; no atomicity requirement |
+| Completion, suspension/termination/revocation | DEC-176/177 / Q210–211 | TASK-07/15/17–18; SEC-08/13/15; SCM-11/17; AC-51–54/63 | OI-012/020/024; technical control and evidence |
+| Block 4 acceptance | DEC-178 / Q213 | Baseline 1.0.0 unchanged | OI-012/013/014/020/024 remain open; logical design accepted, no runtime acceptance |
+
+No new or waived requirement or implementation readiness assertion. Notifications and overview remain Desired / Target (§7; OI-023); agent responsibility and independent role/skill/instruction/tool boundaries continue in §6, detailed technical mechanism/schema, workspace isolation, feasibility and tests in Phases 3–4. The TASK-001 retrospective motivates these accepted logical choices; it is not itself implementation evidence.
 
 ## 6. AI Orchestration
 

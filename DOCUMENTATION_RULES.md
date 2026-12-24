@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.7 |
+| Version | 1.0.8 |
 | Last Updated | 2026-12-24 |
 | Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -134,3 +134,7 @@ Use [scripts/README.md](scripts/README.md) as the authoritative local tool index
 ### Project context and knowledge governance (Q184–195)
 
 See [Logical Architecture §4](AIDevEnv_Logical_Architecture.md#4-project-context--knowledge) for the approved product-neutral logical context hierarchy, rule provenance, compact common metadata (preferred Markdown front matter), modular profile lifecycle, reference-based selective retrieval, shared templates and language governance. Existing project document headers and active German-dialogue/English-documentation conventions remain unchanged; no automatic migration or new schema selected. Do not duplicate substantive knowledge or metadata, treat descriptive metadata as approval, or promote local findings to shared authority without an approved change. Template changes require impact assessment; no blanket rewrite of current or historical artifacts. Private transport ZIP structure follows [scripts/README.md](scripts/README.md#1-conventions).
+
+### Task lifecycle and governance (Q198–213)
+
+See [Logical Architecture §5](AIDevEnv_Logical_Architecture.md#5-task-lifecycle--governance) for distinct current task state and history/evidence, minimal status semantics, scoped approvals and quality override, reference handover, consistent checkpoints, recovery and closure contracts. Maintain traceable actual effects, relevant revisions and approval validity, not duplicate full transcripts or false success. Execution suspension carries reason and required continuation conditions rather than additional status values. This is a logical architecture contract; no physical task schema, repository layout, engine or implementation prescribed. Existing Task Document remains historical reference evidence; no automatic migration or rewriting.

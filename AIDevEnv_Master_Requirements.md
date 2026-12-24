@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.9 |
+| Version | 1.0.10 |
 | Last Updated | 2026-12-24 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 Block 3 governance checkpoint; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 Block 4 governance checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -834,7 +834,7 @@ All ten blocks accepted; independent review of candidate 0.11.0 complete; findin
 The manual documentation migration and reference task [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) (DEC-126–131) closed under Q158 after verified exact integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 and unchanged baseline tag. Preserve historical records; no AIDevEnv platform implementation or infrastructure change.
 
 ### Phase 2 — Product-neutral logical architecture
-Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2, accepted Block 1 (Q164; integration verified under Q168–169), Block 2 (Q182; integration verified under Q183) and Block 3 (Q196). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 4 Task Lifecycle & Governance is next after verified Block 3 checkpoint integration. Approved requirements and acceptance scenarios remain unchanged.
+Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2, accepted Block 1 (Q164; integration verified under Q168–169), Block 2 (Q182; integration verified under Q183), Block 3 (Q196; integration verified under Q197) and Block 4 (Q213). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 5 AI Orchestration is next after verified Block 4 checkpoint integration. Approved requirements and acceptance scenarios remain unchanged.
 
 ### Phase 3 — Technology and economic assessment
 Research current official documentation and verify relevant feature availability, model access, licensing, cost limits, code-server support, orchestration and security properties. Compare at least three coherent setups:
