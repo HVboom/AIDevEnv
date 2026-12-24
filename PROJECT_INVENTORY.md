@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.13 |
+| Version | 1.0.14 |
 | Last Updated | 2026-12-24 |
-| Status | GitHub authoritative catalogue — Phase 2 Block 4 checkpoint |
+| Status | GitHub authoritative catalogue — Phase 2 Block 5 checkpoint |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -28,7 +28,7 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 | [AIDevEnv_Master_Requirements.md](AIDevEnv_Master_Requirements.md) | Requirements, constraints, priorities, responsibility, workshop progress and proposed validation | Requirements | AIDevEnv and provisional external/shared dependency references | Product Owner | Approved Requirements Baseline; confirmed decisions retain status; external infrastructure requirements retained pending authorized transfer; no implementation authorization |
 | [decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) | DEC-001–131: decisions and rationale from Phase 1 and Repository Bootstrap | Historical Decision Log | Phase 1 / Bootstrap | Product Owner | Preserved decisions; interpret effective status and explicit later supersession; closed for new entries |
 | [decisions/AIDevEnv_Phase2_Decision_Log.md](decisions/AIDevEnv_Phase2_Decision_Log.md) | Phase 2 decisions, rationale and references to earlier decisions | Decision Log | Phase 2 | Product Owner | Current phase decision authority, not implementation authorization |
-| [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) | Product-neutral logical design, chapter contracts including task state/authorization/handover/recovery, responsibilities, traceability and workshop resume point | Logical Architecture | Phase 2 | Product Owner | Accepted content by block subject to controlled persistence; not product implementation or technology selection |
+| [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) | Product-neutral logical design, chapter contracts including task state/authorization/handover/recovery and orchestration/role contracts, responsibilities, traceability and workshop resume point | Logical Architecture | Phase 2 | Product Owner | Accepted content by block subject to controlled persistence; not product implementation or technology selection |
 | [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md) | Open and resolved questions, review phases and resolution references | Governance | AIDevEnv | Product Owner | Authority for tracked open issues and their documented status; not a list of accepted requirements |
 | [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) | Changes to the documentation since its initial draft | Traceability | AIDevEnv | Product Owner | Historical record of documented changes; does not override current specifications or decisions |
 | [AIDevEnv_Requirement_Judge_Starter_Prompt.md](AIDevEnv_Requirement_Judge_Starter_Prompt.md) | Task-specific instructions for independent document-only candidate review | Review prompt | Phase 1, Block 10 | Product Owner | Approved review task instructions, not a specification or general platform role definition; judge may create separate report only |

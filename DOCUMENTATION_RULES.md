@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.8 |
+| Version | 1.0.9 |
 | Last Updated | 2026-12-24 |
 | Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -138,3 +138,7 @@ See [Logical Architecture §4](AIDevEnv_Logical_Architecture.md#4-project-contex
 ### Task lifecycle and governance (Q198–213)
 
 See [Logical Architecture §5](AIDevEnv_Logical_Architecture.md#5-task-lifecycle--governance) for distinct current task state and history/evidence, minimal status semantics, scoped approvals and quality override, reference handover, consistent checkpoints, recovery and closure contracts. Maintain traceable actual effects, relevant revisions and approval validity, not duplicate full transcripts or false success. Execution suspension carries reason and required continuation conditions rather than additional status values. This is a logical architecture contract; no physical task schema, repository layout, engine or implementation prescribed. Existing Task Document remains historical reference evidence; no automatic migration or rewriting.
+
+### AI orchestration and role contracts (Q215–227)
+
+See [Logical Architecture §6](AIDevEnv_Logical_Architecture.md#6-ai-orchestration) for modular role/assignment/result contracts, shared references and independent review findings/dispositions. Preserve role-specific outputs and actual independent findings, assigned role, relevant effective revisions and approval/exception provenance. Do not duplicate shared policy or full conversations, combine specialist responsibilities in a single assignment, treat a model switch as independent review proof, or replace reviewer judgment during consolidation. Concrete templates and mechanism mappings remain subject to assessment; existing artifacts are not migrated and no requirements or active project settings are changed.

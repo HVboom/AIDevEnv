@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.4.0 |
+| Version | 0.5.0 |
 | Last Updated | 2026-12-24 |
-| Status | Phase 2 working architecture — Blocks 1–4 accepted (Q164, Q182, Q196, Q213); controlled checkpoint integration required |
+| Status | Phase 2 working architecture — Blocks 1–5 accepted (Q164, Q182, Q196, Q213, Q227); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -29,9 +29,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 | 1 | System Context & Boundaries | §2 | Integrated; Q164/Q168–169 |
 | 2 | Security & Trust Boundaries | §3 | Integrated; Q182/Q183 |
 | 3 | Project Context & Knowledge | §4 | Integrated; Q196/Q197 |
-| 4 | Task Lifecycle & Governance | §5 | Accepted Q213; integration required |
-| 5 | AI Orchestration | §6 | Next after verified Block 4 integration |
-| 6 | Developer Experience | §7 | Open |
+| 4 | Task Lifecycle & Governance | §5 | Integrated; Q213/Q214 |
+| 5 | AI Orchestration | §6 | Accepted Q227; integration required |
+| 6 | Developer Experience | §7 | Next after verified Block 5 integration |
 | 7 | Infrastructure Interfaces & Cost | §8 | Open |
 | 8 | Architecture Consolidation | §9 | Open |
 
@@ -462,7 +462,100 @@ No new or waived requirement or implementation readiness assertion. Notification
 
 ## 6. AI Orchestration
 
-Reserved for Block 5; no design decision recorded here yet.
+### 6.1 Orchestration and logical role separation (Q215, Q221–224)
+
+The Orchestrator is accountable for task coordination: select an adaptive workflow, resolve prerequisites, allocate scoped assignments, coordinate delegation and dependencies, monitor current task state, consolidate results and evidence, communicate decisions and approval requests, and orchestrate authorized routine steps. Delegate specialist work to the relevant specialist responsibility instead of performing it as the Orchestrator. Use deterministic tools for orchestration's own routine checks and actions where suitable. Do not overwrite a specialist's professional result or independent findings; clarify discrepancies through the responsible roles and the applicable decision or review process.
+
+Use the centrally defined logical roles from Master Requirements §4.2 (AI-04/11/13). Each specialist assignment explicitly identifies exactly one logical role, with scope, effective role contract and accountable output. Do not combine independent or other specialist responsibilities in one assignment simply to reduce apparent agent count. Select only the applicable roles for the actual task (AI-20); the catalogue of ten roles does not require ten technical agent instances or every role in every workflow. A reused technical mechanism or model may carry out separate assignments only if each distinct responsibility, scope, evidence and required independence is actually maintained. Effort reduction comes primarily from avoiding unnecessary steps and applying tools/scripts wherever deterministic execution is appropriate, not from erasing role boundaries.
+
+A specialist identifies the need for additional expertise and requests it from the Orchestrator with its purpose, dependencies and expected result. The Orchestrator coordinates the additional scoped assignment if the approved plan and boundaries permit it; obtain authorization if the scope changes. A specialist may use assigned capabilities and tools within the role scope without independently delegating to new agents. Direct Product Owner dialogue with specialists within an assigned task context is supported (AI-12), with relevant outcomes, decisions and approval evidence recorded in the shared task context; the Orchestrator retains overall coordination and state responsibility. Neither direct dialogue nor a support request permits bypassing approvals, expanding access or silently changing task scope.
+
+Parallel execution is adaptive, not the default for all independent-looking work. Assess actual dependencies, conflicting writes, review independence, isolation, scope, model/resource availability, cost, complexity and expected time/quality benefit. Schedule independent analyses concurrently where justified; serialize or explicitly coordinate conflicting interface/repository changes; evidence-dependent review follows the applicable candidate or requirements refinement. Both cross-project task concurrency and within-task agent parallelism remain Desired / Initial (AI-16/17). Independently traceable state and explicit multi-repository coordination remain mandatory where applicable. No background scheduling subsystem or new permissions are implied.
+
+```mermaid
+flowchart TD
+  PO["Product Owner"]
+  OR["Orchestrator — coordinate, assign, consolidate"]
+  S1["Specialist assignment — one applicable role"]
+  S2["Additional specialist — one applicable role"]
+  RV["Independent review assignment — applicable role"]
+  CAP["Scoped reusable capabilities and tools"]
+  CTX["Verified project/task context, contracts, handover and evidence"]
+  PO <--> OR
+  PO <-.-> S1
+  PO <-.-> RV
+  OR <--> S1
+  OR <--> S2
+  OR <--> RV
+  S1 --> CAP
+  S2 --> CAP
+  RV --> CAP
+  OR --> CAP
+  OR <--> CTX
+  S1 <--> CTX
+  S2 <--> CTX
+  RV <--> CTX
+```
+
+This diagram illustrates logical interactions, not arbitrary peer delegation, complete shared context replication, or selected runtime instances. Dotted links represent direct PO dialogue in assigned scope; the same scoped option applies to all applicable specialists. Context retrieval and writes are subject to §§3–5; use authorized references and recipient-specific handover rather than a full conversation. Independent review sees the reviewed target and relevant evidence, not the creator's conclusions as authoritative instructions.
+
+### 6.2 Mechanism-neutral capabilities (Q216)
+
+Define the logical responsibility and required capability before selecting its realization. Terms are logical descriptions, not provider-specific runtime names.
+
+| Concept | Logical meaning and boundary |
+| --- | --- |
+| Role | Accountable, separately identifiable responsibility with defined output and boundaries; an assignment is not a permanent technical agent. |
+| Capability | What must be achievable to fulfill a responsibility, including inputs, outcomes, constraints and evidence; may combine mechanisms. |
+| Agent | Separately addressable AI reasoning/execution responsibility where independent reasoning, context or assignment is needed. Model configuration applies when AI is used. |
+| Skill | Reusable guidance or capability package; may use instructions, tools or scripts. Not a grant of independent authority. |
+| Instruction | Behavior, task framing, rules and context guidance; not sufficient to enforce a permission boundary. |
+| Hook | Event-bound invocation or control at defined lifecycle points; validate existing authorization, do not create it or infer approval from invocation. |
+| Tool / script | Implemented capability; prefer existing deterministic tools/scripts for reproducible routine actions, verification, structured metadata/diff/ref retrieval and processing when AI reasoning is unnecessary. |
+
+Select the least complex adequate mechanism based on actual demonstrated capability, quality, independence, scope enforcement, reliability, maintainability and cost. AI reasoning covers judgment, alternatives, semantic analysis and other tasks where deterministic operation is inadequate; use reviewed reliable deterministic routines rather than repeatedly generating one-off commands for equivalent work. No assumption of dedicated technical agents for all roles, a new orchestration engine, generic hook infrastructure or custom tooling. All mechanisms remain subject to §3; prompts, configuration labels, hooks or model instructions are not enforcement proof. Evaluate existing mechanisms and fallback under the accepted security boundary before considering custom implementation. This is the logical application of the TASK-001 retrospective, not a mandated platform or new requirement.
+
+### 6.3 Role and assignment contracts (Q224–225)
+
+The central versioned role contract describes one logical role. Reference shared policy, reusable standards, skills and instructions rather than copying all their content into each role. Controlled project-specific adaptations follow §4; mandatory inherited policies and security/approval controls remain effective. Model/provider configuration is separate (§6.4). Keep the role contract compact, with enough explicit framing to ensure consistency and reliable selective retrieval; no mandatory file format or provider prompt-assembly implementation.
+
+| Logical information | Required purpose |
+| --- | --- |
+| Role identity and revision | Stable role, effective version/provenance and allowed project-specific adaptations. |
+| Purpose and responsibility | Accountable function, expected outcome, boundaries and non-responsibilities. |
+| Capabilities | Required abilities, relevant reusable instruction/skill/tool references and conditions for use. |
+| Inputs and outputs | Necessary context/evidence and standard result contract with role-specific deliverable format or template references. |
+| Quality and governance | Role-specific criteria, applicable independent review, constraints, authority boundaries and escalation/handback conditions. |
+
+A role assignment binds the effective role contract to a specific task/work package, assignment purpose, scope and approved targets/revisions, permitted mechanisms/dependencies, necessary context/evidence references, expected output and completion criteria under §5. It does not create access or override the task approval. Use relevant effective refs and record deviations; successor or model replacement can reconstruct the assignment from persistent material. Results use a common core of identifiable assignment/role, actual outcome, deliverables and revisions, evidence or finding references, limitations/unresolved items and necessary next action, with role-specific deliverables/templates as appropriate. Reuse the §5.3 handover and current task state/evidence contracts instead of inventing a second state vocabulary or copying entire artifacts. The Orchestrator consolidates relevant outcomes without making unsupported success claims or substituting its own professional output. Concrete role/assignment/result schemas, resolution and enforcement mechanisms remain Phase 3/4 assessment.
+
+### 6.4 Model and provider strategy (Q217–220)
+
+Provider/model independence is a logical design constraint (AI-10 Mandatory / Initial), not proof of actual portability or multi-provider operation (AI-02 Desired / Initial). Separate provider/model-specific configuration and authentication mechanisms from role, task and persistent document semantics. Each AI agent needing model configuration has an effective configured default (AI-03). Resolve centrally maintained role/default configuration and explicit authorized project/task overrides according to §4, avoiding redundant configuration copies. Record effective selected provider/model and relevant override/deviation with reason and applicable scope, without embedding secrets or unnecessary provider details into product artifacts.
+
+The PO and Orchestrator may select a suitable alternative within explicitly approved provider/model, security, cost and task boundaries (AI-15); no additional routine consent inside a valid approved selection scope. If suitability, authorized data flow, availability or forecast cost is inadequate/uncertain, apply §3/§5 stop and escalation; selection outside approved boundaries requires the PO's decision. No automatic routing, unapproved subscription, uncontrolled fallback, hidden quality downgrade or spend commitment. Prefer models suited to the role, complexity, expected quality, risk, time and cost. §8 addresses aggregate budgets and usage controls.
+
+For independent AI reviews, use a different model from the reviewed activity as the accepted architectural standard (Q217 B/Q218 A). A same-model review remains possible under AI-19 only as a justified, explicitly PO-approved exception with independently maintained review responsibility and context; document the applicable scope and rationale. Merely switching agent instances or models does not establish independence; verify actual model identity and independent evaluation. The model-change standard is a logical choice implementing the unchanged baseline, not a requirement to use multiple providers or a revision of AI-19. PO's positive experience with model changes is practical observation, not measured project proof. Additional benefit of changing provider is an unverified hypothesis, not a required switch or approved purchase.
+
+Phase 3 assesses actual available models, replaceability, role-config/default and override support, data/auth flows, cost and limitations. Phase 4 proposes representative comparable tasks with known requirement gaps and implementation defects, independent review contexts, same-model versus different-model and, where allowed/available, different-provider cases; compare relevant identified and missed findings, false positives, useful recommendations, quality, effort, time and cost. Control relevant inputs, independence and candidate differences; distinguish model diversity from provider diversity. Scope detailed tests and any provider expenditure separately. Do not infer proof, provider choice or readiness from this comparison plan.
+
+### 6.5 Independent review and finding resolution (Q217–218, Q226)
+
+Apply Master Requirements AI-18/19, SCM-09–17 and §5.1/5.4. A proportionate Requirements Reviewer independently challenges the development task's requirements, objectives, proposed directions, alternatives, assumptions, completeness, consistency, risks and acceptance criteria before applicable approval. Relevant implementation changes have an independent review responsibility distinct from implementation, including relevant code, tests, documentation and controlled changes; depth is risk-proportionate, including the permitted simplified editorial review where applicable. Use the actual target and effective criteria, evidence and relevant authoritative context; ensure findings and judgments are independently identifiable and avoid treating the creator's interpretation as authority. A different model is the standard described in §6.4; different-provider benefit remains to be verified. No guarantee that every defect will be found.
+
+The reviewer records traceable findings with stable identity, reviewed scope/revision, relevance/severity, criterion or requirement reference where applicable, rationale, evidence, uncertainty and recommendation/action. The responsible specialist responds to each applicable finding, traces actual changes or reasons for disagreement, and provides the new target/evidence. The Orchestrator coordinates without rewriting reviewer results or claiming acceptance. The independent review responsibility checks the corrections and affected areas. A targeted re-review is appropriate for controlled localized changes with known limited impact; perform a full re-review where changes are extensive or impact is uncertain. Findings and dispositions remain identifiable, with actual outcome and residual risk; no automatic closure/acceptance just because work was attempted. The PO decides scope/requirement changes and explicit risk acceptance, preserving actual verification results and required independent controls (§5.4). Material changes require renewed applicable review/approval before integration. No separate unneeded repeated verification when unchanged evidence remains valid.
+
+### 6.6 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Specialist assignment, orchestration, delegation/direct interaction and adaptive parallelism | DEC-180/184–187; Q215, Q221–224 | AI-01/04–09/12/14/16–17/20; TASK-05–07/10; AC-27–29/31–32/35 | OI-002/006/020/023; actual role separation, scheduling/control and isolation; Phase 3/4 |
+| Mechanism-neutral reusable capabilities and compact modular role/result contract | DEC-181/188; Q216, Q225 | AI-04–08/11/13; CTX-04/07/13; TASK-05/07/13; COST-12; AC-27/49/64/84 | OI-002/013/014/015; mappings, effective configuration, reuse and scoped safeguards |
+| Model selection, review model diversity and overrides | DEC-182/183; Q217–220 | AI-02–04/10/15/18–19; SEC-10–12; COST-04/12; AC-30/33–34/67/84 | OI-004/024; actual feasibility, quality/model/provider comparison and cost |
+| Independent review, findings and risk-oriented re-review | DEC-182/189; Q217–218, Q226 | AI-18–20; SCM-09–17; TASK-02/07/12; AC-33–35/55/57–59/61 | OI-024/014/020; independently identifiable findings and quality gates/evidence |
+| Block 5 acceptance | DEC-190; Q227 | Baseline 1.0.0 unchanged | OI-002/004/013/014/020/024 remain open; logical design accepted, no runtime acceptance |
+
+The logical orchestration decisions are accepted; no provider/model, agent framework, physical role/artifact format, hook implementation or runtime is selected. Technical capability, enforcement, quality and cost evidence remain open. Developer interaction, workspace continuity and target notifications/overview follow in §7; aggregate cost and infrastructure interfaces in §8; consolidate architecture, issue dispositions and Phase 3 questions in §9 without automatic phase transition.
 
 ## 7. Developer Experience
 
