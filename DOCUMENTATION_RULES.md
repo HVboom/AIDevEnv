@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.9 |
+| Version | 1.0.10 |
 | Last Updated | 2026-12-24 |
 | Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -142,3 +142,7 @@ See [Logical Architecture §5](AIDevEnv_Logical_Architecture.md#5-task-lifecycle
 ### AI orchestration and role contracts (Q215–227)
 
 See [Logical Architecture §6](AIDevEnv_Logical_Architecture.md#6-ai-orchestration) for modular role/assignment/result contracts, shared references and independent review findings/dispositions. Preserve role-specific outputs and actual independent findings, assigned role, relevant effective revisions and approval/exception provenance. Do not duplicate shared policy or full conversations, combine specialist responsibilities in a single assignment, treat a model switch as independent review proof, or replace reviewer judgment during consolidation. Concrete templates and mechanism mappings remain subject to assessment; existing artifacts are not migrated and no requirements or active project settings are changed.
+
+### Developer interaction and evidence (Q229–237)
+
+See [Logical Architecture §7](AIDevEnv_Logical_Architecture.md#7-developer-experience) for client-independent verified task context, layered evidence and task-centered interaction, explicitly initiated exceptional manual intervention with essential boundary checks, and Desired / Target event notifications/overview. Present concise verified state/evidence references with authorized access to original artifacts. Do not create a new progress authority or duplicate task statuses; preserve actual manual-change effects and review/approval provenance. Notifications reference the verified task context for decisions/approvals, without sensitive content or direct channel approval. No new UI or documentation format required.

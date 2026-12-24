@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.5.0 |
+| Version | 0.6.0 |
 | Last Updated | 2026-12-24 |
-| Status | Phase 2 working architecture — Blocks 1–5 accepted (Q164, Q182, Q196, Q213, Q227); controlled checkpoint integration required |
+| Status | Phase 2 working architecture — Blocks 1–6 accepted (Q164, Q182, Q196, Q213, Q227, Q237); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -30,9 +30,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 | 2 | Security & Trust Boundaries | §3 | Integrated; Q182/Q183 |
 | 3 | Project Context & Knowledge | §4 | Integrated; Q196/Q197 |
 | 4 | Task Lifecycle & Governance | §5 | Integrated; Q213/Q214 |
-| 5 | AI Orchestration | §6 | Accepted Q227; integration required |
-| 6 | Developer Experience | §7 | Next after verified Block 5 integration |
-| 7 | Infrastructure Interfaces & Cost | §8 | Open |
+| 5 | AI Orchestration | §6 | Integrated; Q227/Q228 |
+| 6 | Developer Experience | §7 | Accepted Q237; integration required |
+| 7 | Infrastructure Interfaces & Cost | §8 | Next after verified Block 6 integration |
 | 8 | Architecture Consolidation | §9 | Open |
 
 The approved workshop method applies: clarify genuine unresolved decisions, consolidate after the PO confirms answers complete, obtain explicit approval per block, and preserve separately traceable publication and integration gates. Proceed with approved routine work without redundant confirmations. See [Documentation Rules](DOCUMENTATION_RULES.md) and the [Phase 2 Starter Prompt](AIDevEnv_Phase2_Starter_Prompt.md). The accepted TASK-001 retrospective (§11) is input to later design decisions, not automatically a new product requirement or a technology choice.
@@ -559,7 +559,70 @@ The logical orchestration decisions are accepted; no provider/model, agent frame
 
 ## 7. Developer Experience
 
-Reserved for Block 6; no design decision recorded here yet.
+### 7.1 Client-independent interaction and verified context (Q229)
+
+The PO can work from iPad and desktop against the same authoritative project, task state and revisions, including source, diffs, tests, documentation, progress and approvals (DX-01/04–06, AC-01). Client-specific presentation and mechanisms may differ; equivalent relevant development capabilities and access to evidence are mandatory, not identical interfaces. The preferred IDE and existing browser-based client are Desired / Initial preferences (DX-02/03); actual client selection remains Phase 3. Do not prescribe a custom UI, management service or additional client technology.
+
+On reconnect, device change or new session, identify the most recently applicable authorized working context and verify its current project/task identity, scope, authoritative refs/revisions, relevant persisted state and valid approvals (§§4–5). Present the selected context unambiguously, ask only where ambiguous, conflicting, stale or not authorized; do not silently select another project or task. Reconstruct from persistent inputs rather than conversation history, manual archives or local-client-only state. Selection/reconstruction of context is not initiation of a task or permission to resume execution. A suspended task requires the controlled explicit user-triggered resume under §5.5; old approval cannot be resurrected. If already running and safely supported, show its current verified state rather than starting duplicate execution.
+
+Client-independent task continuation is Desired / Initial (DX-10); prefer existing safe capabilities when justified by cost/complexity. If not delivered, controlled pause and mandatory recovery from persisted state remain sufficient (AC-01/03/12/21). Continuing work without a connected client remains subject to existing scope, approval, stop, security and resource controls. No dedicated scheduler, automatic restart or queue is required initially; equivalent capability does not mean uninterrupted execution or a particular client. Single-user initial scope remains.
+
+### 7.2 Logical workspace and explicit manual intervention (Q230, Q233)
+
+A task-specific logical workspace identifies the task/work package, participating repositories, authorized targets/refs and revisions, working material and applicable scope, independent of the client. Where multiple tasks or assignments are active, select the technical isolation appropriate to dependency, write overlap, risk, consistency, security and recovery requirements (§§3, 5–6). A shared actual project workspace/checkout for compatible sequential work or demonstrably safe read-only/independent work is permissible; when conflicts or security risks cannot be excluded, isolate affected mutable work or sequence it instead. Technical separation, checkout/worktree or alternative mechanisms and resource effects remain to be evaluated; no mandatory new workspace instance for every task. Agents interact with actual project workspaces, not routine archive upload/copy-back. Workspace identity does not grant authorization or permit cross-project access.
+
+Normal development is instruction-driven; no routine manual source modifications by the user (DX-08). Manual intervention is a consciously and explicitly initiated exceptional activity (DX-09). The normal workflow assumes no undeclared manual edits; avoid continuous monitoring/polling or repeated checks solely for hypothetical manual changes. When the PO requests manual intervention, identify affected task/workspace/targets and relevant scope/authorization, safely suspend affected execution and prevent conflicting writes before intervention; unrelated demonstrably independent authorized work can continue. Record the manual change and actual state/effects using the existing task/change evidence; determine impact and applicable review/approval before the user-triggered controlled continuation.
+
+Keep checks at essential applicable boundaries such as recovery/resumption, reviewed revision/approval validation and integration (§5.4–5.6); prefer minimal deterministic ref/revision/workspace/diff verification. This minimizes special manual-change checks without removing mandatory authorization, integrity or review guards. An unexpected observed mutation or conflicting/stale state must be reconciled, not presumed harmless because no intervention was declared. For undeclared or uncertain changes, stop affected work where necessary and resolve actual scope and effects; no silent overwrite or unauthorized adoption. No requirement for continuous file watching, real-time same-artifact collaboration or additional manual intervention process where no such event occurs.
+
+### 7.3 Task-centered instructions, evidence and approvals (Q231, Q232)
+
+Use natural instruction-driven interaction. The Orchestrator interprets the user's instruction within the verified context: clarification, correction, question, authorized continuation or new/separately scoped task. Clarify ambiguity rather than infer new authorization; initiate a new task record or scoped work package only when appropriate under §5. Relevant instructions, changed requirements and decisions follow applicable refinement, review, approval and persistence gates. A user message is not blanket implementation consent. Direct interaction with assigned specialists remains available under §6.1 and does not bypass shared state or approvals.
+
+Provide layered access to existing authoritative artifacts and evidence, without forcing a particular UI:
+- Overview: relevant task/result summary, progress, outstanding actions, risks, limitations and decision/approval needs; actual verified state rather than presumed success.
+- Detail: traceable findings, relevant changes, tests, explanation, review outcomes and decision/approval context (including options, consequences and recommendation where required, DX-11).
+- Original evidence: authorized source, diffs, test results, documentation, reviewed revisions, decisions and relevant persisted artifacts by reference, not redundant full transcripts or copies.
+
+Enable equivalent access from iPad and desktop; use scoped retrieval, compact summaries and appropriate detailed views when requested. Preserve applicable approvals, independent review and security boundaries even if the user intervenes. Reuse the §5 approval, evidence and state contracts and §6 specialist outputs. No second source of truth for progress or decision state; no custom UI or automatic publication. Existing onboarding scenarios (DX-12) continue under §4 and approved scope, without unnecessary project restructuring.
+
+### 7.4 Notifications and cross-project overview (Q234–236; Desired / Target)
+
+Notifications are event-based and configurable at appropriate scope, using current verified state and relevant events from §5 (DX-13). The target capability should convey action required (decision or approval), inability to continue, completion, and material risk or forecast budget-limit alerts. Critical forecast/stop controls remain separately required under COST and §8; a notification is not a substitute for actually suspending affected activity. Routine steps or agent transitions do not trigger active notifications by default. Allow less urgent events to be summarized to avoid noise; distinguish necessary event delivery from optional configuration, avoid repeated notifications of unchanged status where feasible, and preserve relevant actual status/required next action. No notification delivery failure may grant authority to proceed or be treated as user acknowledgment. Use minimal permitted information and a reference to the authorized task context; no protected data/secrets, unapproved destinations or new access through a message. Channels and actual delivery/latency/availability remain later evaluation; active notification even without connected client is Desired / Target, not a Milestone 1 requirement.
+
+The target consolidated cross-project task overview (DX-14) is action-oriented: prioritize required decisions/approvals and blocked/suspended work requiring attention, show active work and completed tasks with relevant results, assigned roles/agents and meaningful progress. Support project-specific filtering and details by reference, restricted to authorized projects/tasks. Derive displays from verified current task state, reason, next action, outcome and event references; do not define additional task statuses, progress authority or implicit access through hierarchy. An overview does not itself permit action on any task. Existing mandatory per-task access to evidence and progress (DX-05) remains Initial even if the consolidated overview is deferred. Do not mandate a dedicated dashboard or other custom service.
+
+Notifications direct the PO to the relevant verified task context. Decisions and approvals occur in that context through existing controls (§5.4), not directly in the notification channel; message delivery, read receipt or acknowledgment is not authorization. Interactive notification-channel approvals may be considered later only through a separately justified and approved extension with equivalent scope, identity, evidence and approval controls. This is not a new requirement or selected implementation.
+
+```mermaid
+flowchart TD
+  IP["iPad client"]
+  DT["Desktop client"]
+  UX["User interaction — instructions, evidence, decisions, approvals"]
+  TC["Orchestration and shared verified task context"]
+  WS["Actual project workspace and artifacts — scoped isolation"]
+  NT["Notifications and cross-project task overview — Desired / Target"]
+  IP <--> UX
+  DT <--> UX
+  UX <--> TC
+  TC <--> WS
+  TC --> NT
+  NT -. "Reference to task context, not approval" .-> UX
+```
+
+Arrows express logical responsibilities and interaction, not prescribed UI or separate service instances. Use scoped context and real evidence, not client-local transcripts. Notifications/overview are optional for Initial delivery in accordance with their Desired / Target classification.
+
+### 7.5 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Verified context selection and equivalent client capabilities; pause/recover vs optional continuation | DEC-192; Q229 | DX-01–06/10; AI-08; TASK-03–04/15–16; AC-01/03/12/21/52 | OI-003/006; Phase 3 clients and controls, Phase 4 device-switch/recovery evidence |
+| Workspace and explicitly initiated manual intervention with minimal essential checks | DEC-193/196; Q230, Q233 | DX-04/06/08–09; SEC-02/04/08; AI-09/16–17; TASK-06/14–16; SCM-02–04/08; AC-04/05/20/24/31–32/51/59/64 | OI-006/012/015; isolation mechanisms and actual conflict/recovery tests |
+| Task initiation and layered evidence/decision interaction | DEC-194/195; Q231–232 | DX-04–05/08/11–12; AI-01/12/20; TASK-01–02/05/07/10; SCM-15; AC-20/22–23/28/47–48/61 | OI-003/020/024; client feasibility, approval and evidence tests |
+| Event-based notifications, actionable overview and task-context-only approvals | DEC-197–199; Q234–236 | DX-05/11/13–14; TASK-01–02/07/11/17; COST-09; SEC-08/12; AC-22/25–26/83 | OI-023; Desired / Target notification/overview feasibility, channels, filters and later selected delivery evidence |
+| Block 6 acceptance | DEC-200; Q237 | Baseline 1.0.0 unchanged | OI-003/006/023 remain open; logical design accepted, no runtime acceptance |
+
+The logical interaction, context and workspace contracts are accepted. No client, workspace implementation, notification channel, dashboard, background execution service or new interface is selected or authorized. Aggregate cost controls, infrastructure/application evidence interfaces and operational responsibility follow in §8; overall risks, traceability and Phase 3 questions in §9.
 
 ## 8. Infrastructure Interfaces & Cost
 

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.11 |
+| Version | 1.0.12 |
 | Last Updated | 2026-12-24 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 Block 5 accepted; controlled integration required |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 Block 6 accepted; controlled integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -200,10 +200,10 @@ The following map is the current status and phase-routing authority; earlier sec
 | --- | --- | --- | --- | --- | --- |
 | OI-001 | Open | No | Phase 3; Phase 4 evidence | Logical hierarchy and rule resolution defined; compare actual repository representations and implications, preferred independent repository hypothesis, no topology selected. AC-06/36/37/39. | DEC-118; DEC-153–154/159 |
 | OI-002 | Open | No | Phase 3; Phase 4 evidence | Logical role, capability and orchestration boundaries defined (§6); evaluate existing agent/skill/instruction/hook/tool mechanisms, suitability, reuse and actual enforcement; no chosen framework. | DEC-121; DEC-180–181/184–188 |
-| OI-003 | Open | No | Phase 3; Phase 4 tests | Assess selected clients; demonstrate iPad–desktop–iPad same task state and recovery. | DEC-116/121 |
+| OI-003 | Open | No | Phase 3; Phase 4 tests | Logical verified context selection, equivalent client interaction and layered evidence defined (§7); assess actual clients and demonstrate iPad–desktop–iPad same task/revisions/state, pause/recovery or if delivered safe continuation. | DEC-116/121; DEC-192/194/195 |
 | OI-004 | Open | No | Phase 3; Phase 4 tests | Model/provider configuration, authorized overrides and review model diversity standard defined (§6); compare real capabilities, cost, provider data/auth flows, replacement and incremental quality benefit of provider diversity. Same-model exception under Q218. | DEC-115/121/123; DEC-182–183 |
 | OI-005 | Open | No | Phase 2 / 3; Phase 4 tests | Applicable CHF 150/250 ceilings, pre-spend forecasts/commitments, lag, warnings and stop feasibility; reconcile actuals. | DEC-110/111 |
-| OI-006 | Open | No | Phase 2 Block 6 / Phase 3; Phase 4 tests | Logical adaptive concurrency and independent task coordination defined (§6); developer workspace continuity/isolation, interruption/recovery controls and actual concurrency evidence remain. | DEC-116; DEC-186 |
+| OI-006 | Open | No | Phase 3; Phase 4 tests | Logical adaptive concurrency (§6), task-specific workspace isolation and explicitly initiated manual intervention with minimal essential verification (§7) defined; assess actual isolation, conflicts, interruption/recovery and parallel work evidence. | DEC-116; DEC-186/193/196 |
 | OI-007 | Open | No | Phase 3 / 4; before setup; Phase 2 Block 7 evidence interfaces | Logical environment and authorization boundary defined in Logical Architecture §3. Verify current-host isolation, indirect privileged paths, contrasting staging controls and no production agents. | DEC-109/113/121; DEC-143/144/149–150 |
 | OI-008 | Open | No | Infrastructure project; Phase 2 interface / Phase 3 assessment | Compare reproducible provisioning inputs, prerequisites, secrets exclusion and safe re-execution; separate project evidence. | DEC-114/118 |
 | OI-009 | Open | No | Infrastructure project; Phase 3 / 4 | Assess representative workload capacity, growth, cost and production non-interference. | DEC-118 |
@@ -220,7 +220,7 @@ The following map is the current status and phase-routing authority; earlier sec
 | OI-020 | Open | No | Phase 3; Phase 4 initial tests; Target when realized | Adaptive task, work package and orchestration with one role per specialist assignment and task-specific selection defined (§§5–6); retain urgent onboarding scenario and Target-only reusable definitions; feasibility/control/tests remain. | DEC-119/120/124; DEC-167/170/176/178; DEC-180/186–187 |
 | OI-021 | Closed (logical scope) | No | Phase 2 Block 2 — complete (Q183 verified) | Q181/Q182 define future authorized non-production administration while preventing direct and indirect production access; Logical Architecture §3.5. Technical assessment/validation under OI-007/015; no implementation. | DEC-077/078; DEC-149/150 |
 | OI-022 | Closed | No | Phase 1 closed | All requirements classified; independent findings accepted; explicit release approval DEC-125. | DEC-109–125 |
-| OI-023 | Open | No | Phase 2 | Desired / Target notification and cross-project overview design. | DEC-059/065–066 |
+| OI-023 | Open | No | Phase 3 assessment; Target delivery / later evidence | Logical configurable event notification, action-oriented authorized cross-project task overview and verified-context approval boundary defined (§7); concrete channel/view mechanisms, delivery and evidence remain Desired / Target. | DEC-059/065–066; DEC-197–199 |
 | OI-024 | Open | No | Phase 3; Phase 4 tests | Logical approval/quality, model-diversity standard with scoped exception, independent review and finding/re-review responsibilities defined (§§5–6); concrete controls, reviewer suitability and evidence remain. | DEC-112/120; DEC-167–169/171/175/177–178; DEC-182/189 |
 | OI-025 | Open | No | Phase 3; Phase 4 tests | Logical profile entry/modularity, selective incremental update/full rebuild and urgent onboarding defined in §4; technical formats, selection and efficacy/evidence remain. | DEC-124; DEC-156–158/163 |
 | OI-026 | Open | No | Phase 2; separate project; Phase 4 evidence plan; Phase 7 | Dependency contributor/interface, Milestones 1/2 evidence ownership, valid inputs and authorized specification transfer. Verify isolation before setup. | DEC-109/114 |
@@ -250,3 +250,7 @@ Block 3 actual integration verified under Q197 (DEC-164). Q198–212 and Q213 ac
 ## 20. Phase 2 — Block 5 architecture handoff
 
 Block 4 actual integration verified under Q214 (DEC-179). Q215–226 and Q227 acceptance (DEC-180–190; Logical Architecture §6) establish orchestration/specialist separation, one logical role per specialist assignment with adaptive task-specific role selection, mechanism neutrality, deterministic routine tooling, role/assignment/result contracts, model defaults/controlled overrides, different-model review standard with justified explicit same-model exception, provider diversity comparison hypothesis, delegation, direct PO dialogue, adaptive parallelism and risk-proportionate independent re-review. OI-002/004/013/014/020/024 remain open for concrete mechanisms, formats, control and evidence as routed in §14; OI-006/015 linked for isolation and enforcement. No issue added or closed; 23 open and three closed; unchanged baseline and no technology choice or implementation. Block 6 developer interaction/workspace/evidence and target notification/overview (OI-003/006/023) follows verified Block 5 integration.
+
+## 21. Phase 2 — Block 6 architecture handoff
+
+Block 5 actual integration verified under Q228 (DEC-191). Q229–236 and Q237 acceptance (DEC-192–200; Logical Architecture §7) establish verified client context selection, task-oriented logical workspaces and proportional isolation, layered task evidence, natural instruction-driven task initiation, explicit manual intervention with minimal required checks, and Desired / Target notifications and action-oriented task overview with approvals in the verified task context. OI-003/006/023 remain open as routed in §14 for concrete realization and evidence; no issue added or closed, 23 open and three closed. Q237 explicitly requests direct private transport preparation/delivery for PO-controlled upload without another chat approval; actual publication/integration verification remains necessary before Block 7. No baseline change, selected implementation or new interface.
