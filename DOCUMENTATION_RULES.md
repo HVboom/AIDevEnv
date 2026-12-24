@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.11 |
+| Version | 1.0.12 |
 | Last Updated | 2026-12-24 |
 | Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -150,3 +150,7 @@ See [Logical Architecture §7](AIDevEnv_Logical_Architecture.md#7-developer-expe
 ### Infrastructure capability evidence and costs (Q238–249)
 
 See [Logical Architecture §8](AIDevEnv_Logical_Architecture.md#8-infrastructure-interfaces--cost) for decoupled provisioning/operation, verified reusable environment profiling and targeted re-qualification, independent recovery ownership with reference-installation shared acceptance evidence, and simple manual-first cost data with actual/estimated/committed cost, reporting lag and required budget guards. Reference accountable outcome/evidence rather than duplicating infrastructure/app artifacts; generic product capability needs are distinct from the concrete reference-installation requirements. No mandated general coupled project interface, readiness report, new environment profile file or billing schema. Never store credentials or production data in AI context; future automated collection remains an option, not a change to mandatory cost controls. No claims of actual runtime isolation, recovery, cost enforcement or spend authorization.
+
+### Architecture consolidation, review and handoff (Q250–256)
+
+Maintain the single structured [Logical Architecture](AIDevEnv_Logical_Architecture.md) with compact primary full-ID traceability, contract/evidence references and risks. [Phase 2 Completion Summary](AIDevEnv_Phase2_Completion_Summary.md) is a derived handoff/closure record and [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md) the conditional next-phase instructions. Do not duplicate the requirements or their evidence in these artifacts. A private review candidate is separately identified by exact base, versions/tree and manifest; not authoritative current state. Preserve independent reviewer findings, dispositions and material re-review provenance; no publication, release, closure or Phase 3 invocation inferred from candidate approval. No runtime acceptance claims for merely logical coverage.
