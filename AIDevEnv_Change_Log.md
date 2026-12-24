@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.12 |
+| Version | 1.0.13 |
 | Last Updated | 2026-12-24 |
-| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 6 checkpoint; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 7 checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -497,3 +497,9 @@ Q215–226 and Q227 acceptance (DEC-180–190, Logical Architecture §6) define 
 Q228 authorized exact Block 5 publication/integration through the existing deterministic Git transport; PO reported pushed and actual main and phase2/block-05-ai-orchestration were verified at e14e4e192b070df5d5a060c6054adad2c78ebb78, expected tree cd5e833848d491ad764c6d78589fbcd410161a09, unchanged baseline tag. Record DEC-191; no verification-only commit.
 
 Q229–236 and Q237 acceptance (DEC-192–200, Logical Architecture §7) define verified context selection and equivalent capabilities across clients, task-specific logical workspace with proportional technical isolation, layered evidence, natural instruction-driven task initiation, explicitly initiated exceptional manual intervention and minimal required checks, configurable event notifications, action-oriented cross-project overview (both Desired / Target), and approval through verified task context rather than notification channels. OI-003/006/023 remain open for concrete mechanisms and evidence; no issues added or closed, 23 open and three closed. All 150 requirements and 92 acceptance scenarios unchanged; no requirement reclassification, code/test changes, IDE/workspace/notification technology selection, spending, implementation or Phase 3 authorization. Q237 explicitly requests direct reviewed transport for PO-controlled publication/integration without another approval interaction; actual integration not yet claimed and must be verified before Block 7. No general future gate change. Update affected navigation, inventory/profile, Documentation Rules pointer and resume guidance.
+
+## 1.0.13 — 2026-12-24 — Phase 2 Block 7 architecture checkpoint
+
+Q237 authorized direct reviewed Block 6 transport for PO-controlled publication/integration; PO reported integrated and actual main and phase2/block-06-developer-experience verified at 942494437d0305f22c521a11fe4ade7ce137e16e, tree c20ec0ce8a7c8b60b8ed9f360b38d68451ff7af6, unchanged baseline tag. Record DEC-201; no verification-only commit.
+
+Q238–248 and Q249 acceptance (DEC-202–213; Logical Architecture §8) establish product infrastructure independence with reference-installation external/shared outcomes unchanged, verified environment profiling with targeted re-qualification, independent recovery/operator/application ownership and reference staged evidence, manual-first cost data and Desired / Future Extension collection automation option (mandatory cost visibility, forecast/warning/stop unchanged), common flexible monthly budget, risk-proportionate estimates, distinct usage bounds, paced warning/optional reserve, short-cancellable contract preference, profiled resource-aware orchestration and application-owned common operational standards Desired / Target. OI-005/007–011/019/026 remain open for concrete assessment and evidence; no issues added or closed, 23 open and three closed. All 150 requirements and 92 acceptance scenarios unchanged; no requirement reclassification, code/test changes, new required project interface/report/schema, chosen infrastructure/model/provider, spending, implementation or Phase 3 authorization. Q249 approves direct exact reviewed transport delivery for PO-controlled publication/integration without another chat approval; verify actual effect before Block 8. No general future gate change. Update affected architecture, navigation, inventory/profile, documentation pointer and resume guidance.

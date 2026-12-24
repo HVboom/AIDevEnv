@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.6.0 |
+| Version | 0.7.0 |
 | Last Updated | 2026-12-24 |
-| Status | Phase 2 working architecture — Blocks 1–6 accepted (Q164, Q182, Q196, Q213, Q227, Q237); controlled checkpoint integration required |
+| Status | Phase 2 working architecture — Blocks 1–7 accepted (Q164, Q182, Q196, Q213, Q227, Q237, Q249); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -31,9 +31,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 | 3 | Project Context & Knowledge | §4 | Integrated; Q196/Q197 |
 | 4 | Task Lifecycle & Governance | §5 | Integrated; Q213/Q214 |
 | 5 | AI Orchestration | §6 | Integrated; Q227/Q228 |
-| 6 | Developer Experience | §7 | Accepted Q237; integration required |
-| 7 | Infrastructure Interfaces & Cost | §8 | Next after verified Block 6 integration |
-| 8 | Architecture Consolidation | §9 | Open |
+| 6 | Developer Experience | §7 | Integrated; Q237 and verified checkpoint |
+| 7 | Infrastructure Interfaces & Cost | §8 | Accepted Q249; integration required |
+| 8 | Architecture Consolidation | §9 | Next after verified Block 7 integration |
 
 The approved workshop method applies: clarify genuine unresolved decisions, consolidate after the PO confirms answers complete, obtain explicit approval per block, and preserve separately traceable publication and integration gates. Proceed with approved routine work without redundant confirmations. See [Documentation Rules](DOCUMENTATION_RULES.md) and the [Phase 2 Starter Prompt](AIDevEnv_Phase2_Starter_Prompt.md). The accepted TASK-001 retrospective (§11) is input to later design decisions, not automatically a new product requirement or a technology choice.
 
@@ -56,7 +56,7 @@ flowchart TD
   MP["Managed projects — project-owned products and knowledge"]
   DEP["External project dependencies — scoped access"]
   SVC["External services — AI, source control, workspaces"]
-  INF["Infrastructure project — verified environment outcomes"]
+  INF["Infrastructure operator/provider — verified environment outcomes"]
   RH["Approved release handover"]
   H["Human authorization & initiation"]
   DD["Project-specific deterministic delivery"]
@@ -88,7 +88,7 @@ Arrows represent logical interactions or exchanges, not credentials, unrestricte
 | Managed project | Its functional and technical product requirements, project-specific knowledge, tests, quality objectives, deployment and application-specific recovery procedures | Explicit task scope and authorized changes; no implicit cross-project grants |
 | External Project Dependency | Its own authoritative source, interface and deliverable evidence | Explicitly declared, necessary and authorized relationship; no full onboarding required for scoped read-only use |
 | External Service | Contracted or otherwise authorized capabilities such as models, source control and supporting workspaces | Consume approved functionality without assuming control of provider operation; provider choices and actual integration assessed later |
-| Infrastructure project | Reproducible provisioning, hosting, host migration and infrastructure evidence | AIDevEnv consumes verified prerequisites and contributes workload needs, recoverable task/project state and its part of environment isolation |
+| Infrastructure operator/provider (reference installation: separate infrastructure project) | Provisioning, hosting, host migration and infrastructure evidence | AIDevEnv verifies required capabilities and contributes workload needs, recoverable task/project state and its part of environment isolation; no mandatory project coupling (§8) |
 | Production delivery operator / process | Separately authorized human-initiated deterministic execution using the approved release and project-specific procedure, initially | No AI agents in production; no implied deployment authorization from a development or integration approval |
 
 The infrastructure project may itself be a Managed Project while supplying external/shared outcomes to AIDevEnv. These relationships are independent of access and task authorization. Application-specific monitoring and diagnostics remain application-owned; common operational information standards and cross-application evaluation remain Desired / Target (SCOPE-03/04).
@@ -106,7 +106,7 @@ Each contributing project is responsible for its deliverable and authoritative e
 - Milestone 1: applicable internal Mandatory / Initial outcomes and current-host External Dependency/Shared prerequisites, after verified environment isolation and separately authorized setup.
 - Milestone 2: remaining mandatory new-host reconstruction, recovery and migration outcomes from their accountable projects. Outstanding mandatory outcomes remain due, not waived, passed or reclassified.
 
-A shared cross-project acceptance-management capability is an optional future architectural possibility if demonstrated need warrants it; it is not a new requirement or selected design. Detailed interfaces, formal external specification transfer, recovery inputs and acceptance evidence remain open under OI-026 and §8. Actual isolation, capacity, reconstruction and runtime evidence have not been established by the workshop.
+A shared cross-project acceptance-management capability is an optional future architectural possibility if demonstrated need warrants it; it is not a new requirement or selected design. Section 8 defines outcome/capability and evidence boundaries without requiring a formal coupled project interface (Q238–240); OI-026 retains concrete reference-installation dependencies, recovery inputs and acceptance evidence. Actual isolation, capacity, reconstruction and runtime evidence have not been established by the workshop.
 
 ### 2.5 Production release handover (Q163)
 
@@ -626,7 +626,81 @@ The logical interaction, context and workspace contracts are accepted. No client
 
 ## 8. Infrastructure Interfaces & Cost
 
-Reserved for Block 7; no design decision recorded here yet.
+### 8.1 Decoupled infrastructure capability and evidence boundary (Q238–239)
+
+AIDevEnv defines its product-neutral needs for a usable, secured development and operational environment: required execution capabilities, authorized access and separation (§3), workspace functionality/continuity (§7), resource and recoverability prerequisites (§5), dependency boundaries, and necessary evidence. How infrastructure is supplied, provisioned and operated is independent of the product. AIDevEnv does not require the existence of a separate infrastructure **project**, a project-to-project API, mandated readiness report/file, synchronous orchestration, specific provisioning tool or particular infrastructure topology. A local or externally operated environment may satisfy the same applicable product needs. Do not prescribe provisioning implementation or provide a general infrastructure manager in AIDevEnv.
+
+Distinguish generic product architecture from the approved concrete reference-installation acceptance scope. The separate infrastructure provisioning project remains the reference-installation contributor and additional pilot under DEC-099–101/109. The approved INF-01–14 external/shared requirements, agreed DigitalOcean fresh-droplet reconstruction, current-host prerequisite verification, 1–2 h restoration target excluding production application data, migration/cutover/retirement approvals and common budget remain binding for that baseline; none is removed, reclassified or treated as an internal AIDevEnv provisioning capability. Other adopters may supply suitable infrastructure independently; the logical product does not require them to reproduce the PO's installation method. No new hosting decision, permission or actual installation authorized.
+
+Verify applicable infrastructure prerequisites from trustworthy, authorized evidence appropriate to each outcome. Evidence may include existing reviewed operator documentation, actual safe prerequisite or capability tests, referenced evidence from the accountable reference project or other valid sources. No universally mandatory report schema, source system or coupled handshake. Distinguish the required capability, observed outcome, evidence/revision and uncertainty; a profile declaration or provider claim is not proof of actual isolation or enforcement. Mandatory first-time checks, current-host isolation before setup, independent security enforcement and any applicable acceptance tests remain necessary (§§2–3).
+
+Keep reusable verified environment information and/or evidence references in the applicable profiling context (§4.5), logically an Environment Profile, not a mandated new artifact or duplicate authority. Include only relevant environment identity/scope, available execution capabilities, restrictions and resource bounds, prerequisite/evidence provenance and conditions for validity, gaps and required follow-up. Record only non-sensitive information or authorized references; never credentials or production data. Reuse valid previously verified evidence rather than performing full infrastructure checks on every task. The PO can explicitly trigger the relevant partial re-profile when conditions change; perform targeted reassessment if relevant changed conditions, observed conflicts, expired/inapplicable or insufficient evidence are detected. Continue necessary scope/revision/authorization/security checks at applicable boundaries and stop affected activity if required capabilities or evidence cannot be verified. No routine full polling or assumption that the absence of a user change report guarantees an unchanged safe environment. Details of profile representation, evidence collection, actual validation and capacity remain OI-007/025/026.
+
+```mermaid
+flowchart TD
+  AE["AIDevEnv — required capabilities, workload and recovery needs"]
+  EP["Applicable environment profile — verified facts and evidence references"]
+  INF["Independent infrastructure operator/provider"]
+  APP["Application project — application installation, recovery and operations"]
+  PO["PO — scoped approvals, accepted reference outcomes"]
+  AE <--> EP
+  INF -->|"Available capabilities / authorized evidence"| EP
+  APP -->|"Application-owned prerequisite / evidence references"| EP
+  PO --> AE
+  PO --> INF
+  PO --> APP
+```
+
+Arrows represent logical outcome and evidence relationships, not mandatory technical communications, direct live access, infrastructure provisioning or an access grant. The reference-installation infrastructure project is one possible operator; evidence may be supplied by the PO or other authorized sources. Production remains outside the AI execution/data boundary.
+
+### 8.2 Recovery, external outcome ownership and acceptance (Q240)
+
+AIDevEnv owns recoverable project/task information, persistent handover, relevant policy/approval and evidence references, actual source revisions, and controlled task recovery independent of original chat, agent or host (§§4–5). The infrastructure operator owns reproducible installation and infrastructure/service restoration, identities, external prerequisites and authorized provisioning configuration. Application projects own application-specific installation, operating configuration and verifiable production data backup/recovery. Maintain independently useful information and procedures at the responsible authority; no central copy of all application artifacts or mandatory generalized project-wide recovery coordinator. Operator/provider arrangements and application ownership may vary for other installations.
+
+For the approved reference installation, verify the shared complete restoration outcome INF-04/08 through coordinated accountable evidence, including usable development/services and coherent task/project state. Use valid authorized external inputs, repository refs and approved credential mechanisms; rehearse assuming old host unavailable without disabling it. The infrastructure project measures complete restoration on fresh droplet against 1–2 h excluding restoration of production application data; AIDevEnv contributes recovery evidence and detects stale/conflicting or already-applied effects (§5.5). Production data recovery procedures, application function/data integrity, incremental migration and controlled retirement remain separately owned and evidenced; separate applicable approvals for migration, live cutover and old host retirement, no automatic rollback mandate. No production agents or protected data to AI, no permission to operate or disable real hosts.
+
+Reuse §2.4 logical outcome/evidence contract for the reference installation: required outcome/ID, accountable contributor, due milestone, verified status and authoritative evidence reference/gaps. Milestone 1 current-host applicable mandatory internal and external/shared prerequisites, including verified isolation before any separately authorized setup; Milestone 2 remaining mandatory fresh-host reconstruction, recovery and migration outcomes, no waiver or false pass (DEC-109/114). Mapping and verification of external outcomes are not mandatory runtime collaboration or internal provisioning. Actual source-specific inputs, environment readiness, timing, safe interrupted provisioning, capacity and migration evidence remain for the responsible projects, Phase 3 assessment/Phase 4 evidence plan and actual execution only after authorization.
+
+### 8.3 Resource and workload suitability (Q247)
+
+Consider relevant verified capacity and resource bounds in the applicable profile (§8.1) when selecting task/role/model/workspace and safe parallelism (§§5–7). Choose feasible work, sequence or suspend where resources or isolation cannot support concurrent work, and escalate relevant capability changes rather than automatically allocating new capacity. The operator owns continuous infrastructure administration, service monitoring, sizing and capacity expansion; AIDevEnv does not require a separate continuous infrastructure monitoring/autoscaling mechanism. Representative workload and applicable concurrency assessments (including no uncontrolled production interference) and relevant targeted checks remain mandatory for the reference installation (INF-13, AC-78), as do verified isolation and security controls. Use safe non-production evidence and authorized non-sensitive resource information, not unchecked production access or production data. Re-profile changed limits, assess actual operating effort and cost. Shared hosting remains Desired / Initial where all required security, capacity and operational outcomes can be proven; separate hosting alternative retained. No selected topology, resource expansion or spend authorization.
+
+### 8.4 Cost visibility, budget and usage boundaries (Q241–246)
+
+Maintain a common logical cost view for the approved environment; no complex initial billing subsystem or detailed per-task accounting requirement. The PO initially maintains cost information as simply as possible to gain representative usage experience. Prefer reliable available provider evidence; manual provider-level records/estimates and existing provider controls are acceptable where sufficiently current, traceable and reliable for required budget checks. Reconcile estimates/commitments with reported actuals; no false precision or assumed provider budget enforcement. Automated collection/consolidation is a Desired / Future Extension **architectural option** (Q241/Q244), not a new requirement or deferral of Mandatory / Initial COST-03/07/09. Actual detailed project/task attribution remains Desired / Future Extension COST-08.
+
+| Logical cost information | Purpose |
+| --- | --- |
+| Applicability and allowance | Effective configured period, common ceiling, approved migration or exception scope, validity and evidence; separate expense/commitment approval where needed. |
+| Provider and recurring costs | Identify monthly costs per provider including known fixed subscriptions, infrastructure and required recurring services; actuals and remaining commitments. |
+| Variable usage and costs | Reported incurred amounts, relevant usage/metering, estimated unreported consumption, expected upcoming cost and separately pending commitments. Avoid double counting overlap. |
+| Reliability | Observation/reporting period, provenance, estimates and lag/uncertainty; reconcile with available actuals, identify missing data. |
+| Forecast and remaining available amount | Account for fixed and variable actual/estimated consumption, unpaid/pending commitments and foreseeable incremental cost within applicable period; optional controlled reserve or sublimits. |
+
+Fixed recurring/committed costs reduce the available common budget before discretionary flexible use; a common total does not assume all providers are metered or allow transferring already committed subscription capacity. Optional configurable provider/task sub-budgets or reserve, not rigid monthly allocations per provider or mandatory separate budget per task. The reference normal total is CHF 150/month; during an explicitly approved migration CHF 250 total/month including regular costs and overlap (not additive), automatically return to CHF 150 on migration end. Separate prior explicit expenditure approval above applicable ceiling; no separate expenditure approval within it when the operation is otherwise authorized. Paid non-open-source development software exception remains explicitly justified, separately approved and budgeted (COST-10); commercial AI/hosting services permitted within normal rules. Cost allowance never authorizes subscriptions/contract changes, task execution, procurement, environment changes, migration, cutover or retirement. Other deployments may configure their own budget while the reference baseline is unchanged.
+
+Distinguish financial cost and usage/capacity limitations (subscriptions/quotas, model access, tokens/rate limits, infrastructure resources). A non-incremental-cost subscription task may still exhaust available usage; an unavailable or unsuitable model is not automatically replaced by a lower-quality model or a new cost-bearing service. Apply §6.4 scoped alternatives and escalate if no suitable authorized option. Model/tool selection considers quality, risk, actual cost and capacity, with deterministic routine actions/reuse preferred when suitable. Avoid redundant context, unnecessary workflows, calls and speculative optimization. Provide meaningful risk-proportionate estimates for foreseeable costly tasks and commitments; not a mandatory per-order budget or exhaustive per-call accounting.
+
+Use configurable early warnings for consumption pace and forecast, optional reservation for remaining activities, and review high-intensity early-month work consciously. No fixed daily or weekly allocations or assumed uniform throughput; intensive periods may be appropriate within available approved scope. Before further incremental cost-incurring work, assess remaining total including pending commitments, forecast and uncertainty with sufficiently current information (DEC-110/111). Warn in time and stop affected further cost-incurring activity at forecast breach or unresolved material uncertainty; preserve current results and surface options (e.g. reconciliation, deferral, safe authorized alternative or explicit additional spending approval). No silent quality downgrade, unapproved commitment, automatic cost limit breach or claim of provider hard-limit guarantees. Proven independent authorized work without affected incremental spending may continue if safe. Reuse §5 state and approval controls; warnings and stop remain Mandatory / Initial even if input data are initially manually supplied and active external notifications/overview remain Desired / Target (§7.4). Technical mechanism for budget evaluation, provider latency, enforceability and stop evidence remains Phase 3/4; use simple adequate controls and dependable existing tools rather than a bespoke cost platform.
+
+During the introduction/pilot prefer flexible consumption options and short-cancellable contracts; evaluate usage, actual costs, role quality, limitations and operational effort before larger commitments or long-term contracts. Such commitments require demonstrated benefit and explicit authorization; no purchase, price assumption or provider selection now. Phase 3 compares coherent alternatives including relevant infrastructure, subscriptions, variable model usage, terms/licensing, enforcement/lag, capacity and operating effort. Phase 4 proposes representative low/high usage and costly-task, quota/forecast/unknown-consumption, warning/stop, actual reconciliation and migration-ceiling scenarios (AC-13/81–86) subject to approved scope; gain cost experience before selecting further automation. No need to impose provider-specific hard controls where not supported, but inability to satisfy required budget safeguards must be surfaced, not silently waived.
+
+### 8.5 Application-owned operations and compatible standards (Q248)
+
+Operational monitoring and application-specific diagnostics remain application-owned (SCOPE-03 Mandatory / Initial). Shared technology-independent standards for comparable operational information and cross-application evaluation (SCOPE-04 Desired / Target) are a logical compatibility objective; applications own implementing, providing and operating their agreed information and interfaces. AIDevEnv may assist development of those standards/functions in scoped authorized non-production work but does not become a central production monitoring or diagnostics service. Exact common conventions, information formats and evaluation mechanisms remain for later assessment/approval. Use permitted non-sensitive/non-production or appropriately synthetic evidence; production data and secrets must not be sent to AI, and production remains agent-free. No privilege expansion or application access from an operational standard. No Initial cross-application platform, runtime collection or selected implementation.
+
+### 8.6 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Infrastructure capability/evidence independence and selective profile reuse | DEC-202/203; Q238–239 | SCOPE-01; INF-01–08/10–14; CTX-16–17; SEC-08/09/12; AC-10/15/77/87 | OI-007/008/025/026; current-host isolation before setup, actual capability/evidence and reference project inputs |
+| Independent recovery ownership with reference staged acceptance | DEC-204; Q240 | INF-01–04/07–11/14; TASK-03–04/14–16; AC-11/12/14–15/73–76/79/87 | OI-008/010/011/012/026; reference project verification, recovery timing and migration evidence |
+| Simple manual cost information first, future automated collection, common flexible envelope, estimates, paced warnings/stop and contract preference | DEC-205–210; Q241–246 | COST-01–12; AI-10/15/20; DX-11/13; AC-13/81–86/88 | OI-004/005/011; provider visibility/enforceability, model limits, actual costs, terms and representative initial tests |
+| Profile-based resource-aware coordination, operator capacity | DEC-211; Q247 | INF-05–06/12–13; AI-16–17/20; COST-06/12; AC-77–78/84 | OI-006/007/009; capacity, interference/isolation evidence, alternative topology comparison |
+| Application-owned operation and compatible Target standards | DEC-212; Q248 | SCOPE-03–04; SEC-09/12; AC-17/80 | OI-019; formats and later Target evidence, no Initial central service |
+| Block 7 acceptance | DEC-213; Q249 | Baseline 1.0.0 unchanged | OI-005/007–011/019/026 remain open; logical design accepted, no infrastructure, spending or runtime acceptance |
+
+Complete the overall responsibility/contract/evidence model, risks, issue dispositions and Phase 3 comparisons in §9. Separate actual reference-installation outcomes from product features, and preserve all Mandatory / Initial, Desired / Initial, Target and Future classifications. No automatic Phase 3 transition or implementation.
 
 ## 9. Architecture Consolidation & Traceability
 

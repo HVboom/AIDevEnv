@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.10 |
+| Version | 1.0.11 |
 | Last Updated | 2026-12-24 |
 | Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -146,3 +146,7 @@ See [Logical Architecture §6](AIDevEnv_Logical_Architecture.md#6-ai-orchestrati
 ### Developer interaction and evidence (Q229–237)
 
 See [Logical Architecture §7](AIDevEnv_Logical_Architecture.md#7-developer-experience) for client-independent verified task context, layered evidence and task-centered interaction, explicitly initiated exceptional manual intervention with essential boundary checks, and Desired / Target event notifications/overview. Present concise verified state/evidence references with authorized access to original artifacts. Do not create a new progress authority or duplicate task statuses; preserve actual manual-change effects and review/approval provenance. Notifications reference the verified task context for decisions/approvals, without sensitive content or direct channel approval. No new UI or documentation format required.
+
+### Infrastructure capability evidence and costs (Q238–249)
+
+See [Logical Architecture §8](AIDevEnv_Logical_Architecture.md#8-infrastructure-interfaces--cost) for decoupled provisioning/operation, verified reusable environment profiling and targeted re-qualification, independent recovery ownership with reference-installation shared acceptance evidence, and simple manual-first cost data with actual/estimated/committed cost, reporting lag and required budget guards. Reference accountable outcome/evidence rather than duplicating infrastructure/app artifacts; generic product capability needs are distinct from the concrete reference-installation requirements. No mandated general coupled project interface, readiness report, new environment profile file or billing schema. Never store credentials or production data in AI context; future automated collection remains an option, not a change to mandatory cost controls. No claims of actual runtime isolation, recovery, cost enforcement or spend authorization.
