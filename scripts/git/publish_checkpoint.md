@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Repository maintenance tool documentation |
-| Version | 0.1.1 |
-| Last Updated | 2026-12-20 |
-| Status | Fixture-tested helper; Block 1 real delivery verified; local tool, not product implementation |
+| Version | 0.1.2 |
+| Last Updated | 2026-12-24 |
+| Status | Fixture-tested helper; Blocks 1–2 real delivery verified; local tool, not product implementation |
 | Owner | Majo (Product Owner) |
 | Purpose | Explain the manifest contract and safe execution/recovery of an approved documentation checkpoint. |
 
@@ -49,4 +49,4 @@ This process uses ordinary non-force Git pushes, with immediate pre-/post-checks
 
 Text output has named fields; JSON output provides their equivalent structured representation. Expected success statuses: `DRY_RUN_OK`, `INTEGRATED`, `ALREADY_INTEGRATED`. In dry-run the candidate commit ID is provisional. Upon nonzero exit, do not repeat the apply operation automatically: assess the reported `REMOTE_MAIN`, `REMOTE_BRANCH`, `REMOTE_BASELINE_TAG` and the actual repository before deciding whether the existing authorization permits resumption. An exact previously published branch can be reused; a conflicting branch is not overwritten. Do not send credential values or raw authentication traces to AI.
 
-The local test runner uses disposable bare Git repositories and a shim that blocks non-fixture network operations. Run it through Bash; see [test script](../test/git/publish_checkpoint_test.sh). 18 disposable fixture cases passed. Actual live GitHub writes are separately verified from GitHub after the user performs the approved transport; the first real Block 1 integration was independently verified at df16221c99aab2b20a67a4b18f574eb34be8aa6c (DEC-140/141).
+The local test runner uses disposable bare Git repositories and a shim that blocks non-fixture network operations. Run it through Bash; see [test script](../test/git/publish_checkpoint_test.sh). 18 disposable fixture cases passed. Actual live GitHub writes are separately verified from GitHub after the user performs the approved transport; real Block 1 integration was independently verified at df16221c99aab2b20a67a4b18f574eb34be8aa6c (DEC-140/141), and Block 2 integration at a4e0b40df699ca7e395239d2d616ec7433b3baae (DEC-151).

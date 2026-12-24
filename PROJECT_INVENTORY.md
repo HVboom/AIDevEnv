@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.11 |
-| Last Updated | 2026-12-20 |
-| Status | GitHub authoritative catalogue — Phase 2 Block 2 checkpoint |
+| Version | 1.0.12 |
+| Last Updated | 2026-12-24 |
+| Status | GitHub authoritative catalogue — Phase 2 Block 3 checkpoint |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -49,7 +49,7 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 
 ## 3. Repository maintenance tools
 
-Local reusable tools approved for inclusion under Q170–173/Q182; not AIDevEnv product implementation, platform-wide topology or authority to execute. Retrieve only for relevant maintenance tasks.
+Local reusable tools integrated and verified under Q170–173/Q182–183; not AIDevEnv product implementation, platform-wide topology or authority to execute. Retrieve only for relevant maintenance tasks.
 
 | Artifact / Path | Purpose | Type | Scope | Owner | Authority / Usage |
 | --- | --- | --- | --- | --- | --- |

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Logical Architecture |
-| Version | 0.2.0 |
-| Last Updated | 2026-12-20 |
-| Status | Phase 2 working architecture — Blocks 1–2 accepted (Q164, Q182); controlled checkpoint integration required |
+| Version | 0.3.0 |
+| Last Updated | 2026-12-24 |
+| Status | Phase 2 working architecture — Blocks 1–3 accepted (Q164, Q182, Q196); controlled checkpoint integration required |
 | Owner | Majo (Product Owner) |
 | Purpose | Define product-neutral responsibilities, boundaries, information, interactions and contracts that satisfy the approved Requirements Baseline. |
 
@@ -27,9 +27,9 @@ Use the following sequence, accepted under Q159. Q160 establishes one structured
 | Block | Topic | Chapter | Status |
 | --- | --- | --- | --- |
 | 1 | System Context & Boundaries | §2 | Integrated; Q164/Q168–169 |
-| 2 | Security & Trust Boundaries | §3 | Accepted Q182; integration required |
-| 3 | Project Context & Knowledge | §4 | Next after verified Block 2 integration |
-| 4 | Task Lifecycle & Governance | §5 | Open |
+| 2 | Security & Trust Boundaries | §3 | Integrated; Q182/Q183 |
+| 3 | Project Context & Knowledge | §4 | Accepted Q196; integration required |
+| 4 | Task Lifecycle & Governance | §5 | Next after verified Block 3 integration |
 | 5 | AI Orchestration | §6 | Open |
 | 6 | Developer Experience | §7 | Open |
 | 7 | Infrastructure Interfaces & Cost | §8 | Open |
@@ -202,14 +202,120 @@ SCOPE-02 is Mandatory / Target, not an initial implementation deliverable. Futur
 | Environment roles and staging validation | DEC-144 / Q175, Q177 | SCM-07; INF-05–06; SEC-01/04/09/13; AC-10/15/65/69 | OI-007/015; compare configurations, verify isolation before setup; Phase 3/4 |
 | Classified data and controlled technical identities | DEC-145–146 / Q176, Q178 | SEC-05/07/10–12; AC-66–68 | OI-004/013/015; provider/auth mechanisms and synthetic evidence |
 | Common threat model and project-specific risk controls | DEC-147 / Q179 | SEC-01–15; AC-65–71 | OI-015; §§4–8, Phase 3/4 |
-| Future administrative scope | DEC-149 / Q181 | SCOPE-02; SEC-03/08/09/13; SCM-18; AC-65/72 if applicable | OI-021 logical question resolved on Q182 checkpoint integration; technical verification under OI-007/015, no implementation |
+| Future administrative scope | DEC-149 / Q181 | SCOPE-02; SEC-03/08/09/13; SCM-18; AC-65/72 if applicable | OI-021 logical question resolved on verified Q183 checkpoint integration; technical verification under OI-007/015, no implementation |
 | Block 2 acceptance | DEC-150 / Q182 | SEC-01–15; approved Baseline 1.0.0 unchanged | Technical feasibility and acceptance evidence not demonstrated; see Open Issue Log §14 |
 
 The common and external/shared evidence ownership established in §2.4 applies. Isolation prerequisites remain due before Milestone 1 setup; new-host isolation and remaining outcomes are due at Milestone 2. No baseline requirement or acceptance scenario is waived. The use of a deterministic repository maintenance helper (DEC-142) is a local workshop practice, not evidence of the implemented logical architecture or tool choice for the product.
 
 ## 4. Project Context & Knowledge
 
-Reserved for Block 3; no design decision recorded here yet.
+### 4.1 Logical context hierarchy and ownership (Q184, Q191)
+
+A flexible single-parent hierarchy comprises a shared platform policy context, optional intermediate grouping/domain contexts and managed project contexts. Each non-root context has exactly one parent, with no inheritance cycles. A grouping context may hold shared standards and conventions without becoming a managed software project or requiring all managed-project artifacts. The platform standards context is logically distinct from the managed AIDevEnv product context; layers and responsibilities do not dictate one repository per node. A managed project may also provide a parent context. Explicit dependency relationships are independent of hierarchy and may cross branches of it; ownership and authority follow §2.3 and CTX-05–12.
+
+```mermaid
+flowchart TD
+  ROOT["Shared platform context — common policies, roles, standards, templates"]
+  GROUP["Optional domain / grouping context"]
+  P1["Managed project A"]
+  P2["Managed project B"]
+  P3["Managed AIDevEnv project"]
+  T["Scoped task context"]
+  ROOT -->|"Inheritance"| GROUP
+  ROOT -->|"Inheritance"| P3
+  GROUP -->|"Inheritance"| P1
+  GROUP -->|"Inheritance"| P2
+  P1 -.->|"Explicit dependency; not inheritance or access grant"| P2
+  P1 -->|"Relevant authorized information"| T
+  P2 -.->|"Scoped authorized dependency information only"| T
+```
+
+Arrows represent logical context inheritance, directed dependencies and selection only. They are not permissions, file paths or chosen deployment topology. Dependent projects own their directional dependency declarations and required access scopes; the dependency target owns its exposed interface/facts. Parent views reference or derive from those declarations without competing authority. Access to a dependency, including transitive dependencies or a coordinated write across projects, is allowed only within the independently enforced task scope (§3.1).
+
+**Repository representations to assess (CTX-03; AC-06):**
+
+| Candidate representation | Advantages | Trade-offs and limitations |
+| --- | --- | --- |
+| Separate repositories with explicit context and revision references (preferred Phase 3 investigation hypothesis, Q191) | Preserve independent project releases, ownership and independently scoped repository access; support existing independent projects | Context resolution and cross-repository changes need explicit references, verifiable policy baselines and coordinated integration; no implied atomic multi-repo update |
+| Monorepo with logical context metadata | Common revision and coordinated changes within that repository; fewer repository references for shared content | Coupled repository lifecycle, potentially more complex scoped access and selective retrieval; releases may require additional conventions |
+| Parent repository with submodules / explicit linked repositories | Independent target histories and pinned relationships can represent a coordinated revision set | Additional Git lifecycle, checkout/update/permission complexity; submodule linkage is not rule inheritance or access authorization |
+
+Assess compatibility with flexible hierarchy, existing projects, rule resolution, access isolation, exact revision recovery, multi-repo failure handling, operational effort and cost in Phase 3. Independently versioned repositories remain the preferred investigation hypothesis, not a selected topology or mandatory repository-per-context mapping. Technical feasibility and evidence remain OI-001 (Phase 3 / Phase 4); no repository creation or restructuring.
+
+### 4.2 Rule resolution and scoped knowledge (Q185, Q194)
+
+The following logical contract distinguishes applicable scope, authority and effective rule; it does not prescribe a schema, serialization, central runtime or physical store.
+
+| Information | Responsibility and resolution |
+| --- | --- |
+| Mandatory policies | Applicable shared/parent/project mandatory constraints accumulate; no narrower context, task, dependency, role adaptation or default may weaken them. Unresolvable conflict blocks affected activity and is reported |
+| Inherited defaults | Most specific permitted default applies; an intentional override is explicitly identifiable and traceable to its inherited source, scope and effective value. Approved scoped rules apply routinely without redundant per-task approvals |
+| Additive guidance | Supplements applicable rules within authorized scope; no conflicting addition may override a higher-priority constraint |
+| Policy baseline | Task records applicable policy sources, exact revisions, scope/classification and effective rules/overrides or stable references to their resolution; relevant changes trigger impact assessment and renewed authorization where required (§5) |
+| Role/skill/instruction adaptations | Shared definitions reused; local adaptations limited to permitted project/descendant scope, not sibling or shared definitions, without weakening mandatory constraints (§6) |
+
+Resolution follows authorized ancestry, rule classifications and explicit permitted adaptations, not retrieval order or arbitrary document proximity. Missing or conflicting policy evidence must be resolved before affected work. Task scope and actual enforcement remain distinct (Chapter 3). Rules, templates and task-specific operating instructions have distinct responsibilities; document text, metadata, generated output, examples and contextual data do not themselves grant authority (SEC-14).
+
+Use centrally maintained versioned templates with controlled project-specific adaptations/extensions (DOC-12). Refer to applicable template identity/revision and permitted adaptation where needed; documents created from a template are project-owned artifacts, not live copies of template content. A new template revision does not automatically rewrite earlier documents or require a blanket migration; assess impact and authorize required changes. Applicable mandatory policies remain effective regardless of template lifecycle.
+
+### 4.3 Knowledge artifacts, metadata and source authority (Q187, Q188)
+
+| Artifact | Logical responsibility |
+| --- | --- |
+| README | Concise entry and human/AI orientation |
+| Project Inventory | Catalogue of existing artifact identities, locations, purpose, scope, owners and authority/use; not a duplicate of detailed content |
+| Project Profile | AI-oriented compact map of responsibilities, components/capabilities, interfaces/dependencies, relevant knowledge/data/test sources, gaps and revision references; not a competing product specification or access grant |
+| Product Documentation / User Documentation | Current approved functional and technical product definition / separately maintained user-facing information appropriate to the audience |
+| Requirements, decisions, open issues and change history | Approved requirements where applicable; historical rationale, stable decision/status references, unresolved questions and traceable change records; no silent history rewrite |
+| Task context | Individual authorized requirements, policy baseline, plan, state, scoped references and handovers (§5), not shared product state |
+| Descriptive metadata | Compact document identity/type, scope, version/status, and relevant discovery cues (topics, brief summary, references when useful); not a duplicate substantive document or evidence of granted permissions |
+
+Keep one authoritative location for each kind of information and distinguish approved intended state, observed facts, estimates, gaps and review results. Document/implementation discrepancies need explicit resolution (DOC-13). A common minimum metadata model supports selective retrieval and is extensible by artifact type/project under mandatory policies. Markdown front matter is the preferred representation for Markdown metadata, not a mandated platform-wide technology or final schema. Avoid duplicate maintenance of identical header and front-matter values. Describe enough to locate relevant material, not restate its contents. Actual governing repository ref, commit/blob/revision and source authority must be verified independently; a self-declared version or status does not establish approval, integrity or authorization. Existing document headers are not migrated by this decision. No additional inventory format or storage/index technology is prescribed.
+
+Each managed project has a stable profile entry point (reference name PROFILE.md) that can link to independently maintained thematic profile fragments where justified by size, responsibilities and use. Single document or modular presentation does not change the logical contract; neither a .profile/ folder nor specific metadata syntax is selected. Inventory and source references remain traceable; avoid redundant machine-readable copies of the same inventory before justified (DEC-028). Missing, uncertain and outdated information must be explicit, not inferred as verified.
+
+### 4.4 Selective, reproducible task context (Q186, Q189)
+
+```mermaid
+flowchart TD
+  T["Task and independently authorized scope"]
+  V["Verify authority, scope, refs, effective policies"]
+  F["Deterministic preselection — metadata, profile, inventory, revisions"]
+  AI["AI semantic selection / gap identification"]
+  R["Retrieve needed authorized content or sections"]
+  CT["Reference-based task context and handover"]
+  T --> V --> F --> AI --> R --> CT
+  CT -.->|"Expand only when needed and authorized"| V
+```
+
+The task records source identity, authoritative owner/reference, resolved revision or content digest as applicable, effective policy baseline and relevant location/section/ID references. Selective retrieval uses relevant portions of verified sources rather than retaining whole projects, complete conversations, historical example collections or redundant document copies; unchanged verified references may be reused. Context assembly initially combines deterministic checks/filtering (e.g. identities, scope, metadata, revisions and policy resolution) and AI-assisted semantic selection of genuinely necessary information. AI may request additional context within authorization, never change the independently enforced access scope. Metadata is subject to source verification and the trust rules of §3. Context gaps or relevant revision/policy changes require clarification or impact assessment before affected work resumes. Trace actual historical sources and do not silently substitute an outdated revision for current governing context.
+
+A scoped, authorized snapshot may supplement references where necessary for reliable recovery, for example when an external source cannot be reliably versioned or recovered. Preserve origin, captured revision/time precision and limitations, subject to protected-data controls, without reconstructing missing facts or duplicating entire sources by default. No context tool, indexing service or retrieval implementation selected. Assess actual selective access to metadata and document sections, cost, retention and reproducibility in Phase 3; verify AC-38/41 and related task recovery scenarios in Phase 4.
+
+### 4.5 Profiling lifecycle and maintenance (Q190)
+
+During initial creation/onboarding establish README, inventory and a sufficiently grounded project profile. Prefer profiling/documentation consolidation as the first task when no more urgent work exists. Urgent work before full remediation requires minimum affected-scope, dependency, risk and control understanding; stop if insufficient, preserve mandatory approval/security controls, record and promptly prioritize remaining gaps (DEC-124, AC-92). No implicit requirement for all managed projects to be fully profiled before any urgent work; no full onboarding of an authorized read-only external project dependency solely for scoped use.
+
+Maintain the profile incrementally with relevant authorized task changes: identify changed authoritative artifacts/revisions deterministically where possible, assess semantic impact, prepare targeted profile/documentation updates and include them in task review before integration. Distinguish stale/gap evidence from approved current information. No unnecessary full scan per unchanged task. A controlled full rebuild from verified current sources is possible when warranted (major changes, stale/uncertain profile, improved AI capabilities or more efficient profiling/retrieval); review the candidate against authoritative facts, preserve provenance and prior history, and integrate only through approved change governance. A regenerated profile cannot silently alter requirements, resolve documentation discrepancies, or modify other projects. Formats, validation mechanisms and performance evidence remain OI-025.
+
+### 4.6 Language and controlled shared learning (Q192–195)
+
+Distinguish dialogue language from persistent project language. Dialogue follows the language of the user's last actual prompt, not quoted material, source code or document excerpts alone; fallback to last unambiguous dialogue language or applicable explicit user preference, and respect explicit overrides. Documentation/project language is a configurable persistent project convention inherited from the applicable default (English under current baseline) with controlled exceptions; maintain current project consistency and use configured language for relevant current source-code comments. A change of project language requires a conscious decision and impact/effort assessment, then an explicitly authorized migration of affected current project artifacts including relevant source-code comments. Preserve original historical records and independent review evidence; technical identifiers, API contracts and external artifacts are not automatically translated. No multilingual duplication required; no change to AIDevEnv's existing German dialogue / English documentation or active settings payload by this architecture decision.
+
+Capture useful lessons initially at the relevant project/task scope; generalizable improvements may be proposed with evidence, provenance, benefit and impact. Shared policy, role, template or guidance changes require an explicitly approved separate shared AIDevEnv change, including applicable impact assessment of descendants and active tasks. No automatic promotion, shared context contamination or sibling modification. A central cross-project collection of improvement proposals is a Desired / Future Extension architecture option (Q195), not an additional product requirement, central knowledge engine or approved implementation.
+
+### 4.7 Traceability and remaining evidence
+
+| Logical decision | Decision record | Requirement / acceptance references | Remaining assessment |
+| --- | --- | --- | --- |
+| Logical hierarchy; independent repository alternatives | DEC-153, DEC-159 / Q184, Q191 | CTX-01–03/05–06/09–12; AC-06/36/39 | OI-001; Phase 3 comparison incl. cost, feasibility and isolation; Phase 4 evidence |
+| Explicit rule overrides, policy/template governance | DEC-154, DEC-161 / Q185, Q194 | CTX-04/07–08/13–14; DOC-12; AI-13; AC-06/27/37–38/44 | OI-013/014; §5 task contracts, §6 role/skill/instruction contracts |
+| Reference-based context, metadata and hybrid selection | DEC-155/156/158 / Q186–187, Q189 | CTX-14–17; AI-05–06/08; DOC-08/10; SEC-14; AC-38/40–41 | OI-013/014/025, §§5–6; Phase 3/4 |
+| Modular profile and incremental/full rebuild lifecycle | DEC-157 / Q188, Q190 | CTX-15–17; DOC-10/14–15; AC-40–43/45/92 | OI-025; Phase 3 formats/feasibility and Phase 4 tests |
+| Language and controlled shared learning | DEC-160, DEC-162 / Q192–193, Q195 | CTX-04/07–08/13; DOC-01–03/06/12; AC-07/44 | OI-013/014; §6; no new requirement |
+| Block 3 acceptance | DEC-163 / Q196 | Approved Baseline 1.0.0 unchanged | OI-001/013/014/025 remain open; logical design accepted, no runtime acceptance |
+
+Existing decision/issue logical minimum fields and history rules (DEC-122, Master Requirements §4.4) apply: stable identity, actual date/timestamp precision, status, context, decision/rationale and relevant references; current issue owner where applicable, phase, baseline-blocking flag and resolution/action. Final schemas/status transitions and task handover contract remain §5/§6, not duplicated here. Detailed implementation, tooling, enforcement and evidence remain later-phase work. No new or reclassified product requirement, mandatory outcome waiver or technical readiness claim.
 
 ## 5. Task Lifecycle & Governance
 

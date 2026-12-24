@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.9 |
-| Last Updated | 2026-12-20 |
-| Status | GitHub authoritative — Phase 1 complete; TASK-001 closed; Phase 2 Block 2 accepted |
+| Version | 1.0.10 |
+| Last Updated | 2026-12-24 |
+| Status | GitHub authoritative — Phase 1 complete; TASK-001 closed; Phase 2 Block 3 accepted |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -26,7 +26,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 ## 3. Project Status
 
-Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority and Q155 independent recovery accepted. Repository Bootstrap closed under Q158 upon verified final integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). The Product Owner explicitly initiated Phase 2; Block 1 System Context & Boundaries was integrated and verified (Q164, Q168–169). Block 2 Security & Trust Boundaries is accepted (Q182). Continue with Block 3 Project Context & Knowledge after approved exact Block 2 checkpoint integration. See [Logical Architecture](AIDevEnv_Logical_Architecture.md) for current scope and block status, and the [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for the recorded choices. No implementation or later phase authorization.
+Phase 1 — Requirements Engineering is complete. Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority and Q155 independent recovery accepted. Repository Bootstrap closed under Q158 upon verified final integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). The Product Owner explicitly initiated Phase 2; Block 1 System Context & Boundaries was integrated and verified (Q164, Q168–169). Block 2 Security & Trust Boundaries was integrated and verified (Q182, Q183). Block 3 Project Context & Knowledge is accepted (Q196). Continue with Block 4 Task Lifecycle & Governance after approved exact Block 3 checkpoint integration. See [Logical Architecture](AIDevEnv_Logical_Architecture.md) for current scope and block status, and the [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) for the recorded choices. No implementation or later phase authorization.
 
 ## 4. Getting Started
 

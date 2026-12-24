@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Workshop Starter Prompt |
-| Version | 1.0.6 |
-| Last Updated | 2026-12-20 |
-| Status | Phase 2 invoked — accepted Blocks 1–2 and Block 3 resume guidance |
+| Version | 1.0.7 |
+| Last Updated | 2026-12-24 |
+| Status | Phase 2 invoked — accepted Blocks 1–3 and Block 4 resume guidance |
 | Owner | Majo (Product Owner) |
 | Purpose | Initialize the product-neutral logical architecture workshop in a new project chat |
 
@@ -47,4 +47,4 @@ Phase 2 deliverables to propose and confirm: logical architecture description an
 
 ## 6. Initial task
 
-Read and verify the authoritative current context under §2, including the completed bootstrap evidence, retrospective and remaining issues. After initial invocation and accepted Blocks 1–2 (Q164, Q182), use the current architecture and phase-specific decision logs rather than restarting the workshop. Block 1 integration verified under Q168–169; Q170–173 local repository tool conventions indexed in scripts/README.md. Block 3 follows only after exact approved Block 2 checkpoint integration is verified; determine next question number from current authoritative records and pending approvals. Q165–166 establish a local decision-log directory and one cross-phase issue log; future educational examples Q167 are non-authoritative and excluded from default context. Follow current Documentation Rules and PROFILE. Treat observations as input, not binding platform-wide requirements. Confirm baseline and scope; on first invocation propose workshop blocks and sequencing, or on resumption follow the accepted block order and pending approvals/effective checkpoint. Identify genuine unresolved questions and present only the next manageable numbered questions. Stop and wait for Product Owner response before deeper analysis or document changes.
+Read and verify the authoritative current context under §2, including the completed bootstrap evidence, retrospective and remaining issues. After initial invocation and accepted Blocks 1–3 (Q164, Q182, Q196), use the current architecture and phase-specific decision logs rather than restarting the workshop. Blocks 1–2 integration verified under Q168–169 and Q183; Q170–173 local repository tool conventions and ZIP structure indexed in scripts/README.md. Block 4 follows only after exact approved Block 3 checkpoint integration is verified; determine next question number from current authoritative records and pending approvals. Q165–166 establish a local decision-log directory and one cross-phase issue log; future educational examples Q167 are non-authoritative and excluded from default context. Follow current Documentation Rules and PROFILE. Treat observations as input, not binding platform-wide requirements. Confirm baseline and scope; on first invocation propose workshop blocks and sequencing, or on resumption follow the accepted block order and pending approvals/effective checkpoint. Identify genuine unresolved questions and present only the next manageable numbered questions. Stop and wait for Product Owner response before deeper analysis or document changes.

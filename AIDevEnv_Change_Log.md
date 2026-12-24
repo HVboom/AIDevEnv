@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.8 |
-| Last Updated | 2026-12-20 |
-| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 2 checkpoint; no requirements change |
+| Version | 1.0.9 |
+| Last Updated | 2026-12-24 |
+| Status | Living log — approved Baseline 1.0.0; Phase 2 Block 3 checkpoint; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -473,3 +473,9 @@ TASK-001 effective closure verified under Q158 at actual main 90b1ebffda66f981b0
 Q168 authorized exact Block 1 publication/integration; connector write denied, verified unchanged remote before Q169 alternate authorized development Git transport. Actual main and phase2/block-01-system-context verified at df16221c99aab2b20a67a4b18f574eb34be8aa6c, expected tree 1306fa213b9571150a382f2237605fca3bf8f3c3 and unchanged baseline tag. Q170–173 agreed local deterministic script structure, language preference, parameters and documentation; include reusable publication helper, test and two documentation files only (DEC-140–142), preserve private transport manifests/patches outside public repository. The helper passed 18 disposable fixture cases and a verified real Block 1 transport; no product implementation or autonomous write-back proven.
 
 Q174–181 define logical authorization/enforcement and fallback, distinct staging validation and optional test environment, information classification, credential/identity separation, common threat model, and future administration boundaries. Q182 approves Block 2, OI-021 logical resolution and private candidate preparation. Record DEC-143–150 and Logical Architecture §3; OI-007/015 remain open and technical verification is still required. On verified integration: 23 open and three closed issues, preserve all 26 IDs and original historical records. All 150 approved requirements and 92 acceptance scenarios unchanged; tag v1.0.0-public unchanged. Update current navigation, Documentation Rules pointer, inventory/profile and resume guidance; Block 3 next only after separately authorized verified exact checkpoint integration. No product implementation, infrastructure change, purchase, final technology choice or Phase 3 authorization.
+
+## 1.0.9 — 2026-12-24 — Phase 2 Block 3 architecture checkpoint
+
+Q183 authorized exact Block 2 publication/integration via the existing deterministic Git transport; actual main and phase2/block-02-security independently verified on 2026-12-20 at a4e0b40df699ca7e395239d2d616ec7433b3baae, expected tree 999b1be215de54c06f56cea5da1d87ddd95e2a89, unchanged baseline tag and four reusable tool artifacts included (DEC-151). OI-021 logical closure effective. The PO identified that the ZIP unpacked loose files; record local convention of one same-named top-level folder per transport ZIP (DEC-152). PO paused Block 3 then explicitly resumed on 2026-12-24.
+
+Q184–195 establish logical grouping hierarchy, explicit overrides, reference-based task context, compact metadata/preferred Markdown front matter, modular profile and incremental maintenance/full rebuild, combined deterministic/AI retrieval, separate repository investigation hypothesis, dynamic dialogue/persistent project language and controlled migration, versioned shared templates, scoped suggestions and optional desired future central improvement collection. Q196 explicitly accepts Block 3 and authorizes private checkpoint preparation (DEC-153–163; Logical Architecture §4). OI-001/013/014/025 remain open for remaining task/agent contracts, technical assessment and evidence; no new issue or closure; 23 open and three closed. All 150 approved requirements and 92 acceptance scenarios unchanged; tag v1.0.0-public unchanged. Update active architecture, navigation, profile, inventory, documentation rule references and resume guidance; no existing Front Matter conversion, project-language migration, project settings update, code change, implementation, infrastructure, spending, final technology or Phase 3 authorization. Block 4 only after separately authorized verified exact checkpoint integration.
