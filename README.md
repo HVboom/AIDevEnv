@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.23 |
+| Version | 1.0.24 |
 | Last Updated | 2026-12-25 |
-| Status | Phase 1 and Phase 2 complete; TASK-001 closed; Phase 3 Block 6 accepted, checkpoint integration pending |
+| Status | Phase 1 and Phase 2 complete; TASK-001 closed; Phase 3 Block 7 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -28,7 +28,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 Phase 1 — Requirements Engineering is complete: Requirements Baseline 1.0.0 approved (DEC-125); adapted public edition `v1.0.0-public` preserved. Q149 authority transition and Q155 independent recovery accepted; Repository Bootstrap closed under Q158 with verified final integration (see [Task Document](AIDevEnv_TASK_001_Repository_Bootstrap.md)). Phase 2 — Logical Architecture is complete: Blocks 1–7 integrated, Block 8 independently reviewed and corrected; Q270–271 approved final Logical Architecture Baseline 1.0.0. Exact approved release integration and effective closure verified 2026-12-25 at commit [2746251](https://github.com/HVboom/AIDevEnv/commit/2746251f08c5388f01215d5ed365d3b33c09fb90) under [Phase 2 Completion Summary](AIDevEnv_Phase2_Completion_Summary.md) §3; both [Architecture Review](AIDevEnv_Phase2_Architecture_Review_Report.md) and [Focused Re-Review](AIDevEnv_Phase2_Architecture_ReReview_Report.md) preserved; see [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) and DEC-238.
 
-The PO explicitly initiated Phase 3 using the approved [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md). Blocks 1–5 accepted and exact integration verified (DEC-246/252/259/264/270), including strict automatic-memory eligibility for managed work/independent reviews and bounded current workshop exception. Block 6 Security, Quality & Recovery accepted Q306–310 (DEC-271–275): layered isolation, deterministic sensitive-operation control, local-first quality, Git-first recovery and explicit PO clarification that Development Server recovery belongs to the separate infrastructure project, not AIDevEnv (task recovery on verified infrastructure remains AIDevEnv responsibility). Current checkpoint approved for private preparation; separate exact publication/integration approval and verification pending. See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) to resume Block 7 Infrastructure only after verification. GitHub main remains authoritative. No technology selection, settings change, implementation, spending or later-phase authorization.
+The PO explicitly initiated Phase 3 using the approved [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md). Blocks 1–6 accepted and exact integration verified (DEC-246/252/259/264/270/276), including strict automatic-memory eligibility for managed work/independent reviews and bounded current workshop exception. Block 7 Infrastructure accepted Q312–316 (DEC-277–281): staged workload comparison, shared hosting priority if all mandatory gates proven, simple verified environment profiling, initial external model-provider focus and reference milestone evidence. Development Server restoration remains external (Q310/DEC-275), AIDevEnv task recovery/prerequisite verification on verified host. Current checkpoint approved for private preparation; separate exact publication/integration approval and verification pending. See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) to resume Block 8 Economics & Sustainability only after verification. GitHub main remains authoritative. No technology selection, settings change, implementation, spending or later-phase authorization.
 
 ## 4. Getting Started
 

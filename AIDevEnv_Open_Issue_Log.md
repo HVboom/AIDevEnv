@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.22 |
+| Version | 1.0.23 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 6 accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 7 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -290,3 +290,7 @@ Actual Block 4 integration verified under Q299 (DEC-264). Q300–304 accept prov
 ## 30. Phase 3 — Block 6 security, quality and task recovery handoff
 
 Actual Block 5 integration verified under Q305 (DEC-270). Q306–310 accept layered isolation, deterministic sensitive-operation control, Development-server local-first quality with complementary authorized CI, Git-first recovery and protected unpublished checkpoint investigation (DEC-271–275; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §6). OI-007/015 remain open for actual isolation, scope enforcement, data/auth/memory and revocation tests; OI-012/014/020/024 for coherent task checkpoints, actual quality/review/effect and recovery evidence. Q310 explicitly reconfirms separate infrastructure project responsibility for Development Server restoration; AIDevEnv verifies prerequisites and owns task/workspace recovery on restored verified infrastructure, not provisioning/restoration. OI-008/010/026 external/shared evidence retained, OI-012 AR-010 unpublished checkpoint assessment remains; Block 7/Phase 4 evidence planning, related OI-004/006/013 and Block 8 cost. §14 unchanged (23 open and three closed); OI-016 parked, OI-018 pilot choice Phase 4. No new/closed/reclassified issue, mandatory waiver, host changes, runtime tests, spending, tool selection or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 7.
+
+## 31. Phase 3 — Block 7 infrastructure handoff
+
+Actual Block 6 integration verified under Q311 (DEC-276). Q312–316 accept staged workload/parallelism investigation, shared-host priority if all mandatory gates proven (Q313 B), simple verified logical environment profile/targeted checks and initial external model focus (DEC-277–281; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §7). OI-007/009/026 remain open for actual host isolation/capacity/current-host prerequisites and external/shared reference evidence; OI-008/010/011 for separately owned fresh-host provisioning/restore, migration and cost/overlap; OI-019 Target compatible app-owned operational information (AR-012 only if authorized). OI-006/012/015/025 retain related scoped workload, task checkpoint and authorization/profile evidence. Q310 responsibility unchanged: server restoration external, task recovery and prerequisite verification AIDevEnv. Route Block 8 common economics and Phase 4 evidence planning; OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue, mandatory waiver, host measurements/access/change, sizing/technology selection, spending or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 8.

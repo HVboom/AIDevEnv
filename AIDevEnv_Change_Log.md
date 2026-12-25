@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.22 |
+| Version | 1.0.23 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 6 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 7 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -541,3 +541,7 @@ Q299 A explicitly approved exact Block 4 publication/integration; PO reported in
 ## 1.0.22 — 2026-12-25 — Phase 3 Block 6 Security, Quality & Recovery
 
 Q305 A explicitly approved exact Block 5 publication/integration; PO reported integrated. Actual main and phase3/block-05-ai-models-providers verified at a2a8b8d179a0a98f68d8bcce3d62e0b353765d04, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree ed7d886bb04497a382605d90f323a9824aa390e2, unchanged baseline tag (DEC-270). Q306–310 accept layered risk-based isolation, deterministically controlled sensitive operations, local-first quality with complementary authorized CI, Git-first and protected host-independent unpublished task checkpoint investigation; Q310 explicitly confirms Development Server recovery belongs to separate infrastructure project, not AIDevEnv (DEC-271–275). AIDevEnv owns authorized task recovery and verification of prerequisites on restored infrastructure; existing external/shared milestones unchanged. Assessment 0.6.0 §6 records documentary comparisons and synthetic evidence plan; no actual enforcement, host recovery or quality test claims. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q310 A authorizes private preparation only; exact publication/integration approval and actual verification required before Block 7. No final technology, settings change, spending, server access/change or implementation.
+
+## 1.0.23 — 2026-12-25 — Phase 3 Block 7 Infrastructure
+
+Q311 A explicitly approved exact Block 6 publication/integration; PO reported integrated. Actual main and phase3/block-06-security-quality-recovery verified at 39962ee56d8eb52146dbfddc094d889023433299, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree 80b968214a3d1c3a22a364d651ae777f30a884e6, unchanged baseline tag (DEC-276). Q312–316 accept staged workloads/parallelism, prioritize shared hosting where demonstrably safe and adequate (Q313 B), investigate simple verified environment profile and targeted checks, defer self-hosted inference for initial reference comparison (DEC-277–281). Assessment 0.7.0 §7 records comparative scenarios, documentary sources and external/shared milestone evidence; Q310 external Development Server restoration and AIDevEnv task recovery/prerequisite verification retained. No actual current-host inspection, size/topology choice, resource/restore tests, operator access or changes. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q316 A authorizes private preparation only; exact publication/integration approval and actual verification required before Block 8. No final technology, provider purchase, settings change, spending, infrastructure project creation or implementation.

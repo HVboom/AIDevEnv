@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.22 |
+| Version | 1.0.23 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–6 accepted; Block 5 integration verified; Block 6 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–7 accepted; Block 6 integration verified; Block 7 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Record Phase 3 decisions, rationale, approval boundaries and verified checkpoint evidence without duplicating assessment content. |
 
@@ -108,3 +108,18 @@ Q305 A explicitly authorized exact Block 5 public content and integration; PO re
 | DEC-275 | 2026-12-25 | Confirmed boundary; accepted preparation only | Q310 A with explicit PO clarification; Q306–310 completed | Development Server recovery is responsibility of separate infrastructure project; AIDevEnv owns authorized task/workspace recovery on available/restored verified infrastructure and verification of prerequisites, not server provisioning/restore, with shared milestones unchanged. Accept documentary Block 6 comparison and prepare private exact checkpoint. Separate public-content approval and verified integration before Block 7. | Reinforce existing scope allocation; avoid accidental expansion to host backup/rebuild. | DEC-099–102/114/204; LA §§2.4, 8.1–2; Assessment §§6.1/5–8; OI-008/010/026; Change Log 1.0.22 |
 
 Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q311), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 7 Infrastructure after verification, preserving external/shared responsibility. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.
+
+## 9. Block 6 integration and Block 7 — Infrastructure
+
+Q311 A explicitly authorized exact Block 6 public content and integration; PO reported integrated. On 2026-12-25 actual public main and phase3/block-06-security-quality-recovery verified at `39962ee56d8eb52146dbfddc094d889023433299`, one commit ahead and zero behind prior governing commit `a2a8b8d179a0a98f68d8bcce3d62e0b353765d04`, merge base equal to that prior commit, exact nine modified paths, all 30 pinned blobs matching approved tree `80b968214a3d1c3a22a364d651ae777f30a884e6`, baseline tag unchanged at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. No verification-only commit.
+
+| ID | Date | Status | Context | Decision | Rationale | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEC-276 | 2026-12-25 | Verified actual integration | Q311 A; PO reported integrated | Record exact Block 6 approval/integration and verified governing ref; resume Block 7. | Preserve authority and approval evidence. | DEC-275; actual comparison/blob evidence above |
+| DEC-277 | 2026-12-25 | Accepted comparison priority | Q312 A | Stage workload/capacity comparison: individual tasks first, then safe useful bounded parallelism; sequence intensive activities when appropriate; use verified resource bounds. Operator owns monitoring/sizing/expansion. | Learn actual demand without premature expansion or interference; no fixed concurrency or waiver of Desired / Initial capabilities. | DEC-211; INF-13; AI-16/17; Assessment §7.2; OI-009 |
+| DEC-278 | 2026-12-25 | Accepted comparison priority | Q313 B | Prioritize existing and new shared-host hypotheses for reference installation only when all mandatory prerequisites demonstrably met. Compare separate hosts if necessary, not a selected or excluded topology. | Keep hosting/effort economical without relaxing isolation, capacity or other mandatory gates. | INF-05/06/12/13; DEC-271/275; Assessment §7.3; OI-007/009/026 |
+| DEC-279 | 2026-12-25 | Accepted comparison priority | Q314 A | Reuse simple logical Environment Profile with relevant verified evidence and targeted authorized revalidation as needed; no mandated new file/schema or continuous monitoring. | Avoid repeated full verification without relying on unverified declarations. | DEC-203; LA §8.1; Assessment §7.4; OI-025/026 |
+| DEC-280 | 2026-12-25 | Accepted comparison priority | Q315 A | Do not prioritize self-hosted AI models in initial reference comparison; use approved external provider candidates and revisit local inference only for justified economic/functional benefit. | No unnecessary GPU/capacity/maintenance assumption or generic product restriction. | DEC-265/266; Assessment §7.5; OI-004/009 |
+| DEC-281 | 2026-12-25 | Accepted — preparation only | Q316 A; Q312–316 completed | Accept Block 7 comparison and external/shared reference milestone evidence plan; prepare private exact checkpoint. Retain separate infrastructure project ownership of server restoration and AIDevEnv task recovery (Q310); separate exact public-content publication/integration approval and verification before Block 8. | Preserve required outcomes/ownership without actual host inspection, provisioning or sizing decision. | DEC-202–204/211–212/275; Assessment §§7.1/6–8; Change Log 1.0.23 |
+
+Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q317), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 8 Economics & Sustainability after verification. No settings change, runtime test, provider purchase, host access/change, implementation, new baseline requirement or final technical decision authorized.
