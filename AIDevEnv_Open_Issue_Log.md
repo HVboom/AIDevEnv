@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.19 |
+| Version | 1.0.20 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 3 accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 4 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -278,3 +278,7 @@ Actual Block 1 integration verified under Q279 (DEC-246). Q280–284 accept docu
 ## 27. Phase 3 — Block 3 developer experience handoff
 
 Actual Block 2 integration verified (DEC-252). Q287–292 accept the comparison scope, worktree priority, reference-installation constraints and private checkpoint (DEC-254–258; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §3). OI-003/006/023 remain open: actual SSH/iPad tunnel and equivalent task/evidence/approval context, workspace separation and controlled continuity evidence; notifications/overview remain Desired / Target. OI-007/015 actual boundary enforcement and OI-009 host capacity remain for Blocks 6–7; provider access/licensing and economics Blocks 5/8; OI-001/013–015/025 continue in Block 4. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No runtime evidence, final technology, spending or implementation. Exact checkpoint publication/integration approval and actual verification required before Block 4.
+
+## 28. Phase 3 — Block 4 context and knowledge handoff
+
+Actual Block 3 integration verified under Q293 (DEC-259). Q294–298 accept common instructions/minimal adapters, file-first selection and the strict automatic-memory gate for managed agents/independent reviews with bounded current workshop exception (DEC-260–263; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §4). OI-001/013/014/025 remain open for topology, concrete contracts, metadata/profile/retrieval, and actual enforcement/maintenance evidence. OI-015 and related OI-002/004/006/024 retain provider/runtime memory controls, actual disablement/absence, negative cross-task/worktree and file-based recovery/review tests; route Blocks 5–6 and Phase 4. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No runtime tests, settings change, spending, final topology/technology or implementation. Exact checkpoint publication/integration approval and actual verification required before Block 5.

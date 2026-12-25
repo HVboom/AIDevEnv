@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.19 |
+| Version | 1.0.20 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–3 accepted; Block 2 integration verified; Block 3 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–4 accepted; Block 3 integration verified; Block 4 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Record Phase 3 decisions, rationale, approval boundaries and verified checkpoint evidence without duplicating assessment content. |
 
@@ -64,3 +64,17 @@ On 2026-12-25 the PO reported Block 2 integrated. Coordinator verification: actu
 | DEC-258 | 2026-12-25 | Accepted — preparation only | Q291 A; clarification completed Q292 A | Accept Block 3 documentary assessment and prepare exact private checkpoint reflecting Block 2 verification, compact settings and Q287–292; obtain separate exact publication/integration approval and verify actual integration before Block 4. | Preserve explicit constraints and separate actual evidence from candidate feasibility, no premature implementation or technology choice. | Assessment §3; Change Log 1.0.19 |
 
 Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q293), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 4 Context & Knowledge after verification. Do not reapply already observed settings merely because the repository copy integrates. No runtime tests, spending, implementation, new baseline requirement or final technical decision authorized.
+
+## 6. Block 3 integration and Block 4 — Context & Knowledge
+
+Q293 A explicitly authorized the exact Block 3 public candidate and integration; PO reported integrated. On 2026-12-25 coordinator verified actual public main and phase3/block-03-developer-experience both at `80f51feeedc11008f6816ee93090edd4d9c6cd70`, one commit ahead and zero behind prior governing commit `778e4235ade012a8e8feb80453c1bc6a280b8d26`, merge base equal to that prior commit, exact ten modified paths and all 30 pinned blobs matching approved candidate tree `b955a523e0c37574efa5d21db0ed1c27b6040087`, tag v1.0.0-public unchanged at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. No verification-only commit. Existing 0.4.1 instruction application evidence retains its recorded session-level limitation (DEC-253).
+
+| ID | Date | Status | Context | Decision | Rationale | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEC-259 | 2026-12-25 | Verified actual integration | Q293 A; PO reported integrated | Record explicit approval and actual exact Block 3 integration; resume Block 4 after verification. | Preserve approval/evidence and authority continuity. | DEC-258; actual commit/blob and comparison evidence above |
+| DEC-260 | 2026-12-25 | Accepted comparison priority | Q294 A | Prefer common authoritative versioned instructions, AGENTS.md shared entry where supported with minimal native adaptations; verify effective source scope/precedence and actual loaded rules. Retain independent-repository hypothesis and compare alternatives. | Portability and controlled provenance without competing duplicated policy text or assuming native guidance enforces authorization. | Assessment §§4.1–2; DEC-153–159; OI-001/013/014 |
+| DEC-261 | 2026-12-25 | Accepted comparison priority | Q295 A | Prioritize Git/Markdown/profile/inventory/metadata and deterministic file retrieval plus authorized semantic selection; advance additional derived indexing or RAG only on justified evidence of benefit. Preserve incremental/full profile lifecycle and optional thematic fragments, no chosen schema. | Reduce unnecessary tokens, services, duplicates and maintenance while preserving authoritative sources. | Assessment §4.3; DEC-155–158; OI-013/025 |
+| DEC-262 | 2026-12-25 | Accepted — technical gate and bounded workshop exception | Q296 A with stricter PO note; Q297 A | Disable automatic memory generation and use (or prove absent) for all AIDevEnv-managed agent work and independent reviews; no uncontrolled memory hints or cross-session injection allowed. Preserve controlled knowledge/handover, authorized current context and scoped external evidence. Existing ChatGPT coordinating workshop may provisionally continue with verified authoritative evidence; actual account/project memory isolation unverified, no settings change authorized, no extension to independent review. Treat as technical gate implementing existing AI-05/CTX-08/SEC-14, no baseline amendment. | Avoid cross-chat and cross-worktree contamination while supporting file-based task recovery. Config option alone insufficient; verify effective control and synthetic negative cases. | Assessment §§4.4–5; AI-05/07/08; CTX-08/14/16–17; SEC-14; OI-013/015/024/025 |
+| DEC-263 | 2026-12-25 | Accepted — preparation only | Q298 A; Q294–298 completed | Accept Block 4 documentary comparison and reference scenarios and prepare exact private checkpoint reflecting prior integration and DEC-260–262. Obtain separate exact publication/integration approval and verify actual integration before Block 5. | Trace context mechanism evidence and uncertainty without premature design selection or modifying settings/baselines. | Assessment §§4.5–7; Change Log 1.0.20 |
+
+Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q299), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 5 AI Models & Providers after verification. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.

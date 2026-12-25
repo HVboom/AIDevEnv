@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.19 |
+| Version | 1.0.20 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 3 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 4 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -529,3 +529,7 @@ Actual Block 1 integration verified at main and phase3/block-01-assessment-frame
 ## 1.0.19 — 2026-12-25 — Phase 3 Block 3 Developer Experience
 
 PO reported Block 2 integrated; actual main and phase3/block-02-ai-orchestration verified at 778e4235ade012a8e8feb80453c1bc6a280b8d26, tree 60a92cc12a9b4b8bb38f01d920b8d5ab790f5969 matching prior manifest, unchanged baseline tag and all 30 tracked blobs verified (DEC-252; no separately recorded Q285 lettered answer). PO reported 0.4.0 settings too long; compact 0.4.1 PO-confirmed applied and exact current-session text observed (DEC-253), no independent store inspection/fresh-session verification. Q287–292 accept IDE/hybrid comparison, usual iPad keyboard/pointing-device use, direct access preference, worktree priority, central headless DigitalOcean reference workspace, macOS/iPadOS and exclusive SSH interactive access incl forwarded web UI (DEC-254–258). Provider relay access conflicts for this reference realization, not provider-wide rejection; model APIs remain subject to existing boundaries. Assessment 0.3.0 §3 records documented mechanisms, gaps and evidence routing; no runtime or eligibility pass. All 150 requirements, 92 scenarios, both baselines, original decision rows, 26 issue IDs/statuses (23 open, 3 closed) and previous reviews retained. Q291 A/Q292 A authorize private preparation only; exact public-content and integration approval and actual verification required before Block 4. Update affected navigation and rules, no product implementation, purchase, infrastructure change, new requirement or later phase authorization.
+
+## 1.0.20 — 2026-12-25 — Phase 3 Block 4 Context & Knowledge
+
+Q293 A explicitly approved exact Block 3 publication/integration; PO reported integrated. Actual main and phase3/block-03-developer-experience verified at 80f51feeedc11008f6816ee93090edd4d9c6cd70, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree b955a523e0c37574efa5d21db0ed1c27b6040087, unchanged baseline tag (DEC-259). Q294–298 accept common versioned instructions/minimal native adapters, file-first retrieval and optional indexing if justified, independent-repository investigation hypothesis, strict automatic-memory disablement/absence for managed work and independent reviews and bounded provisional source-grounded current workshop use (DEC-260–263). Assessment 0.4.0 §4 records comparisons and five hypothetical evidence scenarios; no settings changed or actual memory isolation verified, no runtime tests. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q298 A authorizes private preparation only; exact public-content and integration approval and actual verification required before Block 5. No final technology, repository restructuring, schema migration, spending or implementation.
