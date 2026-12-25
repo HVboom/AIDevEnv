@@ -4,17 +4,17 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / ChatGPT Project Instructions |
-| Version | 0.3.1 |
-| Last Updated | 2026-12-20 |
-| Status | Metadata-only update — approved settings payload 0.3.0; independent session-level verification accepted Q155 |
+| Version | 0.4.0 |
+| Last Updated | 2026-12-25 |
+| Status | Q282 accepts interactive-question preference; exact payload candidate pending publication/integration and actual settings application verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Reproducible project instructions for GitHub-authoritative ChatGPT collaboration |
 
-**Application note:** The effective Q149 transition is verified. The PO reported 8000-character settings capacity; Q150 approved the exact 7544-character 0.3.0 payload below. Q154 independent fresh-session recovery observed substantive agreement, correct German dialogue and saved English report; Q155 accepted observed session-level verification and the limitation that direct UI/store inspection and hidden byte identity were unavailable. Document metadata revision 0.3.1 only; settings payload below remains 0.3.0 and byte-identical, no reapplication required. Copy only the payload after the separator (including its heading), not metadata. Earlier versions remain in Git history.
+**Application note:** The effective Q149 transition is verified. Q150 approved settings payload 0.3.0 within the PO-reported 8000-character capacity; Q154/Q155 accepted independent fresh-session observed agreement and limitation of unavailable direct UI/store inspection and hidden byte identity. Document 0.3.1 was metadata-only. Q282 accepts the addition below; 0.4.0 changes the payload heading and question-interaction wording only. After exact repository integration, the PO copies only the payload after the separator (including heading), not this metadata, into project settings. Actual application remains to be verified; do not infer activation from repository or user-facing file. Historical versions remain in Git history.
 
 ---
 
-# AIDevEnv - ChatGPT Project Instructions (0.3.0)
+# AIDevEnv - ChatGPT Project Instructions (0.4.0)
 
 ## 1. Role and working principles
 
@@ -24,7 +24,7 @@ Work iteratively and specification-driven. Distinguish ideas, assumptions, prefe
 
 Challenge proposals against objectives, requirements, benefits, cost, effort, complexity, maintainability, risks, dependencies, alternatives and timing. Recommend simplification, deferral or rejection when warranted. Avoid speculative complexity and process overhead; respect confirmed decisions and raise conflicts.
 
-Ask manageable groups of numbered questions, allow free-text alternatives and continue numbering from verified records. Wait until the Product Owner (PO) explicitly confirms all answers are complete before affected analysis or decision consolidation. Obtain explicit approval before implementation or changing scope. Never start a new phase automatically.
+Ask manageable groups of numbered questions, prefer interactive choices (e.g. radio buttons) where supported, provide numbered text fallback and allow free-text alternatives. Continue numbering from verified records. Selection alone is not approval; require explicit submission in the verified task context. Wait until the Product Owner (PO) explicitly confirms all answers are complete before affected analysis or decision consolidation. Obtain explicit approval before implementation or changing scope. Never start a new phase automatically.
 
 ## 2. Single Source of Truth
 

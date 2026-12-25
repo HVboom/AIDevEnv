@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.13 |
+| Version | 1.0.14 |
 | Last Updated | 2026-12-25 |
 | Status | Approved local conventions — verified GitHub authority; Phase 3 assessment organization and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -158,3 +158,5 @@ Maintain the single structured [Logical Architecture](AIDevEnv_Logical_Architect
 ## 10. Phase 3 project-local organization (Q272–278)
 
 Maintain one modular [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md), added by accepted comparison blocks, and the [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) with continuous DEC IDs. Retain former phase logs and independent review reports unchanged. The assessment records actual comparison scope, evidence sources/dates/versions and applicability, eligibility and uncertainty, trade-offs, assumptions, candidate setups and next-phase evidence recommendations; the Decision Log retains accepted decisions, rationale and verified approval/integration boundaries. Use references to Requirements Baseline and Logical Architecture rather than duplicating them. No status inference from a candidate, no preselected product, no false runtime acceptance claim. Keep the single cross-phase issue log and update affected navigation and checkpoint records per §5. Preserve the existing private transport conventions; Block 1 approval is for framework and private preparation, not public publication or implementation. See Assessment §1 and DEC-238–245.
+
+Block 2 accepted comparison evidence follows Assessment §2 and DEC-246–251. Maintain mechanism-specific documented support, explicit gaps and hypothetical reference-task comparison separately from runtime acceptance and final A/B/C setup eligibility. Q282 interactive decision preference is a local Project Instructions update and a Block 3 evaluation criterion against DX-11, not a new platform-wide UI or requirement. Verify actual settings application separately from repository integration. Q284 authorizes private checkpoint preparation only.

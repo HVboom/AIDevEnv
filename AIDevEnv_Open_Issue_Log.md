@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.17 |
+| Version | 1.0.18 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 1 framework accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 2 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -270,3 +270,7 @@ Q257–269 and Q270–271 (DEC-221–237) accept all AR-001–012 dispositions, 
 ## 25. Phase 3 — Block 1 assessment handoff
 
 Phase 2 exact release integration and explicit Phase 3 invocation verified under DEC-238. Q272–278 accept the Assessment Framework and topic routing (DEC-239–245; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §1). The current issue map in §14 remains unchanged (23 open, OI-017/021/022 closed at recorded scope); no new, closed or reclassified issue, no waived mandatory outcome or acceptance evidence claim. OI-016 remains parked; OI-018 pilot choice remains Phase 4. Assess actual feasibility and economics across the approved blocks, with relevant open issues and later evidence responsibilities preserved. Separate checkpoint publication/integration approval and actual verification required before Block 2.
+
+## 26. Phase 3 — Block 2 orchestration assessment handoff
+
+Actual Block 1 integration verified under Q279 (DEC-246). Q280–284 accept documentary screening and comparative reference tasks plus native/hybrid priority (DEC-247–251; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §2). OI-002/013/014/020/024 remain open for concrete contracts, applicability/enforcement and actual evidence; OI-004 model access/provider and independence follows Blocks 5–6; OI-003/006/023 developer experience/workspace/interaction follow Block 3, including structured decisions under existing DX-11 (no additional UI requirement or issue). OI-015 remains open for effective controls. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No final technology, runtime acceptance, spending or implementation. Exact checkpoint approval/integration and actual verification required before Block 3.

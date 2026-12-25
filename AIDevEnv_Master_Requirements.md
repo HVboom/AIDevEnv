@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.17 |
+| Version | 1.0.18 |
 | Last Updated | 2026-12-25 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 1 framework accepted, checkpoint integration pending; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 2 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -845,7 +845,7 @@ Research current official documentation and verify relevant feature availability
 
 Provider access via APIs and access via subscriptions must be assessed separately. Do not assume an existing ChatGPT, Copilot or other subscription authorizes use in arbitrary external orchestration tools.
 
-Block 1 Assessment Framework accepted (Q272–278, DEC-239–245); see [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private checkpoint preparation approved; separate exact publication/integration approval and actual verification required before Block 2 AI Orchestration. Requirements and classifications unchanged; no technology selection, spending, implementation or later-phase authorization.
+Block 1 Assessment Framework accepted (Q272–278) and actual integration verified (Q279, DEC-246); Block 2 AI Orchestration accepted Q280–284 (DEC-247–251). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–2 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 2 checkpoint preparation approved; separate exact publication/integration approval and actual verification required before Block 3 Developer Experience. Interactive decisions evaluated under existing DX-11; no new requirement. Requirements and classifications unchanged; no technology selection, spending, implementation or later-phase authorization.
 
 ### Phase 4 — Architecture decision and pilot specification
 Select a tentative target architecture based on measured feasibility, constraints and trade-offs. Define minimal pilot tasks, acceptance tests, branch/task controls, restart checkpoints and threat model. Establish cost and resource measurement before expanding.

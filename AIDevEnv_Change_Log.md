@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.17 |
+| Version | 1.0.18 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 1 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 2 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -521,3 +521,7 @@ Focused independent re-review of 0.9.0 verified both blockers corrected, all AR-
 ## 1.0.17 — 2026-12-25 — Phase 3 initiation and Block 1 assessment framework
 
 Actual Phase 2 exact release verified at main and phase2/block-08-architecture-release commit 2746251f08c5388f01215d5ed365d3b33c09fb90, tree 42b58ec1ba7ee5c0b00eaa8287425035d67f7800 matching reviewed release manifest, unchanged baseline tag and both original review hashes. Q271 conditional effective closure fulfilled; PO explicitly invoked approved Phase 3 prompt (DEC-238). Q272–278 accepted nine comparison blocks, a single modular assessment and phase-specific decision log, reported unchanged reference assumptions, explicit Anthropic inclusion without provider selection, Light/Regular/Intensive use profiles, separate personal time and financial estimates, and evidence-based technology screening, mandatory eligibility, comparison and consolidation without arbitrary weighting (DEC-239–245). Add [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) 0.1.0 and Phase 3 log; update affected navigation, rules and resume pointers. Both baselines remain unchanged; 150 requirements and 92 acceptance scenarios, all 26 issue IDs/statuses (23 open, 3 closed), previous decision logs/review reports and product implementation state preserved. Q278 approves private checkpoint preparation only; separate exact publication/integration approval and actual verification required before Block 2. No technology choice, new spending, runtime verification, implementation or automatic Phase 4 initiation.
+
+## 1.0.18 — 2026-12-25 — Phase 3 Block 2 AI Orchestration
+
+Actual Block 1 integration verified at main and phase3/block-01-assessment-framework commit be157237e4996825e3164ec3347487af1679862b, tree ce58217bd88de6d3b3d14abee06588f830bd45ca, matching prior manifest and unchanged baseline tag (Q279, DEC-246). Q280–284 accept five technology candidates plus minimal file-driven coordination, documentary comparative evidence for routine Rails and security-sensitive authorization reference tasks, interactive decision preference under existing DX-11, and prioritization of native/thin hybrid approaches with LangGraph retained (DEC-247–251). [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) 0.2.0 records evidence scope, status, gaps and next-block routes. Project Instructions payload 0.4.0 candidate adds interactive question preference, free-text/text fallback and explicit submission; actual settings application pending verification, not inferred from repository integration. Update affected navigation, inventory/profile, rules and resume pointers. Both baselines unchanged, 150 requirements/92 scenarios, 26 issue IDs/statuses (23 open, 3 closed), prior decision rows and historical independent reports preserved. No new issue, selected technology, pilot, tests, spending, implementation or Phase 4 authorization. Q284 grants private preparation only; separate exact publication/integration approval and actual verification required before Block 3.
