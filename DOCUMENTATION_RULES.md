@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.16 |
+| Version | 1.0.17 |
 | Last Updated | 2026-12-25 |
 | Status | Approved local conventions — verified GitHub authority; Phase 3 assessment organization and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -164,3 +164,5 @@ Block 2 accepted comparison evidence follows Assessment §2 and DEC-246–251. M
 Block 3 (Assessment §3, DEC-252–258) records the verified prior checkpoint, actual current-session instruction evidence and binding personal reference-installation constraints separately from general product requirements and runtime evidence. Assess interactive SSH access and workspace consistency/isolation as distinct mechanisms. Keep accepted settings payload text and its observed application provenance separate from repository integration; no redundant reapplication when there is no discrepancy. Q291/Q292 authorize private preparation only; no new platform-wide rule or implementation.
 
 Block 4 (Assessment §4, DEC-259–263) retains common authoritative instructions with minimal tool-specific adapters and file-first retrieval as comparison priorities; do not create competing knowledge copies, use automatic memory as authority, or migrate existing metadata formats. Apply the accepted technical eligibility gate to managed agent work and independent reviews: automatic cross-session memory generation/use disabled or absent with actual evidence; controlled file handovers and authorized sources remain valid. Q297 A permits the current source-grounded coordinating workshop provisionally with memory isolation unverified, not independent reviews. No settings change or baseline amendment; Q298 authorizes private checkpoint preparation only.
+
+Block 5 (Assessment §5, DEC-264–269) separates provider/model-specific configuration and evidence from logical role, task and document semantics. Document actual source/date and applicable plan/model/configuration, approval scope, access and economic assumptions, unresolved eligibility and independent review evidence; distinguish illustrative rates, measured actuals, estimates/commitments and model suitability. Existing memory gate and workshop exception unchanged; no final technology selection. Q304 authorizes private preparation only.

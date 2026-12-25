@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.20 |
+| Version | 1.0.21 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–4 accepted; Block 3 integration verified; Block 4 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–5 accepted; Block 4 integration verified; Block 5 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Record Phase 3 decisions, rationale, approval boundaries and verified checkpoint evidence without duplicating assessment content. |
 
@@ -78,3 +78,18 @@ Q293 A explicitly authorized the exact Block 3 public candidate and integration;
 | DEC-263 | 2026-12-25 | Accepted — preparation only | Q298 A; Q294–298 completed | Accept Block 4 documentary comparison and reference scenarios and prepare exact private checkpoint reflecting prior integration and DEC-260–262. Obtain separate exact publication/integration approval and verify actual integration before Block 5. | Trace context mechanism evidence and uncertainty without premature design selection or modifying settings/baselines. | Assessment §§4.5–7; Change Log 1.0.20 |
 
 Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q299), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 5 AI Models & Providers after verification. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.
+
+## 7. Block 4 integration and Block 5 — AI Models & Providers
+
+Q299 A explicitly authorized exact Block 4 public content and integration; PO reported integrated. On 2026-12-25 actual public main and phase3/block-04-context-knowledge verified at `b6668d210bb61c5e049f2f9196b18fb0fe3b160d`, one commit ahead and zero behind prior governing commit `80f51feeedc11008f6816ee93090edd4d9c6cd70`, merge base equal to that prior commit, exact nine modified paths, all 30 pinned blobs matching approved tree `73eef321a5cd55fb691db186e3529014c8b1a0eb`, baseline tag unchanged at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. No verification-only commit.
+
+| ID | Date | Status | Context | Decision | Rationale | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEC-264 | 2026-12-25 | Verified actual integration | Q299 A; PO reported integrated | Record exact Block 4 approval/integration and verified governing ref; resume Block 5. | Preserve authority and approval evidence. | DEC-263; actual comparison and blob evidence above |
+| DEC-265 | 2026-12-25 | Accepted comparison scope | Q300 A | OpenAI and Anthropic primary; Google Gemini and Mistral supplementary documentary alternatives; further candidates only where relevant benefit demonstrated. | Provider replaceability and potential diversity without excessive comparison burden; no provider selection. | AI-02/10; Assessment §5.1; OI-004 |
+| DEC-266 | 2026-12-25 | Accepted comparison preference | Q301 A | Prefer legitimate existing/economically sensible subscription-backed native usage plus targeted approved APIs for automation/additional models; compare actual documented authorization, access and cost. Distinguish native tools from programmatic and hosted execution. | Optimize common cost while respecting Q292 headless central workspace and provider terms; no subscription or API use authorization. | Assessment §§5.2/5.4–5; COST-01/03/07/09; OI-004/005/015 |
+| DEC-267 | 2026-12-25 | Accepted comparison profile | Q302 A | Prioritize deterministic tooling where sufficient, then quality/risk-based Economy/Balanced/Advanced model tiers with configurable defaults and approved scoped overrides. Do not select fixed model assignments or silently downgrade. | Balance cost per successfully completed task with suitability and existing governance; assess actual quality. | DEC-183; AI-03/10/15; Assessment §§5.3–4 |
+| DEC-268 | 2026-12-25 | Accepted evidence design | Q303 A | Evaluate cross-provider review in both directions and different-model within-provider controls on comparable representative tasks/known defects; track review quality, false positives, misses, effort and cost, retain independence and actual strict memory gate. | Test incremental benefit of diversity, not claim provider change establishes independence. No runtime tests, mandatory waiver or same-model exception. | DEC-182/262; AI-18/19; Assessment §5.6; OI-024 |
+| DEC-269 | 2026-12-25 | Accepted — preparation only | Q304 A; Q300–304 completed | Accept Block 5 documentary comparison and evidence plan; prepare private exact checkpoint. Separate exact public-content publication/integration approval and verification before Block 6. | Preserve scoped decisions and uncertainty; no final provider, paid use, runtime tests or implementation. | Assessment §5.8; Change Log 1.0.21 |
+
+Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q305), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 6 Security, Quality & Recovery after verification. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.

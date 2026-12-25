@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.20 |
+| Version | 1.0.21 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 4 accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 5 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -282,3 +282,7 @@ Actual Block 2 integration verified (DEC-252). Q287–292 accept the comparison 
 ## 28. Phase 3 — Block 4 context and knowledge handoff
 
 Actual Block 3 integration verified under Q293 (DEC-259). Q294–298 accept common instructions/minimal adapters, file-first selection and the strict automatic-memory gate for managed agents/independent reviews with bounded current workshop exception (DEC-260–263; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §4). OI-001/013/014/025 remain open for topology, concrete contracts, metadata/profile/retrieval, and actual enforcement/maintenance evidence. OI-015 and related OI-002/004/006/024 retain provider/runtime memory controls, actual disablement/absence, negative cross-task/worktree and file-based recovery/review tests; route Blocks 5–6 and Phase 4. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No runtime tests, settings change, spending, final topology/technology or implementation. Exact checkpoint publication/integration approval and actual verification required before Block 5.
+
+## 29. Phase 3 — Block 5 model/provider handoff
+
+Actual Block 4 integration verified under Q299 (DEC-264). Q300–304 accept provider scope, legitimate hybrid access, quality/risk-based tiers and cross-/within-provider review comparison (DEC-265–269; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §5). OI-004/024 remain open for actual access, provider/model configuration, authorized overrides, replaceability, role and reviewer suitability, quality and incremental provider diversity evidence. OI-002/005/015 retain orchestrator integration, common budget/enforceability/lag, credentials, data handling and effective memory disablement/absence; route Blocks 6–8 and Phase 4. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No runtime tests, settings change, spending, final provider/technology or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 6.

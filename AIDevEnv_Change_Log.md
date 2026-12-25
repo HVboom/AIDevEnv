@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.20 |
+| Version | 1.0.21 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 4 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 5 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -533,3 +533,7 @@ PO reported Block 2 integrated; actual main and phase3/block-02-ai-orchestration
 ## 1.0.20 — 2026-12-25 — Phase 3 Block 4 Context & Knowledge
 
 Q293 A explicitly approved exact Block 3 publication/integration; PO reported integrated. Actual main and phase3/block-03-developer-experience verified at 80f51feeedc11008f6816ee93090edd4d9c6cd70, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree b955a523e0c37574efa5d21db0ed1c27b6040087, unchanged baseline tag (DEC-259). Q294–298 accept common versioned instructions/minimal native adapters, file-first retrieval and optional indexing if justified, independent-repository investigation hypothesis, strict automatic-memory disablement/absence for managed work and independent reviews and bounded provisional source-grounded current workshop use (DEC-260–263). Assessment 0.4.0 §4 records comparisons and five hypothetical evidence scenarios; no settings changed or actual memory isolation verified, no runtime tests. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q298 A authorizes private preparation only; exact public-content and integration approval and actual verification required before Block 5. No final technology, repository restructuring, schema migration, spending or implementation.
+
+## 1.0.21 — 2026-12-25 — Phase 3 Block 5 AI Models & Providers
+
+Q299 A explicitly approved exact Block 4 publication/integration; PO reported integrated. Actual main and phase3/block-04-context-knowledge verified at b6668d210bb61c5e049f2f9196b18fb0fe3b160d, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree 73eef321a5cd55fb691db186e3529014c8b1a0eb, unchanged baseline tag (DEC-264). Q300–304 accept OpenAI and Anthropic primary, supplementary Google/Mistral, legitimate hybrid subscription/API paths, quality/risk-based tiers, cross-/within-provider comparative review and evidence plan (DEC-265–269). Assessment 0.5.0 §5 documents official-source screening, illustrative rates/budget arithmetic, provider controls and comparison scenarios; actual access, controls, quality, entitlement and cost unresolved, no runtime tests. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q304 A authorizes private preparation only; exact public-content and integration approval and actual verification required before Block 6. No final technology, provider purchase, settings change, spending or implementation.

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Technology and economic assessment |
-| Version | 0.4.0 |
+| Version | 0.5.0 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–4 accepted; Block 3 integration verified; Block 4 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–5 accepted; Block 4 integration verified; Block 5 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Compare coherent technical setups and economic viability against the approved requirements and logical architecture; prepare decisions and evidence plans for Phase 4. |
 
@@ -35,8 +35,8 @@ The following sequence is accepted. Later blocks are comparison topics, not clai
 | 1 | Assessment Framework | Criteria, evidence, current assumptions, comparison method and workshop allocation. Accepted Q278; exact integration verified (DEC-246). |
 | 2 | AI Orchestration | Accepted Q280–284; documented mechanism screening and two comparative reference tasks (§2); exact integration verified (DEC-252). OI-002/013/014/020/024. |
 | 3 | Developer Experience | Accepted Q287–292; reference-installation constraints and mechanism screening (§3); exact integration verified (DEC-259). iPad and desktop, actual shared task context/workspaces, interruption/recovery, evidence and approvals, isolation/concurrency; Target notifications/overview separately. OI-003/006/023. |
-| 4 | Context & Knowledge | Accepted Q294–298; context mechanisms, file-first priority and strict memory gate (§4); private checkpoint pending exact publication/integration and verification. Independent repositories with metadata, monorepo, submodules or justified alternatives; policy/dependency resolution, profile and metadata, controlled onboarding, reproducible retrieval. OI-001/013–015/025. |
-| 5 | AI Models & Providers | Actual subscription/API access, authorized default and override, replaceability, model and provider diversity, quality/economics, data/auth boundary and Phase 4 review experiment design. OI-004/024; related OI-002/005/015. |
+| 4 | Context & Knowledge | Accepted Q294–298; context mechanisms, file-first priority and strict memory gate (§4); exact integration verified (DEC-264). Independent repositories with metadata, monorepo, submodules or justified alternatives; policy/dependency resolution, profile and metadata, controlled onboarding, reproducible retrieval. OI-001/013–015/025. |
+| 5 | AI Models & Providers | Accepted Q300–304; documentary comparisons and review evidence plan (§5); private checkpoint pending exact publication/integration and verification. Actual subscription/API access, authorized default and override, replaceability, model and provider diversity, quality/economics, data/auth boundary and Phase 4 review experiment design. OI-004/024; related OI-002/005/015. |
 | 6 | Security, Quality & Recovery | Actual enforcement beyond prompts, staging, scoped reviews/approvals, exact integration/reconciliation, valid task checkpoints including proportionate unpublished work recovery, stop/resume/revoke. OI-007/012/014/015/020/024/026. |
 | 7 | Infrastructure | Workload/resource/capability evidence, external/shared reference outcomes, staged restoration/migration, app-owned standards and compatibility at Target only if authorized. OI-007–011/019/026; OI-023 for Target visibility. |
 | 8 | Economics & Sustainability | Provider-level actual/estimated/committed costs, usage profiles/quotas, licensing, warning/controlled stop, concurrency, workload and time/maintenance, total and overlap costs. OI-004/005/009/011. |
@@ -333,4 +333,120 @@ Rolling official documentation consulted 2026-12-25; exact relevant runtime/edit
 
 ### 4.7 Recommendation, open evidence and resume
 
-Q294–298 accept file-first retrieval, common native instructions with minimal adapters, strict automatic-memory exclusion (managed work and independent reviews) and bounded current workshop exception. Preserve independent-repository hypothesis rather than final topology, existing logical architecture and baselines. OI-001/013–015/025 remain open for representation, contracts, formats, applicable memory controls and actual evidence; related OI-002/004/006/024 for agent/worktree/reviewer isolation and provider access. No new baseline text or private data/service settings changed. Q298 A authorizes Block 4 private consolidation including verified Block 3 integration; separate exact public-content and integration approval (Q299 next unused question) and actual verification required before Block 5 AI Models & Providers. No implementation, installation, spending, runtime tests or later-phase authorization.
+Q294–298 accept file-first retrieval, common native instructions with minimal adapters, strict automatic-memory exclusion (managed work and independent reviews) and bounded current workshop exception. Preserve independent-repository hypothesis rather than final topology, existing logical architecture and baselines. OI-001/013–015/025 remain open for representation, contracts, formats, applicable memory controls and actual evidence; related OI-002/004/006/024 for agent/worktree/reviewer isolation and provider access. No new baseline text or private data/service settings changed. Q298 A authorized private consolidation; Q299 A explicitly approved exact publication/integration and the PO reported integration. Actual main/branch and all 30 tracked blobs verified on 2026-12-25 against the approved candidate (DEC-264). See §5 for current resume position. No implementation, installation, spending, runtime tests or later-phase authorization.
+
+## 5. AI Models & Providers
+
+### 5.1 Scope and provider priorities (Q300 A)
+
+Prioritize OpenAI and Anthropic equally for detailed investigation, with Google Gemini and Mistral as supplementary documentary alternatives. The PO's positive experience with Anthropic motivates inclusion but is not evidence of private entitlement or superior quality. Additional candidates enter the comparison only for demonstrated relevant benefit. Self-hosted LLMs are deferred to the infrastructure comparison; no inference capacity, GPU, license or cost assumption. No provider or contract selected.
+
+AI-02 actual multi-provider operation is Desired / Initial, while AI-03/10/15 approved default, override and replaceability are Mandatory / Initial; independent reviews AI-18/19 are mandatory as applicable. DEC-182/183 and LA §6 govern different-model review standard, justified explicitly approved same-model exception, scoped model choice, and separate model-specific configuration from role and task semantics. No new baseline or automatic model routing requirement. OI-004/024 remain open. Provider diversity is a test hypothesis, not a mandatory substitute for independence.
+
+| Candidate | Documentary feasibility and priority | Unresolved eligibility / limitation |
+| --- | --- | --- |
+| OpenAI | ChatGPT, native Codex on locally controlled client/host, separate API and authentication mechanisms [E5-01–04]. Primary. | Actual private entitlement, model access, rate/usage limits, approved automation path, egress boundaries and effective memory controls; cloud-hosted workspaces/interactive relay conflict with Q292 reference setup. |
+| Anthropic | Claude, locally executed Claude Code, Agent SDK and direct API [E5-05–09]. Primary. | Same actual access/control gaps; subscription not assumed to license third-party products or SDK access, distinct commercial/consumer data arrangements. Managed Agents hosted execution excluded from personal reference realization. |
+| Google Gemini | Additional API/pricing alternative [E5-10], compare documented supported stable model/tool capabilities and paid/unpaid data terms if it offers relevant benefit. | Actual available models, data handling, local host integration, memory, cost/permissions and review benefit U; no free access or provider selection assumed. |
+| Mistral | Supplementary API/coding-model alternatives and published rates [E5-11]; public preview/open-weight options are not evidence of practical self-hosting or open-source licensing for the relevant model. | U for private availability, licensing, model suitability, actual data terms, host capacity and useful comparative benefit. |
+| Others / local inference | Only investigate where relevant unmet capability, cost or portability justifies effort. | Infrastructure/resources, license, inference quality, operational complexity and cost remain open. No local client workspace; central headless development host per Q292. |
+
+### 5.2 Hybrid access and authentication (Q301 A)
+
+Prefer existing and economically sensible subscriptions where the specific intended use is permitted, and supplement with authorized API access for automation or additional models where needed. Distinguish AI inference API access from human interactive developer access: central project files/working copies remain on the headless DigitalOcean reference host, human access via SSH (including SSH-forwarded UI) only, macOS/iPadOS, no provider-hosted interactive relays or hosted interactive workspaces. Approved outbound model inference is distinct, subject to security scope and cost. No new subscriptions, paid credits, account probes, authentication or live calls approved.
+
+| Access approach | Contribution and constraint |
+| --- | --- |
+| Interactive ChatGPT / Claude | Existing ChatGPT Plus used for the bounded coordinating workshop only; Claude private subscription not currently reported. Compare legitimate interactive uses rather than assume independent review eligibility or central runtime integration. Q297 workshop exception unchanged. |
+| Native Codex / Claude Code on the central host | Candidate for subscription-backed use with native sign-in where documented and permitted; actual plan quotas, exact model/edition and headless authentication need verification. OpenAI distinguishes Codex sign-in and API key access, and recommends API authentication for programmatic workflows [E5-03/04]. Claude Code documents plan/console access and authentication including setup-token for supported scripting/CI scenarios [E5-07/08]. Verify actual supported use; no reuse of consumer authentication in unrelated endpoints. |
+| AIDevEnv-controlled automation via API / SDK | Distinct pricing, service limits, authentication, account/project permissions and data handling. Anthropic states third-party products, including Agent SDK use, cannot offer claude.ai login or rate limits without prior approval; use the documented authorized authentication path [E5-09]. Do not translate native consumer subscriptions into unrestricted API entitlements, or interpret this as a blanket prohibition of documented native CLI automation. Compare provider API and native mechanisms before custom tooling. |
+| Provider-hosted agent/cloud IDE execution or interactive relay | Exclude for Q292 personal reference realization if it moves interactive access/workspace away from the centrally owned host; do not reject inference API or vendor as a whole. |
+
+Verify model IDs, plan/surface/version, authorized native/SDK/API workflow and relevant contractual terms, subscription and API entitlements/billing independently, quotas/rate limits and observable consumption (including shared allowances). For each candidate capture the actual supported task-scoped auth method, credentials held outside AI inputs/repo/logs/handover, sent only to intended provider authentication endpoint; no credential transfer or privilege growth via tools. Actual provider/host gates are U until evidenced.
+
+### 5.3 Quality- and risk-based model profile (Q302 A)
+
+Keep logical agent roles and product/task semantics provider-neutral. Prefer deterministic tools for exact version/path/format checks, Git, repeatable validations and routine transformations, not model inference where unnecessary. Intended tier labels are comparative profiles, not fixed role/model assignments or proof of quality equivalence.
+
+| Profile | Potential work | OpenAI examples | Anthropic examples |
+| --- | --- | --- | --- |
+| Deterministic | Reproducible scripts, verification and file operations | No model | No model |
+| Economy | Bounded classification/extraction where evaluated quality suffices | GPT-6 Luna | Claude Haiku 5.5 |
+| Balanced | Routine coding, requirements work, scoped orchestration | GPT-6.2 Sol (also consider GPT-6.1 Terra where appropriate) | Claude Sonnet 5.6 |
+| Advanced | Complex architecture, difficult problems, risk-sensitive reviews | GPT-6.3 Astra | Claude Opus 5.6, Claude Fable 5.2 |
+
+Use provider descriptions and price points [E5-01/02/05/06], not a cross-provider ranking or guaranteed access. Assess actual model performance on task classes and role suitability. Keep configured model defaults, scoped inherited/authorized overrides and rationale (DEC-183); record resolved provider, model identifier/version if observable, relevant settings, actual configuration source and deviation reason. No required dynamic routing, final defaults or code/config changes. Never silently downgrade when model availability, quality gate, quota or budget is insufficient; stop affected work or seek authorized alternative within policy. Verify replaceability without rewriting docs, handovers, workflow semantics or evidence contracts.
+
+### 5.4 Economic screening
+
+Official API published USD rates per million tokens, standard processing / shorter context, consulted 2026-12-25 [E5-02/06]. Illustrative arithmetic only, no usage forecast, quality equivalence or personal billing entitlement.
+
+| Model | Input USD / 1M | Output USD / 1M | Example cost: 1M input + 0.2M output |
+| --- | ---: | ---: | ---: |
+| GPT-6 Luna | 0.10 | 0.50 | 0.20 |
+| Claude Haiku 5.5 | 0.10 | 0.50 | 0.20 |
+| GPT-6.1 Terra | 1.00 | 5.00 | 2.00 |
+| GPT-6.2 Sol | 2.00 | 10.00 | 4.00 |
+| Claude Sonnet 5.6 | 2.00 | 10.00 | 4.00 |
+| Claude Opus 5.6 | 4.00 | 20.00 | 8.00 |
+| GPT-6.3 Astra | 8.00 | 40.00 | 16.00 |
+| Claude Fable 5.2 | 8.00 | 40.00 | 16.00 |
+
+Example is aggregate over requests in applicable shorter-context tiers (OpenAI cited short rates up to 272k input per request, Haiku 5.5 up to 100k); not one million-token prompt. Actual billed amounts depend on context thresholds, reasoning/billed output, retries, cache reads/writes, service/speed tier, tool operations, regional terms, discounts, quotas and taxes. Capture cost per successfully completed task including failed attempts, quality/review/rework, deterministic operations, manual time and maintenance; never treat cheaper tokens as adequate quality. Prices volatile; reverify at actual decision.
+
+Using Master Requirements §§3.2–3.4 reported planning assumptions and Q274, simplified currencies CHF = EUR = USD for comparison, existing hosting 40 + ChatGPT Plus 20 = CHF 60/month, headroom 90 under normal common ceiling 150. The following are hypothetical incremental plans based on public advertised monthly tariffs [E5-12]; not account-specific quotes, actual charges, commitment or authorization. Continue existing Plus as planning assumption; replacement would require a decision.
+
+| Scenario | Assumed total monthly fixed cost CHF | Nominal remaining common budget CHF |
+| --- | ---: | ---: |
+| Existing reported subscriptions/host | 60 | 90 |
+| Add Claude Pro (20) | 80 | 70 |
+| Add Claude Max (100) | 160 | -10 |
+| Add Claude Ultra (200) | 260 | -110 |
+
+Pro is a promising Block 8 comparison candidate, not purchase recommendation. Max/Ultra as incremental fixed costs exceed common normal cap before any other costs, even if published plan includes API credits; credits do not reduce fixed outlay or justify double counting. Verify eligibility, actual tariff, region/tax, usage limits, credit terms and settlement; existing Pro subscription access is not assumed to cover ordinary API billing. CHF 250 is only for explicitly approved migration including overlap (COST-01/11), not an AI model spending allowance. Apply common envelope, provider-level actual/estimated/committed costs, pending commitments and reporting lag, warning/controlled stop and reconciliation (COST-03/07/09). Provider hard limits and timely reporting U; no reliance on a dashboard or multiple separate nominal limits as sufficient enforcement. Block 8 compares all setups within the common total and Phase 4 defines enforceability evidence. No purchase/paid trial or allowance expansion.
+
+### 5.5 Provider data boundaries and memory
+
+Apply SEC and Q292/DEC-262: ordinary approved public-ready source code and non-sensitive test data only within authorized scopes; no production data, secrets or protected content into model inputs, ancillary tool/telemetry channels, exports or handovers. Purpose-bound approved authentication only at intended endpoint. Data training, service-side retention/logging, residency/state and automatic cross-session memory generation/use are distinct: one control does not prove another. OpenAI API documents no training by default unless opted in and default abuse-monitoring retention up to 30 days with exceptions [E5-13]. Anthropic commercial API describes standard deletion within 30 days with specified service, policy/legal and agreement exceptions; consumer Claude/Claude Code has separate model-improvement controls and qualifications [E5-14/15]. Google free/paid service data terms and Mistral paid/stateless-specific retention controls need exact path verification [E5-10/16]; no assumption of zero retention, training opt-out or eligibility on a personal plan. Provider documentation is not actual account or effective policy evidence. Any special retention arrangement is not assumed available and not mandated here.
+
+Require actual effective auto-memory generation and injection disabled or absent per §4.4 for AIDevEnv-managed work and independent reviews, including underlying harness/provider features and applicable plugins. Verify source provenance, session separation, permission and scope enforcement and denied protected transfer with synthetic non-sensitive cases. Existing coordinating workshop exception unchanged (Q297); no actual memory verification or setting changes. Carry U eligibility to Block 6/Phase 4; stop on demonstrated mandatory conflict. No external account data or credentials inspected.
+
+### 5.6 Review model/provider diversity evidence (Q303 A)
+
+Evaluate both directions and different models of the same provider as comparative controls. No model capability ranking proved by the PO's experience. Distinct model architecture standard DEC-182, independent role/context and verified absence of uncontrolled memory remain gates; changing provider alone is not independence. Same-model real review only under the existing justified, explicitly PO-approved exception. No review exception requested.
+
+| Comparative condition | Implementing model | Independent reviewing model |
+| --- | --- | --- |
+| Cross-provider 1 | OpenAI | Anthropic |
+| Cross-provider 2 | Anthropic | OpenAI |
+| Within-provider 1 | OpenAI model A | Distinct OpenAI model B |
+| Within-provider 2 | Anthropic model A | Distinct Anthropic model B |
+
+Use a small representative, proportionate paired task corpus (requirements and implementation review appropriate to scope), same verified task evidence and controlled input for each comparison; where comparing review quality use the same frozen candidate across reviewers, hold task and criteria constant, record model/config and implementer output differences separately. Prepare known synthetic defects and blind ground truth, do not expose correct findings, prior reviewer outputs or hidden unapproved context to participating reviewers. Distinct independently identifiable review sessions, actual role/access/context isolation and memory gate checks. Compare true findings, misses/critical severity, false positives, useful alternatives and correction quality, task/review time, manual effort, iterations and measured/estimated cost per successful task. Include clean cases where proportionate. Avoid exhaustive combinations or invented thresholds; Phase 4 defines representative scenarios, acceptance indicators, cost envelope and approved evidence tasks. If diversity adds insufficient benefit, avoid unnecessary provider complexity consistent with mandatory model replaceability and independent review standard. No runtime pilot, live model calls or test results claimed.
+
+### 5.7 Evidence sources
+
+Rolling official documentation consulted 2026-12-25 during Block 5 screening. Applicable product plan, model IDs, entitlement, current terms and actual operation remain unresolved.
+
+| ID | Source and limited applicability |
+| --- | --- |
+| E5-01 | [OpenAI model selection](https://learn.chatgpt.com/docs/model-selection) and [API models](https://developers.openai.com/api/docs/models) — candidate task suitability descriptions, not observed performance. |
+| E5-02 | [OpenAI API pricing](https://developers.openai.com/api/docs/pricing) — published standard short rates and premium/caching distinctions. |
+| E5-03 | [OpenAI Codex with ChatGPT plan](https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan) — plan access/allowances versus API. |
+| E5-04 | [OpenAI authentication](https://learn.chatgpt.com/docs/auth) and [CLI commands](https://learn.chatgpt.com/docs/developer-commands?surface=cli) — native sign-in/device flows and programmatic auth guidance, no actual credentials or entitlement checked. |
+| E5-05 | [Anthropic model/pricing documentation](https://platform.claude.com/docs/en/about-claude/pricing) — candidate role descriptions, not benchmarks. |
+| E5-06 | [Anthropic API pricing](https://platform.claude.com/docs/en/about-claude/pricing) — published input/output, context and premium rates. |
+| E5-07 | [Claude Code setup](https://code.claude.com/docs/en/setup) — native plan/Console access. |
+| E5-08 | [Claude Code authentication](https://code.claude.com/docs/en/authentication) — documented authentication methods, not unrestricted subscription reuse. |
+| E5-09 | [Agent SDK quickstart](https://code.claude.com/docs/en/agent-sdk/quickstart) and [overview](https://code.claude.com/docs/en/agent-sdk/overview) — third-party login/rate-limit boundary, SDK/API and hosting distinctions. |
+| E5-10 | [Gemini API pricing](https://aistudio.google.com/docs/pricing) — supplemental API and free/paid distinctions, applicable terms still U. |
+| E5-11 | [Mistral inference pricing](https://docs.mistral.ai/inference/pricing) — supplementary API candidates and published rates, no selection. |
+| E5-12 | [Claude plan pricing](https://claude.com/de/pricing) and [Pro plan](https://support.claude.com/en/articles/8325606-what-is-the-pro-plan) — indicative tariffs, subscription/API distinction, account-specific terms and credits unresolved. |
+| E5-13 | [OpenAI API data controls](https://developers.openai.com/api/docs/guides/your-data) — training and retention distinctions, exceptions and approval-dependent controls. |
+| E5-14 | [Anthropic commercial retention](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) — typical commercial API timeframe and exceptions. |
+| E5-15 | [Anthropic consumer model training](https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training) — consumer settings and qualifications. |
+| E5-16 | [Mistral retention controls](https://help.mistral.ai/en/articles/347612-can-i-activate-zero-data-retention-zdr) — approved paid/stateless-specific ZDR, no assumed entitlement. |
+
+### 5.8 Recommendation, open evidence and resume
+
+Q300–303 accept primary OpenAI/Anthropic and supplementary alternatives, hybrid legitimate subscription/API access, quality/risk-tier investigation, and paired cross-/within-provider review evidence plan. Q304 A authorizes private consolidation of Block 5, including verified Block 4 integration; separate exact public-content and integration approval (Q305 next unused question) and actual verification required before Block 6 Security, Quality & Recovery. OI-004/024 open; OI-002/005/015 and related controls carry forward. Block 6 verifies security/quality/recovery documentary candidates, Block 7 infrastructure, Block 8 full cost scenarios, Phase 4 separately approved evidence planning. No technology selection, settings change, spending, runtime tests, implementation or later-phase authorization.
