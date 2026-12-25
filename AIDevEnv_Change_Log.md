@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.23 |
+| Version | 1.0.24 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 7 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 8 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -545,3 +545,7 @@ Q305 A explicitly approved exact Block 5 publication/integration; PO reported in
 ## 1.0.23 — 2026-12-25 — Phase 3 Block 7 Infrastructure
 
 Q311 A explicitly approved exact Block 6 publication/integration; PO reported integrated. Actual main and phase3/block-06-security-quality-recovery verified at 39962ee56d8eb52146dbfddc094d889023433299, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree 80b968214a3d1c3a22a364d651ae777f30a884e6, unchanged baseline tag (DEC-276). Q312–316 accept staged workloads/parallelism, prioritize shared hosting where demonstrably safe and adequate (Q313 B), investigate simple verified environment profile and targeted checks, defer self-hosted inference for initial reference comparison (DEC-277–281). Assessment 0.7.0 §7 records comparative scenarios, documentary sources and external/shared milestone evidence; Q310 external Development Server restoration and AIDevEnv task recovery/prerequisite verification retained. No actual current-host inspection, size/topology choice, resource/restore tests, operator access or changes. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q316 A authorizes private preparation only; exact publication/integration approval and actual verification required before Block 8. No final technology, provider purchase, settings change, spending, infrastructure project creation or implementation.
+
+## 1.0.24 — 2026-12-25 — Phase 3 Block 8 Economics & Sustainability
+
+Q317 A explicitly approved exact Block 7 publication/integration; PO reported integrated. Actual main and phase3/block-07-infrastructure verified at 6354ea1a61c7508e518ed8c4f6c76f885b69edbf, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree fc638389abf6110b21956d34498567be236a832b, unchanged baseline tag (DEC-282). Q318 B includes later subscription replacement, Q319 A reserve sensitivity, Q320 A simple commitment-aware sequencing, Q321 B requests expanded OpenAI comparison and no-extra-fixed-cost/working-browser-access priority. Q322 A accepts revised economics/private preparation (DEC-283–287). Assessment 0.8.0 §8 records illustrative task/usage sensitivity, conditional grant/contract arithmetic, forecast/stop and reporting evidence, licensing and qualitative human effort, paid access alternatives deferred while current browser access reported adequate; no actual entitlement, full access verification, paid exception or contract selection. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q322 A authorizes private preparation only; exact publication/integration approval and actual verification required before Block 9. No settings change, spending, implementation or new phase authorization.

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.23 |
+| Version | 1.0.24 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 7 accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 8 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -294,3 +294,7 @@ Actual Block 5 integration verified under Q305 (DEC-270). Q306–310 accept laye
 ## 31. Phase 3 — Block 7 infrastructure handoff
 
 Actual Block 6 integration verified under Q311 (DEC-276). Q312–316 accept staged workload/parallelism investigation, shared-host priority if all mandatory gates proven (Q313 B), simple verified logical environment profile/targeted checks and initial external model focus (DEC-277–281; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §7). OI-007/009/026 remain open for actual host isolation/capacity/current-host prerequisites and external/shared reference evidence; OI-008/010/011 for separately owned fresh-host provisioning/restore, migration and cost/overlap; OI-019 Target compatible app-owned operational information (AR-012 only if authorized). OI-006/012/015/025 retain related scoped workload, task checkpoint and authorization/profile evidence. Q310 responsibility unchanged: server restoration external, task recovery and prerequisite verification AIDevEnv. Route Block 8 common economics and Phase 4 evidence planning; OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue, mandatory waiver, host measurements/access/change, sizing/technology selection, spending or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 8.
+
+## 32. Phase 3 — Block 8 economics handoff
+
+Actual Block 7 integration verified under Q317 (DEC-282). Q318–322 accept extended OpenAI/Anthropic subscription/contract replacement hypotheses, optional reserve sensitivity, simplicity priority and actual pending-cost accounting, illustrative task/workload/pricing, licensing and effort comparison, existing browser VS Code access PO-reported and no added fixed-cost/access purchase preference (DEC-283–287; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §8). Q321 B requested and Q322 A accepted refinements, not actual contract change or paid exception. OI-004/024 remain open for access, suitability, replaceability and independent review; OI-005/AR-011 for actual provider cost/enforceability/lag, forecasts, combined commitments, warning/controlled stop including concurrency where useful; OI-009/011/026 for verified host resources and shared migration/overlap cost/environment evidence; related OI-003/006/015/023 for actual SSH/workspace/agent controls and effective memory/data gates. §14 unchanged (23 open and three closed); OI-016 parked, OI-018 pilot choice Phase 4. No issue added/closed/reclassified, mandatory waiver, host/account/settings access/change, final technology/contract selection, expenditure or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 9.

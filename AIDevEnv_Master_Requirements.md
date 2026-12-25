@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.23 |
+| Version | 1.0.24 |
 | Last Updated | 2026-12-25 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 7 accepted, checkpoint integration pending; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 8 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -845,7 +845,7 @@ Research current official documentation and verify relevant feature availability
 
 Provider access via APIs and access via subscriptions must be assessed separately. Do not assume an existing ChatGPT, Copilot or other subscription authorizes use in arbitrary external orchestration tools.
 
-Blocks 1–6 accepted and actual integration verified (DEC-246/252/259/264/270/276); Block 7 Infrastructure accepted Q312–316 (DEC-277–281). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–7 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 7 checkpoint preparation approved; separate exact publication/integration approval and verification required before Block 8 Economics & Sustainability. Staged workload comparison, conditional shared-host priority, simple profile/targeted verifications and initial external provider focus preserve existing requirements; separate infrastructure project server restoration and shared milestone evidence unchanged (Q310/DEC-275); AIDevEnv task recovery and prerequisite verification. Strict automatic-memory eligibility and bounded current workshop exception unchanged (DEC-262). Requirements/classifications and Logical Architecture Baseline unchanged. No technology selection, settings change, spending, implementation or later-phase authorization.
+Blocks 1–7 accepted and actual integration verified (DEC-246/252/259/264/270/276/282); Block 8 Economics & Sustainability accepted Q318–322 (DEC-283–287). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–8 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 8 checkpoint preparation approved; separate exact publication/integration approval and verification required before Block 9 Consolidation & Recommendations. Cost/contract/replacement and usage sensitivity, simple forecast including pending commitments, optional reserve and preference for reuse/no incremental fixed cost; Q321 B reported existing browser access, paid access tools deferred, no exception approved. Existing shared/external infrastructure responsibilities, approved security/access requirements, strict automatic-memory eligibility and bounded current workshop exception unchanged. Requirements/classifications and Logical Architecture Baseline unchanged. No technology/contract selection, settings change, spending, implementation or later-phase authorization.
 
 ### Phase 4 — Architecture decision and pilot specification
 Select a tentative target architecture based on measured feasibility, constraints and trade-offs. Define minimal pilot tasks, acceptance tests, branch/task controls, restart checkpoints and threat model. Establish cost and resource measurement before expanding.

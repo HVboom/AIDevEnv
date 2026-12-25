@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.23 |
+| Version | 1.0.24 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–7 accepted; Block 6 integration verified; Block 7 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–8 accepted; Block 7 integration verified; Block 8 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Record Phase 3 decisions, rationale, approval boundaries and verified checkpoint evidence without duplicating assessment content. |
 
@@ -123,3 +123,18 @@ Q311 A explicitly authorized exact Block 6 public content and integration; PO re
 | DEC-281 | 2026-12-25 | Accepted — preparation only | Q316 A; Q312–316 completed | Accept Block 7 comparison and external/shared reference milestone evidence plan; prepare private exact checkpoint. Retain separate infrastructure project ownership of server restoration and AIDevEnv task recovery (Q310); separate exact public-content publication/integration approval and verification before Block 8. | Preserve required outcomes/ownership without actual host inspection, provisioning or sizing decision. | DEC-202–204/211–212/275; Assessment §§7.1/6–8; Change Log 1.0.23 |
 
 Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q317), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 8 Economics & Sustainability after verification. No settings change, runtime test, provider purchase, host access/change, implementation, new baseline requirement or final technical decision authorized.
+
+## 10. Block 7 integration and Block 8 — Economics & Sustainability
+
+Q317 A explicitly authorized exact Block 7 public content and integration; PO reported integrated. On 2026-12-25 actual public main and phase3/block-07-infrastructure verified at `6354ea1a61c7508e518ed8c4f6c76f885b69edbf`, one commit ahead and zero behind prior governing commit `39962ee56d8eb52146dbfddc094d889023433299`, merge base equal to that prior commit, exact nine modified paths, all 30 pinned blobs matching approved tree `fc638389abf6110b21956d34498567be236a832b`, baseline tag unchanged at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. No verification-only commit.
+
+| ID | Date | Status | Context | Decision | Rationale | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEC-282 | 2026-12-25 | Verified actual integration | Q317 A; PO reported integrated | Record exact Block 7 approval/integration and verified governing ref; resume Block 8. | Preserve authority and approval evidence. | DEC-281; actual comparison/blob evidence above |
+| DEC-283 | 2026-12-25 | Accepted comparison scope | Q318 B | Compare existing Plus with targeted eligible usage-billed access, additional subscription variants and possible subsequent replacement; evaluate both OpenAI and Anthropic contracts. | Evaluate economics without duplicate fixed cost, new subscriptions, replacement authorization or assumption of equivalent functionality. | COST-01–06; DEC-206/210/266; Assessment §§8.1–3 |
+| DEC-284 | 2026-12-25 | Accepted comparison convention | Q319 A | Compare optional reserves CHF 0/10/20; no fixed reserve prescribed. Common ceiling, forecast/warn/controlled stop and quality unchanged. | Preserve flexibility during irregular use, distinguish reserve from limit. | DEC-208/209; COST-05/09; Assessment §8.4 |
+| DEC-285 | 2026-12-25 | Accepted comparison priority | Q320 A | Prefer sequential execution of cost-relevant activities when sufficient; count reported and pending/estimated commitments in common forecast. Assess AR-011 concurrent/delayed-cost scenario where relevant; investigate lightweight shared accounting only if needed. | Avoid unnecessary cost-control complexity without deferring mandatory cost visibility, forecast/warnings/stop, or waiving applicable Desired outcomes. | DEC-205–209/231; COST-03/07/09; OI-005; Assessment §8.4 |
+| DEC-286 | 2026-12-25 | Revision requested; refined priority accepted Q322 | Q321 B and explicit PO remarks | Include other OpenAI contracts (including Business Standard/Pro tiers and lower-cost Go/Free), reported working browser VS Code access to central server directories, prioritize solutions without incremental fixed cost. Prefer existing resources, no-extra-fixed-cost OSS, suitable metered usage and economically justified replacement over extra subscriptions. Defer paid SSH/access tooling pending demonstrated gap; retain conditional justified paid exception and zero-price proprietary example for comparison and separate approval/funding rule. | Prioritize economy and reuse without ignoring quality, security, access evidence, licensing or actual eligibility; reported access not full independent verification. | COST-01/02/04/06/10/12; DEC-210/266; Assessment §§8.1–2/5 |
+| DEC-287 | 2026-12-25 | Accepted — preparation only | Q322 A; Q318–322 completed | Accept revised Block 8 comparison, illustrative workloads/rates/uncertainty, conditional contract benefits, reserve/forecast/stop and sustainability. Prepare private exact checkpoint. Separate exact public-content publication/integration approval and verified actual integration before Block 9. | Consolidate economic evidence and comparison priorities, not new requirements, final contract/technology choice or spending. | DEC-283–286; Assessment §8; Change Log 1.0.24 |
+
+Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q323), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 9 Consolidation & Recommendations after verification. No settings change, runtime test, provider purchase/contract change, host access/change, implementation, new baseline requirement or final technical decision authorized.

@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.19 |
+| Version | 1.0.20 |
 | Last Updated | 2026-12-25 |
 | Status | Approved local conventions — verified GitHub authority; Phase 3 assessment organization and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -170,3 +170,5 @@ Block 5 (Assessment §5, DEC-264–269) separates provider/model-specific config
 Block 6 (Assessment §6, DEC-270–275) distinguishes documented mechanisms from actual technical enforcement, applicable quality criteria/results from approved overrides, and exact operation effects from authorization. Record scoped task checkpoint/recovery evidence, not protected data/credentials; public branch publication requires approval. Q310 explicitly confirms the external infrastructure project owns Development Server restoration, while AIDevEnv owns verified task recovery and prerequisite acceptance on available infrastructure; preserve shared evidence ownership. No new backup convention, tool or environment selected. Q310 authorizes private preparation only.
 
 Block 7 (Assessment §7, DEC-276–281) retains reusable logical Environment Profile information/evidence references, not a mandated schema/file or continuous monitoring. Record relevant capability, accountable contributor, source/date/revision, actual verified status, validity and gaps; distinguish historical snapshot/estimate from current measured resource/isolation proof. Preserve external/shared reference outcomes and milestone evidence ownership; operator owns provisioning, monitoring, sizing and server restoration, AIDevEnv owns task recovery/prerequisite verification. Q316 authorizes private preparation only.
+
+Block 8 (Assessment §8, DEC-282–287) applies existing cost and evidence conventions: distinguish reported fixed costs, illustrative versus measured consumption, metered/estimated unreported costs, commitments and actual bills, applicable plan/grant/eligibility, term/date/tax/lag and cash versus noncash credit, optional reserve versus shared limit, and human effort separately. Record licensing independently of price and separately traceable exception/authorization; Q321 B prefers reuse and no added fixed costs and reports existing browser access, not an end-to-end technical proof or paid-client approval. Q322 accepts refined assessment/private preparation only; no new cost ledger schema or requirement.
