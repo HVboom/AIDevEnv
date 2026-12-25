@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.16 |
-| Last Updated | 2026-12-24 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 2 logical architecture release approved; conditional closure |
+| Version | 1.0.17 |
+| Last Updated | 2026-12-25 |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 1 framework accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -266,3 +266,7 @@ Actual Block 7 integration verified under Q249 (DEC-214). Q250–255 and Q256 ap
 ## 24. Phase 2 — Review dispositions and final release
 
 Q257–269 and Q270–271 (DEC-221–237) accept all AR-001–012 dispositions, focused independent re-review and ARR-001 documentation correction. The §14 current action and status map remains unchanged from corrected candidate 0.9.0, including low-effort low-priority authorized checkpoint recovery (OI-012 and linked routes), low-effort concurrent budget assessment (OI-005 and linked routes) and cross-application compatibility only if Desired / Target delivered (OI-019). No issue added or closed; 23 open and three closed at recorded scope. Priorities do not waive mandatory conditions or evidence. No requirement or scenario changed, no technical acceptance claim. Phase 3 assessment/evidence and later phases remain as routed; effective closure and separate explicit Phase 3 invocation per Completion Summary §3.
+
+## 25. Phase 3 — Block 1 assessment handoff
+
+Phase 2 exact release integration and explicit Phase 3 invocation verified under DEC-238. Q272–278 accept the Assessment Framework and topic routing (DEC-239–245; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §1). The current issue map in §14 remains unchanged (23 open, OI-017/021/022 closed at recorded scope); no new, closed or reclassified issue, no waived mandatory outcome or acceptance evidence claim. OI-016 remains parked; OI-018 pilot choice remains Phase 4. Assess actual feasibility and economics across the approved blocks, with relevant open issues and later evidence responsibilities preserved. Separate checkpoint publication/integration approval and actual verification required before Block 2.

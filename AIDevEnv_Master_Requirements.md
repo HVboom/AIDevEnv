@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.16 |
-| Last Updated | 2026-12-24 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — logical architecture release approved Q271; no requirements change |
+| Version | 1.0.17 |
+| Last Updated | 2026-12-25 |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 1 framework accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -833,10 +833,10 @@ All ten blocks accepted; independent review of candidate 0.11.0 complete; findin
 ### Repository Bootstrap — separate pre-Phase 2 work package (closed)
 The manual documentation migration and reference task [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) (DEC-126–131) closed under Q158 after verified exact integration at main 90b1ebffda66f981b06c66a0b20b1cf88b98cb26 and unchanged baseline tag. Preserve historical records; no AIDevEnv platform implementation or infrastructure change.
 
-### Phase 2 — Product-neutral logical architecture
-Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2, accepted Block 1 (Q164; integration verified under Q168–169), Block 2 (Q182; integration verified under Q183), Block 3 (Q196; integration verified under Q197), Block 4 (Q213; integration verified under Q214), Block 5 (Q227; integration verified under Q228), Block 6 (Q237; integration verified), Block 7 (Q249; integration verified) and Block 8 private candidate preparation (Q256). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 8 original private candidate 0.8.0 independently reviewed; AR-001–012 dispositions accepted Q257–269 and corrected candidate 0.9.0 independently re-reviewed. Q270/271 accept ARR-001 and final Logical Architecture Baseline 1.0.0 release (DEC-221–237; Open Issue Log §14). Effective architecture release and Phase 2 closure require verified exact GitHub integration under the Phase 2 Completion Summary; Phase 3 separately invoked. Approved requirements and acceptance scenarios remain unchanged. The accepted architecture-level model-diversity standard and explicit justified same-model exception (Logical Architecture §6, DEC-182) do not change AI-19. The product-level independence from infrastructure provisioning approach (§8.1–8.2) does not waive any approved reference-installation external/shared outcome; manual-first cost data and future collection automation (§8.4) do not defer mandatory cost controls.
+### Phase 2 — Product-neutral logical architecture (complete)
+Define system boundaries, actors, required capabilities, trust zones, context hierarchy, authorization, task/file contracts, orchestration/delivery boundaries and recovery model. Start from section 5 without treating its working hypothesis as binding. The Product Owner explicitly initiated Phase 2, accepted Block 1 (Q164; integration verified under Q168–169), Block 2 (Q182; integration verified under Q183), Block 3 (Q196; integration verified under Q197), Block 4 (Q213; integration verified under Q214), Block 5 (Q227; integration verified under Q228), Block 6 (Q237; integration verified), Block 7 (Q249; integration verified) and Block 8 private candidate preparation (Q256). Current architecture, accepted block status and resume point are maintained in [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md); Block 8 original private candidate 0.8.0 independently reviewed; AR-001–012 dispositions accepted Q257–269 and corrected candidate 0.9.0 independently re-reviewed. Q270/271 accept ARR-001 and final Logical Architecture Baseline 1.0.0 release (DEC-221–237; Open Issue Log §14). Effective architecture release and Phase 2 closure verified under Completion Summary §3 at commit 2746251f08c5388f01215d5ed365d3b33c09fb90; Phase 3 explicitly invoked (DEC-238). Approved requirements and acceptance scenarios remain unchanged. The accepted architecture-level model-diversity standard and explicit justified same-model exception (Logical Architecture §6, DEC-182) do not change AI-19. The product-level independence from infrastructure provisioning approach (§8.1–8.2) does not waive any approved reference-installation external/shared outcome; manual-first cost data and future collection automation (§8.4) do not defer mandatory cost controls.
 
-### Phase 3 — Technology and economic assessment
+### Phase 3 — Technology and economic assessment (initiated)
 Research current official documentation and verify relevant feature availability, model access, licensing, cost limits, code-server support, orchestration and security properties. Compare at least three coherent setups:
 
 - A: minimize incremental cost using existing subscriptions where feasible;
@@ -844,6 +844,8 @@ Research current official documentation and verify relevant feature availability
 - C: maximize sustainable productivity under the fixed overall budget.
 
 Provider access via APIs and access via subscriptions must be assessed separately. Do not assume an existing ChatGPT, Copilot or other subscription authorizes use in arbitrary external orchestration tools.
+
+Block 1 Assessment Framework accepted (Q272–278, DEC-239–245); see [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private checkpoint preparation approved; separate exact publication/integration approval and actual verification required before Block 2 AI Orchestration. Requirements and classifications unchanged; no technology selection, spending, implementation or later-phase authorization.
 
 ### Phase 4 — Architecture decision and pilot specification
 Select a tentative target architecture based on measured feasibility, constraints and trade-offs. Define minimal pilot tasks, acceptance tests, branch/task controls, restart checkpoints and threat model. Establish cost and resource measurement before expanding.
@@ -859,7 +861,7 @@ After explicit approval, coordinate with the separate infrastructure and applica
 
 ## 12. Phase 1 completion and handover
 
-Read [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md) and verify effective closure of [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) under its explicit approval and actual integration gate before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. The bootstrap closure and explicit Phase 2 initiation have been verified; use the current Logical Architecture and Phase 2 Decision Log to resume at the accepted workshop position without repeating already approved questions. No implementation authorization. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE on verified GitHub main; Space historical only.
+Read [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_Phase1_Completion_Summary.md) and verify effective closure of [Repository Bootstrap reference task](AIDevEnv_TASK_001_Repository_Bootstrap.md) under its explicit approval and actual integration gate before using [AIDevEnv_Phase2_Starter_Prompt.md](AIDevEnv_Phase2_Starter_Prompt.md) in a new chat on explicit Product Owner initiative. The bootstrap closure and explicit Phase 2 initiation have been verified; Phase 2 closure and explicit Phase 3 initiation are likewise verified (DEC-238). Use the current Technology & Economic Assessment and Phase 3 Decision Log to resume at the accepted workshop position without repeating approved questions; verify applicable checkpoint integration first. No implementation authorization. Resolve current authoritative documents via README, PROJECT_INVENTORY and PROFILE on verified GitHub main; Space historical only.
 
 ---
 

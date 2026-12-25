@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.17 |
-| Last Updated | 2026-12-24 |
-| Status | Phase 2 release approved (Q271), effective on verified integration; approved Requirements Baseline 1.0.0 |
+| Version | 1.0.18 |
+| Last Updated | 2026-12-25 |
+| Status | Phase 2 closed (DEC-238); Phase 3 Block 1 accepted, checkpoint integration pending; approved baselines 1.0.0 |
 | Owner | Majo (Product Owner) |
 | Purpose | AI context selection and targeted retrieval; knowledge map, not specification or access grant |
 
@@ -14,12 +14,12 @@
 
 | Key | Value / pointer |
 | --- | --- |
-| Type | Personal AI-assisted development environment; Phase 1 complete; TASK-001 closed; Phase 2 logical architecture release approved, conditional closure |
+| Type | Personal AI-assisted development environment; Phase 1 complete; TASK-001 closed; Phase 2 complete, approved Logical Architecture Baseline 1.0.0; Phase 3 initiated |
 | Project context | Logical root; Phase 1 flat import evolved locally to phase-specific decision logs under decisions/ (Q165–166); platform repository topology undecided |
 | Authoritative working docs | Verified current GitHub main (Q149 effective transition); Space historical only. Task Document §7.4, §8, §10; Documentation Rules |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current phase | Phase 1 complete, Baseline 1.0.0 DEC-125; TASK-001 closed under Q158 at 90b1ebffda66f981b06c66a0b20b1cf88b98cb26; Phase 2 explicitly initiated; Block 1 integrated (Q164/Q168–169); Block 2 integrated (Q182/Q183); Block 3 integrated (Q196/Q197); Block 4 integrated (Q213/Q214); Block 5 integrated (Q227/Q228); Block 6 integrated (Q237); Block 7 integrated (Q249); Block 8 original and corrected candidates independently reviewed; Q257–270 dispositions accepted; Q271 final Logical Architecture Baseline 1.0.0 release approved; effective closure conditional on verified integration per Completion Summary |
-| Authorization | Q149 effective authority; Q150/Q155 applied compact instructions and accepted session-level recovery; Q158 closure effective; Q164/Q168–169 Block 1 integrated; Q165–167 local documentation; Q170–173 reusable script conventions; Q182/Q183 accept and integrate Block 2; Q196/Q197 accept and integrate Block 3; Q213/Q214 accept and integrate Block 4; Q227/Q228 accept and integrate Block 5; Q237 accepts and integrates Block 6 via direct transport; Q249 accepts and integrates Block 7 via direct transport; Q256 approves original private Block 8 review candidate; Q269 approved private correction and focused re-review only; Q270/271 accept re-review/disposition and authorize exact final release PO-controlled direct transport, publication and integration following assessment and inspection. GitHub main remains authority. Verify actual integration and effective closure under Completion Summary §3; no automatic Phase 3 initiation. Phase 2 logical architecture only; no product implementation, spending or other phase authorization |
+| Current phase | Phase 1 complete (DEC-125); TASK-001 closed (Q158); Phase 2 exact approved release and effective closure verified at 2746251f08c5388f01215d5ed365d3b33c09fb90 (Q271/DEC-238); PO explicitly invoked Phase 3. Block 1 accepted Q272–278; private checkpoint preparation approved, exact integration approval/verification pending before Block 2 AI Orchestration. |
+| Authorization | Q149 effective GitHub authority, Q150/Q155 applied compact instruction payload and accepted session-level limitation, Q158 effective bootstrap closure; Phase 2 prior decisions/approvals preserved in Phase 2 Decision Log. Q271 exact release verified DEC-238; explicit PO Phase 3 invocation. Q278 approves assessment framework and private Block 1 checkpoint only; separate exact publication/integration approval and actual verification required. No technology selection, implementation, spending, new repository, environment change or later phase authorization. |
 | Documentation policy | English inherited default; discussion German; DOCUMENTATION_RULES.md |
 | Source repository | https://github.com/HVboom/AIDevEnv public and authoritative; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; verify current main |
 | Profile form | Stable profile entry point and optional thematic fragments (Logical Architecture §4; Q188/Q190); reference PROFILE.md; possible .profile/ directory not selected; OI-025 format/evidence |
@@ -62,10 +62,11 @@ Hierarchy != dependency != required access scope != task authorization. See CTX-
 | Artifact identity, responsibility, authority | [PROJECT_INVENTORY.md](PROJECT_INVENTORY.md) |
 | Local rules, minimums/defaults | [DOCUMENTATION_RULES.md](DOCUMENTATION_RULES.md) |
 | Requirements, scope, acceptance, handoff | [AIDevEnv_Master_Requirements.md](AIDevEnv_Master_Requirements.md) |
-| Phase 2 logical design and resume position | [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) (approved release; effective upon verified exact integration) |
-| Phase 2 summary and conditional Phase 3 handoff | [Completion Summary](AIDevEnv_Phase2_Completion_Summary.md) and [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md) (approved conditional release/next phase; verify closure before explicit PO initiation) |
+| Phase 2 logical design and resume position | [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) (approved release; effective closure verified DEC-238) |
+| Phase 2 summary and conditional Phase 3 handoff | [Completion Summary](AIDevEnv_Phase2_Completion_Summary.md) and [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md) (approved historical closure/next-phase initiation contract; verified DEC-238) |
 | Phase 2 independent review evidence | [Original Architecture Review](AIDevEnv_Phase2_Architecture_Review_Report.md), [Focused Re-Review](AIDevEnv_Phase2_Architecture_ReReview_Report.md), DEC-221–237 dispositions and PO-confirmed model provenance. Historical evidence, not current authority. |
-| Confirmed/deferred decisions and history | [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) (active); [Phase 1 and Bootstrap Decision Log](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) (DEC-001–131; retrieve selectively) |
+| Phase 3 technical/economic comparison and resume | [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) — Block 1 framework accepted Q272–278; subsequent blocks pending; no technology selected |
+| Confirmed/deferred decisions and history | [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) (active, DEC-238 onward); [Phase 2 Decision Log](decisions/AIDevEnv_Phase2_Decision_Log.md) (DEC-132–237, historical); [Phase 1 and Bootstrap Decision Log](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) (DEC-001–131; retrieve selectively) |
 | Unresolved issues and handoffs | [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md) |
 | Repository maintenance (only for relevant task) | [scripts/README.md](scripts/README.md) and indexed tool/fixture tests; no implicit execution or publication authorization |
 | Checkpoint delta and history | [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) |
@@ -96,6 +97,6 @@ Context selection: mandatory policies + relevant requirements, architecture, dec
 | Cost and initial scope | Phase 1 Block 9 accepted; manual-first cost data, future automated collection option, mandatory forecast/warn/stop, flexible common budget and optional reserve/short-cancellable contract preference (Logical Architecture §8, DEC-205–210); common CHF 150 recurring monthly total, CHF 250 total during explicitly approved migration, automatic return to CHF 150; forecasts include commitments and lag (DEC-110–111); open-source software, paid exceptions separately approved; provider-level visibility initially, project/task attribution Desired / Future Extension; controlled warnings/stops. COST-01–12, DEC-093–098, OI-005, OI-011, OI-022; Master Requirements §3.3, §4.9–4.11 |
 | Context ownership | Logical hierarchy, scoped provenance and knowledge ownership; reference-based task context, hybrid retrieval, local-to-shared controlled promotion and language/template governance accepted in Logical Architecture §4; CTX-04/07–08/13/16–17, DEC-153–163; OI-013–014 |
 | Independent Judge | Completed independent review of 0.11.0; report preserved; PO confirms ChatGPT 6.3 Astra Max (DEC-125); 16 dispositions DEC-109–124; source-only review (DEC-107–108), no 1.0.0 independent rerun |
-| Overall baseline | Approved 1.0.0; Phase 2 Q159–271 addressed (Blocks 1–7 integrated; Block 8 reviewed and final release approved; effective closure upon verified exact integration); OI-017/021/022 closed, 23 open; no product implementation authorization |
+| Overall baseline | Requirements and Logical Architecture Baselines 1.0.0; Phase 2 closed (DEC-238), Phase 3 Q272–278 framework accepted; OI-017/021/022 closed, 23 open; no product implementation authorization. Assessment §1 routes all topics; Block 2 next after exact checkpoint approval and verified integration |
 
 Never fill gaps with invented components, code paths, dependencies, interfaces, evidence or capabilities. Update affected profile entries when approved documents or project evidence change.

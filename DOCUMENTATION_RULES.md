@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.12 |
-| Last Updated | 2026-12-24 |
-| Status | Approved local conventions — verified GitHub authority; Phase 2 documentation and repository tool governance |
+| Version | 1.0.13 |
+| Last Updated | 2026-12-25 |
+| Status | Approved local conventions — verified GitHub authority; Phase 3 assessment organization and repository tool governance |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -154,3 +154,7 @@ See [Logical Architecture §8](AIDevEnv_Logical_Architecture.md#8-infrastructure
 ### Architecture consolidation, review and handoff (Q250–256)
 
 Maintain the single structured [Logical Architecture](AIDevEnv_Logical_Architecture.md) with compact primary full-ID traceability, contract/evidence references and risks. [Phase 2 Completion Summary](AIDevEnv_Phase2_Completion_Summary.md) is a derived handoff/closure record and [Phase 3 Starter Prompt](AIDevEnv_Phase3_Starter_Prompt.md) the conditional next-phase instructions. Do not duplicate the requirements or their evidence in these artifacts. A private review candidate is separately identified by exact base, versions/tree and manifest; not authoritative current state. Preserve independent reviewer findings, dispositions and material re-review provenance; no publication, release, closure or Phase 3 invocation inferred from candidate approval. No runtime acceptance claims for merely logical coverage.
+
+## 10. Phase 3 project-local organization (Q272–278)
+
+Maintain one modular [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md), added by accepted comparison blocks, and the [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) with continuous DEC IDs. Retain former phase logs and independent review reports unchanged. The assessment records actual comparison scope, evidence sources/dates/versions and applicability, eligibility and uncertainty, trade-offs, assumptions, candidate setups and next-phase evidence recommendations; the Decision Log retains accepted decisions, rationale and verified approval/integration boundaries. Use references to Requirements Baseline and Logical Architecture rather than duplicating them. No status inference from a candidate, no preselected product, no false runtime acceptance claim. Keep the single cross-phase issue log and update affected navigation and checkpoint records per §5. Preserve the existing private transport conventions; Block 1 approval is for framework and private preparation, not public publication or implementation. See Assessment §1 and DEC-238–245.
