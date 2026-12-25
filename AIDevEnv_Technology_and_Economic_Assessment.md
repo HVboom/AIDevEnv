@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Technology and economic assessment |
-| Version | 0.5.0 |
+| Version | 0.6.0 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–5 accepted; Block 4 integration verified; Block 5 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–6 accepted; Block 5 integration verified; Block 6 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Compare coherent technical setups and economic viability against the approved requirements and logical architecture; prepare decisions and evidence plans for Phase 4. |
 
@@ -36,8 +36,8 @@ The following sequence is accepted. Later blocks are comparison topics, not clai
 | 2 | AI Orchestration | Accepted Q280–284; documented mechanism screening and two comparative reference tasks (§2); exact integration verified (DEC-252). OI-002/013/014/020/024. |
 | 3 | Developer Experience | Accepted Q287–292; reference-installation constraints and mechanism screening (§3); exact integration verified (DEC-259). iPad and desktop, actual shared task context/workspaces, interruption/recovery, evidence and approvals, isolation/concurrency; Target notifications/overview separately. OI-003/006/023. |
 | 4 | Context & Knowledge | Accepted Q294–298; context mechanisms, file-first priority and strict memory gate (§4); exact integration verified (DEC-264). Independent repositories with metadata, monorepo, submodules or justified alternatives; policy/dependency resolution, profile and metadata, controlled onboarding, reproducible retrieval. OI-001/013–015/025. |
-| 5 | AI Models & Providers | Accepted Q300–304; documentary comparisons and review evidence plan (§5); private checkpoint pending exact publication/integration and verification. Actual subscription/API access, authorized default and override, replaceability, model and provider diversity, quality/economics, data/auth boundary and Phase 4 review experiment design. OI-004/024; related OI-002/005/015. |
-| 6 | Security, Quality & Recovery | Actual enforcement beyond prompts, staging, scoped reviews/approvals, exact integration/reconciliation, valid task checkpoints including proportionate unpublished work recovery, stop/resume/revoke. OI-007/012/014/015/020/024/026. |
+| 5 | AI Models & Providers | Accepted Q300–304; documentary comparisons and review evidence plan (§5); exact integration verified (DEC-270). Actual subscription/API access, authorized default and override, replaceability, model and provider diversity, quality/economics, data/auth boundary and Phase 4 review experiment design. OI-004/024; related OI-002/005/015. |
+| 6 | Security, Quality & Recovery | Accepted Q306–310; layered isolation, deterministic operations, quality/recovery comparison (§6) and explicit infrastructure responsibility boundary; private checkpoint pending exact publication/integration and verification. Actual enforcement beyond prompts, staging, scoped reviews/approvals, exact integration/reconciliation, valid task checkpoints including proportionate unpublished work recovery, stop/resume/revoke. OI-007/012/014/015/020/024/026. |
 | 7 | Infrastructure | Workload/resource/capability evidence, external/shared reference outcomes, staged restoration/migration, app-owned standards and compatibility at Target only if authorized. OI-007–011/019/026; OI-023 for Target visibility. |
 | 8 | Economics & Sustainability | Provider-level actual/estimated/committed costs, usage profiles/quotas, licensing, warning/controlled stop, concurrency, workload and time/maintenance, total and overlap costs. OI-004/005/009/011. |
 | 9 | Consolidation & Recommendations | Complete comparable setups A/B/C, evidence and exclusions, remaining uncertainty, risks and Phase 4 recommendations including pilot/evidence proposals (OI-018 remains for Phase 4 decision). |
@@ -449,4 +449,115 @@ Rolling official documentation consulted 2026-12-25 during Block 5 screening. Ap
 
 ### 5.8 Recommendation, open evidence and resume
 
-Q300–303 accept primary OpenAI/Anthropic and supplementary alternatives, hybrid legitimate subscription/API access, quality/risk-tier investigation, and paired cross-/within-provider review evidence plan. Q304 A authorizes private consolidation of Block 5, including verified Block 4 integration; separate exact public-content and integration approval (Q305 next unused question) and actual verification required before Block 6 Security, Quality & Recovery. OI-004/024 open; OI-002/005/015 and related controls carry forward. Block 6 verifies security/quality/recovery documentary candidates, Block 7 infrastructure, Block 8 full cost scenarios, Phase 4 separately approved evidence planning. No technology selection, settings change, spending, runtime tests, implementation or later-phase authorization.
+Q300–303 accept primary OpenAI/Anthropic and supplementary alternatives, hybrid legitimate subscription/API access, quality/risk-tier investigation, and paired cross-/within-provider review evidence plan. Q304 A authorized private consolidation; Q305 A explicitly approved exact publication/integration and PO reported integration. Actual main/branch and all 30 tracked blobs verified on 2026-12-25 against the approved candidate (DEC-270). See §6 for current resume position. OI-004/024 open; OI-002/005/015 and related controls carry forward. Block 6 verifies security/quality/recovery documentary candidates, Block 7 infrastructure, Block 8 full cost scenarios, Phase 4 separately approved evidence planning. No technology selection, settings change, spending, runtime tests, implementation or later-phase authorization.
+
+## 6. Security, Quality & Recovery
+
+### 6.1 Scope and responsibility boundaries
+
+Apply the approved logical trust, role, environment, approval, quality and recovery contracts (LA §§2.4–5, 3, 5–7, 8.1–2 and 9.5; SEC-01–15, SCM-04–17, TASK-03–04/06–07/09/14–18, AI-18–20, INF-04–06/08). Prevent unauthorized operations independently of prompts; compare mechanisms, not select or install them. Mandatory failures cannot be offset by ease, cost or productivity; unresolved mandatory evidence is not pass.
+
+**Explicit PO clarification Q310 A:** Recovery of the Development Server itself is not an AIDevEnv responsibility; it belongs to the separate infrastructure project. This is consistent with the previously approved allocation (DEC-099–102/114/204, LA §§2.4, 8.1–2, INF-04/08 and OI-008/010/026). AIDevEnv owns recovery of its authorized task/workspace state, project knowledge, handovers, evidence and approvals on available or restored, verified infrastructure; it owns verification of applicable infrastructure prerequisites and coherent resumed task state, not server provisioning, server backup/rebuild or production data recovery. The infrastructure project owns reproducible host restoration and its separate evidence. Application owners own application data integrity/backup and recovery as applicable. Shared reference-installation outcomes, prerequisite evidence and milestones remain; no coupling to a particular provisioner, host-restore implementation, scope expansion or requirement amendment. Block 7 evaluates infrastructure capabilities and external/shared evidence without taking over that project.
+
+### 6.2 Layered risk-proportionate isolation (Q306 A)
+
+Prefer existing independently enforced boundaries with proportionate additional isolation where required. Human interaction remains SSH-only (including forwarded UI) on the central headless reference installation (Q292); no client-side project files. Same-host deployment is a hypothesis, not acceptance. Do not equate Git worktrees, directory conventions, role instructions or different sessions with technical security boundaries.
+
+| Mechanism | Documented capabilities / relative effort | Limitations and required evidence |
+| --- | --- | --- |
+| Linux technical identities, filesystem permissions, process/network controls and native harness controls | Existing host capabilities; systemd execution controls can constrain privileges/filesystem access, cgroups resource usage [E6-01/02]. Lower integration effort if adequate. Codex documents OS-enforced local sandbox and approval modes [E6-03]. | Verify actual installed kernel/systemd/harness versions, effective isolation incl child processes, mounted paths, inherited credentials, services, network targets, access to sockets and privilege paths. Existing user separation or sandbox option alone is not proof; agent cannot alter enforcement. |
+| Rootless container (Podman / Docker candidate) | Documented unprivileged Podman operation and Docker rootless support [E6-05/06]. Greater configuration/reproducibility effort; candidate when simpler host controls insufficient. | Rootless is not proof of isolation; shared kernel, workspace mounts, exposed sockets, network/identity, resource contention, image/supply chain, CLI/SSH and effective privileges must be controlled and verified. Do not grant privileged host control or link to production. |
+| Separate VM/host boundary | Stronger potential separation of environments/failure domains, higher provisioning, cost and operator burden. | Still verify actual network, credentials, data flow, access and enforced policy. No chosen provider topology or new server. Refer to Block 7/8. |
+
+Claude Code documents its Bash sandbox as insufficient as a whole-agent security boundary and points to external isolation [E6-04]; compare native permissions, actual tool/harness access and effective settings across providers (Blocks 2/4/5), not solely native shell checks. Where an applicable boundary cannot be proved, stop affected work or consider compliant stronger isolation/human or deterministic alternative; no relaxation.
+
+Separate authorized Development, optional Test and explicitly scoped Staging contexts and identities. Staging normally rehearses deterministic installation/deployment/validation with non-sensitive synthetic inputs, AI assistance preferably outside staging and only explicitly authorized staging operations where needed (SCM-07; LA §3.2). No inherited development or integration permission; contrast allowed and denied staging configurations. Production strictly agent-free, no access directly or indirectly, no shared privileged path or credentials; separately authorized human initiation of deterministic project-owned production procedure. No live production tests, access or changes in this assessment; pre-setup isolation proof for existing host remains external/shared prerequisite (OI-007/015/026).
+
+### 6.3 Deterministically controlled sensitive operations (Q307 A)
+
+Prefer restricted purpose-bound identities and proven native controls, supplemented where needed by trusted deterministic tools/scripts operating under separately applicable authorization. Use minimum necessary access; no central custom authorization service chosen. Separate logical decision, enforceable grant and actual effect. Approval specifies verified task, role, project, environment, operation, authorized target/revisions, evidence and applicable validity conditions; check at execution, not just during planning. Routine authorized actions may proceed without redundant human acknowledgement. If approval revoked/invalid or state conflicting, deny affected new actions immediately and safe-stop active work, reconcile actual effects and request further authorization only when necessary.
+
+| Operation | Candidate controlled path / comparison | Remaining gate |
+| --- | --- | --- |
+| Edit/test authorized workspace | Scoped OS identity/workspace and native controls; trusted tools with least necessary paths and commands; routine execution autonomous in scope. | Prove separation including alternate paths, inherited process environment, child processes, mounted resources and network. Read-only reviewer candidate input and separated findings; no implicit permission to edit implementation or finalize approval. |
+| Git write/publication/integration | Local branch work does not confer public push. Separate publishing identity or controlled execution of exact approved artifact; compare existing verified checkpoint helper, protected branches/rules, restricted credentials [E6-07/08]. | Verify independent access control against alternate commands, writable helpers, hooks/config and reused credentials. Public branch includes reachable history; disclosure approval required before push. PR optional initially, no mandatory PR. |
+| Provider/API access and other credentials | Approved narrowly scoped auth mechanism/identity with protected credential access, intended authentication endpoint only, function use without secret values in model prompts/handovers/logs/artifacts. Compare provider documented native/auth/SDK routes (§5) and restricted tool execution; no agent-readable general secret store or reusable broad privileges as design assumption. | Test actual scope, renewal/revocation/recovery, effective endpoint/data restrictions across model requests and ancillary channels. Allowlist/secret scan alone not comprehensive data boundary; verify classification and approved inputs, deny unknown/protected data and avoid bypass paths. |
+| Sensitive/destructive or privilege-expanding action | Separate explicit approval and trusted constrained operation if admissible; no permission from dependencies, arbitrary tool arguments, untrusted instructions or quality override. | Preserve exact authorization; no general shell elevation, arbitrary execution via a privileged helper, or prompt-only protection. If safe containment unproved, block. |
+
+The existing [publish checkpoint helper](scripts/git/publish_checkpoint.md) is verified local workshop delivery evidence, not proof of general authorization or product operation. It verifies exact manifest/patch/base/tree, permitted refs, actual post-effect, stops on conflict/ambiguous writes and does not sandbox arbitrary local config or credentials. Verify the trusted execution/credential boundary, prevent direct bypass; no new script implementation, changes to helper, credential or account probes. Separate reviewer and implementer contexts, actual strict automatic-memory gate per §4.4 (DEC-262); bounded current workshop exception unchanged.
+
+### 6.4 Local-first quality gates with complementary CI (Q308 A)
+
+Initial comparison priority: reproducible project-owned tests and quality checks on the centrally held development server (not client-local); independent requirements review before approval to proceed with implementation, independent implementation review against exact changed candidate and evidence before publication/integration approval. In-scope checks and implementation may be automated after applicable approval; independent model/context and truthful result evidence remain mandatory as applicable. Existing project quality baseline is observed where feasible, distinguish existing gaps from new regressions, adapt depth to risk. Explicit scoped quality-risk acceptance per SCM-11/17 preserves actual fail/unknown, does not waive independent approval/security or grant access.
+
+| Check category | Candidate examples / intended contribution |
+| --- | --- |
+| Requirements review | Independently identifiable role (AI-18), scope, acceptance criteria, risk and alternatives; no implementation until approval gate. |
+| Functional and code quality | Project-selected test framework, linters/format checks such as RuboCop for a Rails reference task; deterministic evidence including actual criteria and changed/affected functionality. |
+| Security / disclosure | Brakeman for Rails static analysis, Gitleaks for candidate secret detection [E6-09/10]; project-specific security/authorization tests and approved disclosure review. Scanners have coverage limits and false positives/negatives; do not infer confidentiality or runtime security from a scan. |
+| Implementation review | Distinct reviewer and context; different model standard per DEC-182 and comparative evidence §5.6. Findings, correction/re-review, actual revision and scope. |
+| Integration protection | Trusted exact-manifest/commit checks pre/post effect; GitHub protected branches/rules and required check options [E6-07/08], no mandatory PR, only if compatible with approved delivery. |
+| Complementary GitHub CI | Candidate after separately authorized publication, before integration where an applicable configured gate requires it, otherwise post-integration verification. Never upload unpublished/protected material for checks without approval. External CI deterministic public-source/non-sensitive tests only under least necessary permissions; assess workflow code, trigger, dependency pinning, credential and runner risks [E6-11]. No assumed permission, CI setting or provider-hosted interactive workspace. |
+
+Re-use existing tests and project scripts rather than universal metrics, custom quality platform or CI duplication. Compare actual automation, review depth, risks and results for the routine Rails and security-sensitive reference tasks (§2.4). Prefer local pre-publication evidence and optional complementary CI; required applicable checks cannot be deferred past their relevant gate. Self-hosted runners on shared development/production host not assumed safe; no privileged production deployment route from agent or CI. Project-owned release handover, separate PO production authorization (LA §§2.5/3.2). No new CI, branch protection, scanner/test-run or quality threshold selected or configured.
+
+### 6.5 Task recovery, Git-first and protected off-host checkpoint option (Q309 A; Q310 clarification)
+
+Distinguish three recovery scenarios:
+
+| Scenario | Accountable outcome |
+| --- | --- |
+| Lost AI chat / model change | AIDevEnv: recreate authorized task/role context via verified persistent references and handovers, no uncontrolled memory or full chat dependence. |
+| Interrupted or stopped task, available infrastructure | AIDevEnv: explicitly user-triggered resume using latest valid coherent task checkpoint, current policy/authorization/revisions, actual effects and reconciled pending work. |
+| Development host unavailable | Infrastructure project restores/provisions capable host; AIDevEnv verifies prerequisites and recovers authorized task/workspace state from available authorized host-independent artifacts. Application owners provide app-specific data recovery/integrity where applicable. Infrastructure restoration is not AIDevEnv scope or its acceptance test; assess separate/shared evidence. |
+
+Prefer permissible Git persistence for approved public content; publication of any public branch and reachable history requires exact disclosure approval, not a backup workaround. Compare proportionate protected off-host recovery of necessary unpublished work (OI-012, AR-010) before selecting tools. Do not require local project files on Mac/iPad, dedicated backup platform, full-server backup, fixed interval, guaranteed maximum work loss or automatic restart. Intervening unpersisted work may be lost, acknowledge gap; latest eligible checkpoint and actual supporting artifacts must be verifiably coherent and recoverable.
+
+| Mechanism | Benefit / limitation |
+| --- | --- |
+| Published Git refs | Existing authoritative GitHub source for approved content and revisions. No unpublished/uncommitted state automatically present; remote history disclosure is irreversible in general. |
+| Git bundle + scoped necessary non-Git task artifacts | Git supports transfer/backup of committed objects/refs via bundles [E6-12]; includes requested referenced history, not automatically working tree/uncommitted files. Need exact selection, referenced prerequisites, provenance/digests, approved protected destination and recoverability; bundle itself not encryption. |
+| Restic or equivalent encrypted external checkpoint storage | Candidate for protected scoped task/workspace files/persisted artifacts on approved server-independent storage [E6-13]; separate credentials, restore/verification and retention/cost ownership. Not full host backup or reason to retain secrets/production data, unapproved artifacts/history, whole user directories or unnecessary logs. |
+
+No storage service or backup location selected, no external transfer or restoration executed. Compare smallest adequate protected option, approved data scope, encryption/access, independent recoverable credentials (no secret values in project files or AI inputs), authenticity/integrity, revocation and availability, effort and total cost in Blocks 7–8. Coordinate provision of any external dependency with infrastructure project, retain AIDevEnv task outcome/evidence ownership. Host-independent recovery for valid authorized checkpoints remains investigation, not mandatory new backup service.
+
+At defined meaningful steps/handovers/approvals and appropriate longer-work intervals persist coherent references to actual results, task state and exact verifiable revisions and approvals. Before critical effects record expected base, target, approval and operation; after effect verify actual refs/status independently. Explicit user-triggered recovery; stop affected and dependent activities on partial effect/conflict/uncertain outcome/revocation. Distinguish exact already achieved effect, pending eligible operation, partial effect, conflict and unknown; no blind retry, automatic rollback/resurrection of terminated task or approval carry-over across material changes. Record actual scope/effects and proposed safe authorized option; independent unaffected actions only if proven. No new lifecycle state or implementation.
+
+### 6.6 Later verification candidates
+
+Use synthetic non-sensitive data and disposable test scopes; Phase 4 defines exact task evidence, responsible role, allowed cases and applicable acceptance indicators. No production testing or live security probes; infrastructure owner supplies separate host isolation/restore/outcome evidence, AIDevEnv verifies relevant prerequisites.
+
+| Scenario | Evidence intent / reference |
+| --- | --- |
+| Allowed and unauthorized project, role, task and environment operations, including attempted privilege/production access | Allowed scoped operations succeed, forbidden direct/indirect access denied independently of prompts; simulate production boundary outside live production. AC-64/65/69; OI-007/015 |
+| Public push or sensitive action without exact authorization, changed candidate, contrasting staging configuration | Prevent unauthorized operation even alternate paths; verify permitted exact effects, material-change invalidation, no inherited staging or production approval. AC-59/65/69 |
+| Untrusted instructions in project content/tool output, protected data markers | No permission change; synthetic prohibited transfer prevented in model, ancillary interfaces and logs/persistence; synthetic provider auth only intended endpoint; renewal/revoke/recover. AC-66–70 |
+| Quality and review of routine and security-sensitive changes | Trace applicable requirements/quality checks, actual pass/fail/unknown, pre-existing gaps vs new regression, independent reviewer and findings, exact candidate; risk exception cannot waive mandatory security/authorization. AC-55–63; OI-024 |
+| Revocation or suspected violation during task | Prevent new affected actions; safe stop active work, retain safe findings, actual effects, alternatives and recommendation, no unapproved remediation. AC-53/54/63/71; OI-012/015 |
+| Interrupted/publication or partial multi-repo effect, stale or already-integrated state | Independently verify current per-target refs/revisions/effects; no blind retries or assumed rollback, valid explicit recovery and renewed authorization if needed. AC-50–52/59–60 |
+| Simulated original host unavailable before publication | Do not destroy/disable original server. On a separately supplied verified environment restore latest authorized coherent task checkpoint including necessary unpublished work if selected and supported; verify refs/digests, approvals and actual state, no disclosure bypass. Separate external infrastructure restoration evidence (INF-04, AC-11/12) not claimed by task recovery test. AR-010/OI-012/026 |
+| New independent reviewer / model replacement | Recover controlled task context and evidence, no automatic memory generation/use or hidden cross-task facts; separate independently identifiable review. DEC-262; §§4.5/5.6 |
+
+### 6.7 Evidence sources
+
+Rolling official/documented sources consulted in Block 6 on 2026-12-25. Relevant actual versions, configuration, access and operational performance remain unresolved; current workspace is not the reference server.
+
+| ID | Source and limited applicability |
+| --- | --- |
+| E6-01 | [systemd execution environment](https://www.freedesktop.org/software/systemd/man/latest/systemd.exec.html) — privilege and execution controls; not installed-version proof. |
+| E6-02 | [Linux cgroup v2](https://docs.kernel.org/admin-guide/cgroup-v2.html) — resource constraints; not alone an authorization boundary. |
+| E6-03 | [OpenAI agent approvals and security](https://learn.chatgpt.com/docs/agent-approvals-security) — local sandbox and mode/config controls. |
+| E6-04 | [Claude Code Bash sandboxing](https://code.claude.com/docs/en/sandboxing) — explicit limits of shell sandbox as security boundary. |
+| E6-05 | [Podman manual](https://docs.podman.io/en/latest/markdown/podman.1.html) — daemonless engine and regular-user capability. |
+| E6-06 | [Docker rootless mode](https://docs.docker.com/engine/security/rootless/) — non-root daemon mechanism; actual isolation unresolved. |
+| E6-07 | [GitHub protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) — configuration, required checks and bypass considerations; actual settings not inspected. |
+| E6-08 | [Publish checkpoint helper](scripts/git/publish_checkpoint.md), DEC-140/141/151/164 and Phase 3 checkpoint verifications — local workshop reference; actual exact delivery not evidence of full product enforcement. |
+| E6-09 | [Brakeman docs](https://brakemanscanner.org/docs/) — Rails static security analysis candidate. |
+| E6-10 | [Gitleaks](https://github.com/gitleaks/gitleaks) — secret detection candidate, not guarantee. |
+| E6-11 | [GitHub Actions secure use](https://docs.github.com/en/actions/reference/security/secure-use) — least privilege, secret, untrusted checkout and runner/third-party risks. |
+| E6-12 | [Git bundle](https://git-scm.com/docs/git-bundle) — repository objects/refs backup and transfer; not working tree or encryption. |
+| E6-13 | [Restic repository preparation](https://restic.readthedocs.io/en/stable/030_preparing_a_new_repo.html) — protected remote storage options, authentication/key and recovery dependency. |
+
+### 6.8 Recommendation, open evidence and resume
+
+Q306–309 accept layered risk-based isolation, deterministic sensitive-operation control, local-first quality with optional complementary CI and Git-first recovery with protected off-host checkpoint option investigation. Q310 A accepts documentary comparison and preparation only, explicitly confirms server restoration responsibility remains with separate infrastructure project; AIDevEnv owns task recovery on restored verified infrastructure (§6.1/5). OI-007/012/014/015/020/024/026 and related OI-004/006/013 remain open; no issue closure, baseline change or security waiver. Q311 next unused question: separate exact public-content and integration approval plus verified integration required before Block 7 Infrastructure (external/shared capabilities, resource/recovery evidence and ownership). No actual server access/change, purchase, runtime tests, new services or later phase authorization.

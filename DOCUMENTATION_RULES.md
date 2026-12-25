@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.17 |
+| Version | 1.0.18 |
 | Last Updated | 2026-12-25 |
 | Status | Approved local conventions — verified GitHub authority; Phase 3 assessment organization and repository tool governance |
 | Owner | Majo (Product Owner) |
@@ -166,3 +166,5 @@ Block 3 (Assessment §3, DEC-252–258) records the verified prior checkpoint, a
 Block 4 (Assessment §4, DEC-259–263) retains common authoritative instructions with minimal tool-specific adapters and file-first retrieval as comparison priorities; do not create competing knowledge copies, use automatic memory as authority, or migrate existing metadata formats. Apply the accepted technical eligibility gate to managed agent work and independent reviews: automatic cross-session memory generation/use disabled or absent with actual evidence; controlled file handovers and authorized sources remain valid. Q297 A permits the current source-grounded coordinating workshop provisionally with memory isolation unverified, not independent reviews. No settings change or baseline amendment; Q298 authorizes private checkpoint preparation only.
 
 Block 5 (Assessment §5, DEC-264–269) separates provider/model-specific configuration and evidence from logical role, task and document semantics. Document actual source/date and applicable plan/model/configuration, approval scope, access and economic assumptions, unresolved eligibility and independent review evidence; distinguish illustrative rates, measured actuals, estimates/commitments and model suitability. Existing memory gate and workshop exception unchanged; no final technology selection. Q304 authorizes private preparation only.
+
+Block 6 (Assessment §6, DEC-270–275) distinguishes documented mechanisms from actual technical enforcement, applicable quality criteria/results from approved overrides, and exact operation effects from authorization. Record scoped task checkpoint/recovery evidence, not protected data/credentials; public branch publication requires approval. Q310 explicitly confirms the external infrastructure project owns Development Server restoration, while AIDevEnv owns verified task recovery and prerequisite acceptance on available infrastructure; preserve shared evidence ownership. No new backup convention, tool or environment selected. Q310 authorizes private preparation only.

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.21 |
+| Version | 1.0.22 |
 | Last Updated | 2026-12-25 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 5 accepted, checkpoint integration pending; no requirements change |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 6 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -845,7 +845,7 @@ Research current official documentation and verify relevant feature availability
 
 Provider access via APIs and access via subscriptions must be assessed separately. Do not assume an existing ChatGPT, Copilot or other subscription authorizes use in arbitrary external orchestration tools.
 
-Blocks 1–4 accepted and actual integration verified (DEC-246/252/259/264); Block 5 AI Models & Providers accepted Q300–304 (DEC-265–269). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–5 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 5 checkpoint preparation approved; separate exact publication/integration approval and verification required before Block 6 Security, Quality & Recovery. Provider comparison, legitimate hybrid access, quality/risk-based model tiers and review-diversity evidence plan realize existing requirements; strict automatic-memory technical eligibility gate and bounded coordinating workshop exception unchanged (DEC-262). Requirements/classifications and Logical Architecture Baseline unchanged. No technology selection, settings change, spending, implementation or later-phase authorization.
+Blocks 1–5 accepted and actual integration verified (DEC-246/252/259/264/270); Block 6 Security, Quality & Recovery accepted Q306–310 (DEC-271–275). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–6 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 6 checkpoint preparation approved; separate exact publication/integration approval and verification required before Block 7 Infrastructure. Layered isolation, deterministic controlled operations, local-first quality, Git-first task recovery and explicit external infrastructure server restoration responsibility (Q310/DEC-275) preserve existing requirements/role allocation. Strict automatic-memory eligibility and bounded current workshop exception unchanged (DEC-262). Requirements/classifications and Logical Architecture Baseline unchanged. No technology selection, settings change, spending, implementation or later-phase authorization.
 
 ### Phase 4 — Architecture decision and pilot specification
 Select a tentative target architecture based on measured feasibility, constraints and trade-offs. Define minimal pilot tasks, acceptance tests, branch/task controls, restart checkpoints and threat model. Establish cost and resource measurement before expanding.

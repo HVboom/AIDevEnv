@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.24 |
+| Version | 1.0.25 |
 | Last Updated | 2026-12-25 |
-| Status | Phase 3 Block 5 catalogue; checkpoint changes subject to exact approval and verified integration |
+| Status | Phase 3 Block 6 catalogue; checkpoint changes subject to exact approval and verified integration |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -29,7 +29,7 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 | [decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md](decisions/AIDevEnv_Phase1_and_Bootstrap_Decision_Log.md) | DEC-001–131: decisions and rationale from Phase 1 and Repository Bootstrap | Historical Decision Log | Phase 1 / Bootstrap | Product Owner | Preserved decisions; interpret effective status and explicit later supersession; closed for new entries |
 | [decisions/AIDevEnv_Phase2_Decision_Log.md](decisions/AIDevEnv_Phase2_Decision_Log.md) | Phase 2 decisions, rationale and references to earlier decisions | Historical Decision Log | Phase 2 | Product Owner | Preserved Phase 2 decision record; closed for new entries after effective closure (DEC-238) |
 | [decisions/AIDevEnv_Phase3_Decision_Log.md](decisions/AIDevEnv_Phase3_Decision_Log.md) | Phase 3 decisions, rationale, approvals and verified checkpoint evidence | Decision Log | Phase 3 | Product Owner | Active decision record subject to exact checkpoint approval and actual integration; no implementation authorization |
-| [AIDevEnv_Technology_and_Economic_Assessment.md](AIDevEnv_Technology_and_Economic_Assessment.md) | Assessment method, candidate capabilities, eligibility evidence, qualitative and quantitative trade-offs and recommendations for Phase 4 | Technology and economic assessment | Phase 3 | Product Owner | Current comparison method, orchestration, developer experience, context/knowledge, provider/model access, economics and review-diversity evidence, reference-installation constraints and memory gate on verified integration; not a new baseline, final selection or execution grant |
+| [AIDevEnv_Technology_and_Economic_Assessment.md](AIDevEnv_Technology_and_Economic_Assessment.md) | Assessment method, candidate capabilities, eligibility evidence, qualitative and quantitative trade-offs and recommendations for Phase 4 | Technology and economic assessment | Phase 3 | Product Owner | Current comparison method, orchestration, developer experience, context/knowledge, provider/model access, economic/review-diversity evidence, security/quality and task recovery, reference-installation constraints, memory gate and external infrastructure restoration boundary on verified integration; not a new baseline, final selection or execution grant |
 | [AIDevEnv_Logical_Architecture.md](AIDevEnv_Logical_Architecture.md) | Product-neutral logical design, chapter contracts including task state/authorization/handover/recovery, orchestration/role contracts, developer interaction and independent infrastructure/cost boundaries, responsibilities, traceability and workshop resume point | Logical Architecture | Phase 2 | Product Owner | PO-approved architecture baseline, exact integration and effective closure verified (DEC-238); not technology selection or implementation authorization |
 | [AIDevEnv_Open_Issue_Log.md](AIDevEnv_Open_Issue_Log.md) | Open and resolved questions, review phases and resolution references | Governance | AIDevEnv | Product Owner | Authority for tracked open issues and their documented status; not a list of accepted requirements |
 | [AIDevEnv_Change_Log.md](AIDevEnv_Change_Log.md) | Changes to the documentation since its initial draft | Traceability | AIDevEnv | Product Owner | Historical record of documented changes; does not override current specifications or decisions |

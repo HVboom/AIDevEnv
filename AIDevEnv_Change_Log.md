@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.21 |
+| Version | 1.0.22 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 5 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 6 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -537,3 +537,7 @@ Q293 A explicitly approved exact Block 3 publication/integration; PO reported in
 ## 1.0.21 — 2026-12-25 — Phase 3 Block 5 AI Models & Providers
 
 Q299 A explicitly approved exact Block 4 publication/integration; PO reported integrated. Actual main and phase3/block-04-context-knowledge verified at b6668d210bb61c5e049f2f9196b18fb0fe3b160d, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree 73eef321a5cd55fb691db186e3529014c8b1a0eb, unchanged baseline tag (DEC-264). Q300–304 accept OpenAI and Anthropic primary, supplementary Google/Mistral, legitimate hybrid subscription/API paths, quality/risk-based tiers, cross-/within-provider comparative review and evidence plan (DEC-265–269). Assessment 0.5.0 §5 documents official-source screening, illustrative rates/budget arithmetic, provider controls and comparison scenarios; actual access, controls, quality, entitlement and cost unresolved, no runtime tests. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q304 A authorizes private preparation only; exact public-content and integration approval and actual verification required before Block 6. No final technology, provider purchase, settings change, spending or implementation.
+
+## 1.0.22 — 2026-12-25 — Phase 3 Block 6 Security, Quality & Recovery
+
+Q305 A explicitly approved exact Block 5 publication/integration; PO reported integrated. Actual main and phase3/block-05-ai-models-providers verified at a2a8b8d179a0a98f68d8bcce3d62e0b353765d04, one commit ahead and zero behind prior base, all 30 tracked blobs matching approved tree ed7d886bb04497a382605d90f323a9824aa390e2, unchanged baseline tag (DEC-270). Q306–310 accept layered risk-based isolation, deterministically controlled sensitive operations, local-first quality with complementary authorized CI, Git-first and protected host-independent unpublished task checkpoint investigation; Q310 explicitly confirms Development Server recovery belongs to separate infrastructure project, not AIDevEnv (DEC-271–275). AIDevEnv owns authorized task recovery and verification of prerequisites on restored infrastructure; existing external/shared milestones unchanged. Assessment 0.6.0 §6 records documentary comparisons and synthetic evidence plan; no actual enforcement, host recovery or quality test claims. Project Instructions 0.4.1 retained byte-for-byte; both baselines, all 150 requirements/92 scenarios, original decision rows and 26 issue IDs/statuses (23 open, 3 closed), prior reviews and scripts preserved. Q310 A authorizes private preparation only; exact publication/integration approval and actual verification required before Block 7. No final technology, settings change, spending, server access/change or implementation.

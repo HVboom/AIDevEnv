@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Decision Log |
-| Version | 1.0.21 |
+| Version | 1.0.22 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–5 accepted; Block 4 integration verified; Block 5 private checkpoint pending exact publication/integration approval and verification |
+| Status | Blocks 1–6 accepted; Block 5 integration verified; Block 6 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Record Phase 3 decisions, rationale, approval boundaries and verified checkpoint evidence without duplicating assessment content. |
 
@@ -93,3 +93,18 @@ Q299 A explicitly authorized exact Block 4 public content and integration; PO re
 | DEC-269 | 2026-12-25 | Accepted — preparation only | Q304 A; Q300–304 completed | Accept Block 5 documentary comparison and evidence plan; prepare private exact checkpoint. Separate exact public-content publication/integration approval and verification before Block 6. | Preserve scoped decisions and uncertainty; no final provider, paid use, runtime tests or implementation. | Assessment §5.8; Change Log 1.0.21 |
 
 Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q305), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 6 Security, Quality & Recovery after verification. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.
+
+## 8. Block 5 integration and Block 6 — Security, Quality & Recovery
+
+Q305 A explicitly authorized exact Block 5 public content and integration; PO reported integrated. On 2026-12-25 actual public main and phase3/block-05-ai-models-providers verified at `a2a8b8d179a0a98f68d8bcce3d62e0b353765d04`, one commit ahead and zero behind prior governing commit `b6668d210bb61c5e049f2f9196b18fb0fe3b160d`, merge base equal to that prior commit, exact nine modified paths, all 30 pinned blobs matching approved tree `ed7d886bb04497a382605d90f323a9824aa390e2`, baseline tag unchanged at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. No verification-only commit.
+
+| ID | Date | Status | Context | Decision | Rationale | References |
+| --- | --- | --- | --- | --- | --- | --- |
+| DEC-270 | 2026-12-25 | Verified actual integration | Q305 A; PO reported integrated | Record exact Block 5 approval/integration and verified governing ref; resume Block 6. | Preserve authority and approval evidence. | DEC-269; actual comparison/blob evidence above |
+| DEC-271 | 2026-12-25 | Accepted comparison priority | Q306 A | Prefer layered risk-proportionate isolation, existing Linux identity/filesystem/process/network and tool controls where demonstrably sufficient, evaluate rootless containers or distinct environments where necessary; reject unproved mandatory boundary. | Control threats without premature container/host commitment; worktrees are not a security boundary. | LA §3; SEC-01–15; Assessment §6.2; OI-007/015 |
+| DEC-272 | 2026-12-25 | Accepted comparison priority | Q307 A | Prefer deterministically controlled sensitive operations, separately authorized scoped identity, credentials and trusted tool execution; reuse existing mechanisms before custom control components, verify bypass prevention and effects. | Permission distinct from prompt, tool availability or quality override. | DEC-143/148/262; Assessment §6.3; OI-007/012/015 |
+| DEC-273 | 2026-12-25 | Accepted comparison priority | Q308 A | Prefer Development-server local pre-publication quality checks and independent reviews, complementary GitHub CI after authorized publication where appropriate and before integration where required; PR optional initially. Preserve baseline, truthful quality/approval evidence and risk scope. | Avoid unnecessary CI duplication and unauthorized disclosure; no quality/security waiver. | AI-18/19; SCM-09–17; Assessment §6.4; OI-014/020/024 |
+| DEC-274 | 2026-12-25 | Accepted comparison priority | Q309 A | Git-first for authorized published content; investigate simple protected host-independent recovery option for necessary unpublished task checkpoints, without public-push bypass, client-local files or mandatory full backup service. Explicit user-triggered resume and reconciliation. | Recover coherent authorized task state, proportionate effort and no guarantee of zero work loss. | LA §5.5–7; AR-010; Assessment §6.5; OI-012/013/026 |
+| DEC-275 | 2026-12-25 | Confirmed boundary; accepted preparation only | Q310 A with explicit PO clarification; Q306–310 completed | Development Server recovery is responsibility of separate infrastructure project; AIDevEnv owns authorized task/workspace recovery on available/restored verified infrastructure and verification of prerequisites, not server provisioning/restore, with shared milestones unchanged. Accept documentary Block 6 comparison and prepare private exact checkpoint. Separate public-content approval and verified integration before Block 7. | Reinforce existing scope allocation; avoid accidental expansion to host backup/rebuild. | DEC-099–102/114/204; LA §§2.4, 8.1–2; Assessment §§6.1/5–8; OI-008/010/026; Change Log 1.0.22 |
+
+Next action: review exact private candidate, disclosure and manifest; obtain separately traceable scoped publication/integration approval (Q311), verify actual governing ref/tree/versions and unchanged baseline tag. Resume Block 7 Infrastructure after verification, preserving external/shared responsibility. No settings change, runtime test, provider purchase, implementation, new baseline requirement or final technical decision authorized.
