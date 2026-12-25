@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Technology and economic assessment |
-| Version | 0.2.0 |
+| Version | 0.3.0 |
 | Last Updated | 2026-12-25 |
-| Status | Blocks 1–2 accepted (Q272–284); Block 1 integration verified; Block 2 private checkpoint subject to exact publication/integration approval and verification |
+| Status | Blocks 1–3 accepted; Block 2 integration verified; Block 3 private checkpoint pending exact publication/integration approval and verification |
 | Owner | Majo (Product Owner) |
 | Purpose | Compare coherent technical setups and economic viability against the approved requirements and logical architecture; prepare decisions and evidence plans for Phase 4. |
 
@@ -33,8 +33,8 @@ The following sequence is accepted. Later blocks are comparison topics, not clai
 | Block | Title | Coverage and principal issue routes |
 | --- | --- | --- |
 | 1 | Assessment Framework | Criteria, evidence, current assumptions, comparison method and workshop allocation. Accepted Q278; exact integration verified (DEC-246). |
-| 2 | AI Orchestration | Accepted Q280–284; documented mechanism screening and two comparative reference tasks (§2); private checkpoint pending exact publication/integration and verification. OI-002/013/014/020/024. |
-| 3 | Developer Experience | iPad and desktop, actual shared task context/workspaces, interruption/recovery, evidence and approvals, isolation/concurrency; Target notifications/overview separately. OI-003/006/023. |
+| 2 | AI Orchestration | Accepted Q280–284; documented mechanism screening and two comparative reference tasks (§2); exact integration verified (DEC-252). OI-002/013/014/020/024. |
+| 3 | Developer Experience | Accepted Q287–292; reference-installation constraints and mechanism screening (§3); private checkpoint pending exact publication/integration and verification. iPad and desktop, actual shared task context/workspaces, interruption/recovery, evidence and approvals, isolation/concurrency; Target notifications/overview separately. OI-003/006/023. |
 | 4 | Context & Knowledge | Independent repositories with metadata, monorepo, submodules or justified alternatives; policy/dependency resolution, profile and metadata, controlled onboarding, reproducible retrieval. OI-001/013–015/025. |
 | 5 | AI Models & Providers | Actual subscription/API access, authorized default and override, replaceability, model and provider diversity, quality/economics, data/auth boundary and Phase 4 review experiment design. OI-004/024; related OI-002/005/015. |
 | 6 | Security, Quality & Recovery | Actual enforcement beyond prompts, staging, scoped reviews/approvals, exact integration/reconciliation, valid task checkpoints including proportionate unpublished work recovery, stop/resume/revoke. OI-007/012/014/015/020/024/026. |
@@ -174,4 +174,69 @@ Prefer interactive single-choice alternatives with recommendations, numbered tex
 
 ### 2.7 Resume and boundaries
 
-Block 2 Q280–284 accepted, including private checkpoint preparation only; exact review/public-disclosure and publication/integration approval and actual verification pending. Next unused question Q285 at preparation. After verified actual integration, resume Block 3 Developer Experience (OI-003/006/023; §1.2), including Q282 interaction preference, rechecking current technology/version and workspace evidence. No final setup, required capability waiver, paid expense, pilot, live test, installation, environment change, implementation or later-phase authorization. All 26 issue IDs and statuses remain unchanged; Block 2 evidence routes remain open as above.
+Block 2 accepted Q280–284; the PO reported integration and coordinator verified actual exact main/branch content on 2026-12-25 (DEC-252; approval/evidence distinction there). Settings payload 0.4.0 exceeded the actual settings capacity reported by the PO. The PO applied the compact 0.4.1 replacement and the current session received that exact instruction text (DEC-253); no independent settings-store or fresh-session verification. See §3 for current resume position. No final setup, required capability waiver, paid expense, pilot, live test, installation, environment change, implementation or later-phase authorization. All 26 issue IDs and statuses remain unchanged; Block 2 evidence routes remain open as above.
+
+## 3. Developer Experience
+
+### 3.1 Reference-installation constraints and comparison scope (Q287–292)
+
+The PO confirmed no predefined UI preference (Q287 C): compare IDE-first and hybrid/separate interaction, not identical interfaces. The usual iPad interaction assumes physical keyboard and pointing device (Q288 A), not a requirement on other users. Prefer direct access without a continuously running desktop intermediary (Q289 A); an additional bridge is only worth consideration if justified and compatible with the mandatory gates. Q290 A prioritizes Git worktrees as a lightweight workspace candidate, with separate clones or more isolated execution when justified. Q291 A accepts the Block 3 assessment and private preparation subject to clarification of relevant new conflicts; the PO's subsequent completed Q292 A resolves the access-path question.
+
+**Binding for the initial personal reference installation, not a new product-wide baseline:** persistent project/task working files, source workspaces and agent execution are centrally located on the headless DigitalOcean development server. macOS desktop and iPadOS are the initial client targets; Windows is not within this reference evaluation. No client-local project workspace or archive transfer as normal workflow. Interactive server access must use authenticated SSH, including SSH local forwarding for browser-based interfaces. An exposed web listener or provider-operated remote-control relay is not an alternative to this access path. A browser rendering locally is not a server desktop or a client-local working copy; assess transient client caches and credentials under existing security policy. GitHub remains sole authoritative documentation repository; the host contains the actual working copies. Approved Git transport and authorized model inference/authentication APIs are distinct from interactive server access and remain subject to existing security, disclosure and cost gates. Do not equate server-local execution with keeping all model input on-device; prohibited material cannot leave the authorized boundary. No production agents or new infrastructure authorization.
+
+This narrows reference-installation eligibility without altering DX-01 (equivalent task capabilities, not identical UI), DX-02/03 preferences, DX-04, DX-07 or the product's provider/platform neutrality. Other adopters may choose compatible infrastructure/client paths under their approved constraints. Mandatory product outcomes still govern every setup. OI-003/006/023 remain open.
+
+### 3.2 Access-path screening
+
+Rolling official documentation checked 2026-12-25; exact installed versions, entitlements, licensing, resource consumption and actual operation remain unresolved. S = specific documented capability, U = unresolved in the reference setup, X = demonstrated conflict for this realization. No end-to-end pass.
+
+| Candidate / realization | Documented capability and relative fit | Assessment / follow-up |
+| --- | --- | --- |
+| macOS VS Code Desktop + Remote SSH | IDE and server-side filesystem/execution without local source checkout [E3-01]. | S for remote workspace mechanism; U for actual extension/agent availability, exact same task context and security/licensing. Desktop half only, needs iPad counterpart. |
+| code-server over SSH forwarding, Mac and iPad browser/PWA | Browser IDE; official iPad PWA and SSH forwarding guidance [E3-02–04]. Low additional setup if existing service works. | S for web IDE and SSH forwarding separately; U for actual iPad forwarding, browser/PWA backgrounding/reconnect and agent extensions. iPad has no assumed built-in SSH client. Open VSX and extension compatibility/terms differ from Microsoft VS Code; do not assume Copilot/Codex/Claude extension parity or bypass marketplace terms. |
+| Direct SSH terminal + server-side Codex CLI, Claude Code CLI, OpenCode or thin file coordination | Existing native/CLI candidates in §2; terminal operates against real server workspace. | S at mechanism level, U for approved access, model/role/session context, equivalent evidence inspection and PO decisions. Could combine with SSH-tunneled IDE or web interface, not require external desktop. No final tool selected. |
+| OpenCode Web over SSH forwarding | Server UI with authenticated pairing, default loopback listener and documented SSH forwarding [E3-05]. | S for documented web transport; U for iPad behavior, supported workflow, extensions/IDE integration, authorization and persistent task evidence. Pairing is not approval; protect credentials/cookies, verify actual bind/auth and revoke behavior. |
+| VS Code Remote Tunnels | Provider-mediated remote access, can work without SSH [E3-06]. | X for reference interactive access when using the service relay instead of direct SSH; Remote SSH on macOS remains a candidate. |
+| Claude Code Remote Control | Continues a running session but messages pass through Anthropic's service over TLS [E3-07]. | X for the reference interactive access path, even if execution/files remain on server; CLI/SDK under genuinely SSH-controlled workflow remain candidates. |
+| Codex Remote / mobile host integration | Provider-mediated control of a connected host or remote environment [E3-08–09]. | X for using that mobile control relay as the reference interactive path; an additional desktop host also conflicts with the direct-access preference absent justification. Do not infer direct iPad-to-headless-host SSH from a desktop-to-host SSH leg; retain server-side CLI/appropriate integration candidates. Hosted execution outside the reference host is not a substitute for its central workspace. |
+
+A documented iPad SSH client with local port forwarding (e.g. Blink Shell [E3-10]) is a candidate dependency, not an installed/approved product, purchase or demonstrated background tunnel. Verify foreground/background lifecycle (including switching between SSH client and Safari/PWA), local listener scope, reconnection, authentication, keyboard/pointing input and actual access to both web IDE and task UI. If this path fails, investigate another compatible SSH client, SSH-terminal interaction plus an appropriate evidence path, or explicitly return to PO with alternatives before relaxing Q292. Do not assume HTTPS directly exposed to the Internet, vendor relay, or always-on Mac as fallback. No new UI service or app is mandated.
+
+### 3.3 Interaction and task continuity (DX-01/04/05/08/09/10/11, AI-12, LA §§5–7)
+
+Compare (a) IDE-first chat/terminal with workspace evidence, (b) hybrid remote IDE plus an SSH-tunneled task/agent UI or CLI, and (c) lightweight terminal/file-oriented interaction with an adequate review/decision surface. IDE-first reduces switching and additional services if native supported mechanisms meet all gates; hybrid may improve direct interaction and portability across model runtimes but introduces state/context synchronization, authorization and maintenance obligations. Terminal-first is a minimal comparator, not sufficient by itself unless it demonstrably covers the required evidence/decision experience. UI labels alone are not parity evidence.
+
+Both clients must select/recover the same authorized task and exact workspace/revision; inspect source, diffs, docs, progress/results/tests and outstanding approval context; give instructions, interact with specialists, approve/reject with traceable explicit submission, and allow controlled exceptional manual intervention without overwriting agent changes. Evaluate interactive single-choice questions/radio buttons with recommendations, meaningful alternatives, free text and numbered fallback per DEC-249. Selection is not approval. Preserve context, scope, revision, effective authorization, decision and evidence server-side; reject stale/mismatched approvals. Plain-text fallback must convey the same decision context and submission semantics. No custom UI requirement. Test same-task switch Mac to iPad and back, stale client, tunnel interruption, safe pause/resume and revocation without manual copy or transcript replay. Server-held task/checkpoint state is necessary; a persistent shell/session or native chat history alone is insufficient. DX-10 client-independent continuation is Desired / Initial and not a mandatory initial outcome; independently recoverable task state remains mandatory. Compare simple supervised/session mechanisms before a custom scheduler; no process manager selected. DX-13/14 notifications/overview remain Desired / Target; cross-project state/evidence may be reused later, no unsolicited provider relay or mandatory dashboard introduced.
+
+### 3.4 Workspace separation (Q290; DX-06, AI-16/17, TASK, SCM, SEC; LA §7)
+
+| Mechanism | Benefit | Limitation / eligibility |
+| --- | --- | --- |
+| Git worktree per active task/branch as initial comparison priority [E3-11] | Separate working directory/index/HEAD with shared repository storage; relatively inexpensive disk and preparation. | Shared objects/refs and host/process permissions mean not a security or dependency boundary; verify task/branch binding, worktree locking, dirty changes, shared refs, concurrent actions and cleanup. No forced branch reuse or deletion. |
+| Separate clone on server | Separate repository metadata and working directory; more independence for conflicting tasks/versions. | More disk/setup and synchronization; still not enforced OS/process isolation merely because clone is separate. |
+| More isolated runtime (separate scoped identity/process or container, separate dependency/runtime paths, justified stronger boundary) | Can restrict shared dependencies, credentials and access if actually enforced. | More setup/resource/maintenance; shared writable mounts or overprivileged processes can defeat isolation [E3-12]. Verify actual filesystem, identity, network, runtime, secrets, write and production boundaries; worktree or clone may be nested inside appropriate isolation. |
+
+All workspaces remain on the host. Distinguish separation for task consistency from enforced security boundaries. Use proportional risk-based isolation, always meeting mandatory SEC/SCM requirements; non-production environments only. Evidence required for two independent projects/branches, concurrent index/workspace and dependency changes, denied cross-scope access, recovery of authorized unpublished work, clean integration and safe cleanup; scale and parallelism depend on actual resource measurement. Actual host capacity/separation remains for Blocks 6–7; no isolation implementation or capacity acceptance. No selection of container engine, agent framework, clone/worktree script or directory topology.
+
+### 3.5 Evidence sources
+
+| ID | Source and limited applicability |
+| --- | --- |
+| E3-01 | [Microsoft — Remote Development using SSH](https://code.visualstudio.com/docs/remote/ssh) — remote filesystem/extension runtime; not iPad parity. |
+| E3-02 | [Coder — iPad](https://coder.com/docs/code-server/ipad) — PWA/keyboard experience. |
+| E3-03 | [Coder — Securely Access code-server](https://coder.com/docs/code-server/guide) — SSH forwarding; iPad client caveat. Do not adopt direct exposed HTTPS alternative under Q292. |
+| E3-04 | [Coder — FAQ](https://coder.com/docs/code-server/FAQ) — Open VSX and Microsoft marketplace differences. |
+| E3-05 | [OpenCode — Web](https://opencode.ai/docs/cli/web/) — pairing, loopback and SSH forwarding. |
+| E3-06 | [Microsoft — Remote Tunnels](https://code.visualstudio.com/docs/remote/tunnels) and [CLI](https://code.visualstudio.com/docs/configure/command-line) — alternate provider-mediated access without SSH. |
+| E3-07 | [Anthropic — Remote Control](https://code.claude.com/docs/en/remote-control) — local execution, provider-routed interactive transport. |
+| E3-08 | [OpenAI — Remote engineering](https://developers.openai.com/blog/mastering-codex-remote-for-engineering) — connected host interaction. |
+| E3-09 | [OpenAI — Agentic tools](https://help.openai.com/en/articles/20001275-agentic-tools-in-chatgpt) — mobile remote vs hosted execution; actual entitlement/host combinations not verified. |
+| E3-10 | [Blink Shell — Advanced SSH](https://docs.blink.sh/advanced/advanced-ssh) — documented local forwarding; iPad operational evidence required. |
+| E3-11 | [Git — git-worktree](https://git-scm.com/docs/git-worktree) — linked metadata and separate working trees. |
+| E3-12 | [Docker — Bind mounts](https://docs.docker.com/engine/storage/bind-mounts/) — host file access via mounts; not a security guarantee. |
+
+### 3.6 Recommendation, evidence routing and resume
+
+Prioritize direct SSH-connected server workspaces, compare IDE-first and hybrid/CLI alternatives without UI lock-in; keep Codex and Claude Code as equal orchestration candidates alongside OpenCode and other §2 candidates in compliant realizations. No final selected setup; provider relay exclusions apply to the stated access mechanisms, not wholesale provider rejection. A direct remote Mac IDE plus iPad SSH-tunneled code-server is a promising comparison path, not demonstrated device parity. OpenCode Web + IDE or CLI comparison is likewise conditional. Assess actual supported client mechanisms, licensing and access in Blocks 5/8; actual enforcement/recovery Block 6, resource/host Block 7, full setups Block 9 and planned Phase 4 evidence. Focus on the tests above for OI-003/006/023; no issue closure, baseline change, mandatory waiver or runtime claim.
+
+Q291 A and completed Q292 A authorize private consolidation of Block 3 reflecting these constraints and observed settings application; separate exact public-content and integration approval (Q293 next unused question) and actual verification required before Block 4 Context & Knowledge. No implementation, installation, model subscription, spending or later-phase authorization.

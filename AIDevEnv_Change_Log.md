@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.18 |
+| Version | 1.0.19 |
 | Last Updated | 2026-12-25 |
-| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 2 accepted, checkpoint integration pending; no requirements change |
+| Status | Living log — approved Baseline 1.0.0; Phase 3 Block 3 accepted, checkpoint integration pending; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -525,3 +525,7 @@ Actual Phase 2 exact release verified at main and phase2/block-08-architecture-r
 ## 1.0.18 — 2026-12-25 — Phase 3 Block 2 AI Orchestration
 
 Actual Block 1 integration verified at main and phase3/block-01-assessment-framework commit be157237e4996825e3164ec3347487af1679862b, tree ce58217bd88de6d3b3d14abee06588f830bd45ca, matching prior manifest and unchanged baseline tag (Q279, DEC-246). Q280–284 accept five technology candidates plus minimal file-driven coordination, documentary comparative evidence for routine Rails and security-sensitive authorization reference tasks, interactive decision preference under existing DX-11, and prioritization of native/thin hybrid approaches with LangGraph retained (DEC-247–251). [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) 0.2.0 records evidence scope, status, gaps and next-block routes. Project Instructions payload 0.4.0 candidate adds interactive question preference, free-text/text fallback and explicit submission; actual settings application pending verification, not inferred from repository integration. Update affected navigation, inventory/profile, rules and resume pointers. Both baselines unchanged, 150 requirements/92 scenarios, 26 issue IDs/statuses (23 open, 3 closed), prior decision rows and historical independent reports preserved. No new issue, selected technology, pilot, tests, spending, implementation or Phase 4 authorization. Q284 grants private preparation only; separate exact publication/integration approval and actual verification required before Block 3.
+
+## 1.0.19 — 2026-12-25 — Phase 3 Block 3 Developer Experience
+
+PO reported Block 2 integrated; actual main and phase3/block-02-ai-orchestration verified at 778e4235ade012a8e8feb80453c1bc6a280b8d26, tree 60a92cc12a9b4b8bb38f01d920b8d5ab790f5969 matching prior manifest, unchanged baseline tag and all 30 tracked blobs verified (DEC-252; no separately recorded Q285 lettered answer). PO reported 0.4.0 settings too long; compact 0.4.1 PO-confirmed applied and exact current-session text observed (DEC-253), no independent store inspection/fresh-session verification. Q287–292 accept IDE/hybrid comparison, usual iPad keyboard/pointing-device use, direct access preference, worktree priority, central headless DigitalOcean reference workspace, macOS/iPadOS and exclusive SSH interactive access incl forwarded web UI (DEC-254–258). Provider relay access conflicts for this reference realization, not provider-wide rejection; model APIs remain subject to existing boundaries. Assessment 0.3.0 §3 records documented mechanisms, gaps and evidence routing; no runtime or eligibility pass. All 150 requirements, 92 scenarios, both baselines, original decision rows, 26 issue IDs/statuses (23 open, 3 closed) and previous reviews retained. Q291 A/Q292 A authorize private preparation only; exact public-content and integration approval and actual verification required before Block 4. Update affected navigation and rules, no product implementation, purchase, infrastructure change, new requirement or later phase authorization.

@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.18 |
+| Version | 1.0.19 |
 | Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 2 accepted, checkpoint integration pending |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 3 accepted, checkpoint integration pending |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -274,3 +274,7 @@ Phase 2 exact release integration and explicit Phase 3 invocation verified under
 ## 26. Phase 3 — Block 2 orchestration assessment handoff
 
 Actual Block 1 integration verified under Q279 (DEC-246). Q280–284 accept documentary screening and comparative reference tasks plus native/hybrid priority (DEC-247–251; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §2). OI-002/013/014/020/024 remain open for concrete contracts, applicability/enforcement and actual evidence; OI-004 model access/provider and independence follows Blocks 5–6; OI-003/006/023 developer experience/workspace/interaction follow Block 3, including structured decisions under existing DX-11 (no additional UI requirement or issue). OI-015 remains open for effective controls. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No final technology, runtime acceptance, spending or implementation. Exact checkpoint approval/integration and actual verification required before Block 3.
+
+## 27. Phase 3 — Block 3 developer experience handoff
+
+Actual Block 2 integration verified (DEC-252). Q287–292 accept the comparison scope, worktree priority, reference-installation constraints and private checkpoint (DEC-254–258; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §3). OI-003/006/023 remain open: actual SSH/iPad tunnel and equivalent task/evidence/approval context, workspace separation and controlled continuity evidence; notifications/overview remain Desired / Target. OI-007/015 actual boundary enforcement and OI-009 host capacity remain for Blocks 6–7; provider access/licensing and economics Blocks 5/8; OI-001/013–015/025 continue in Block 4. OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. No runtime evidence, final technology, spending or implementation. Exact checkpoint publication/integration approval and actual verification required before Block 4.
