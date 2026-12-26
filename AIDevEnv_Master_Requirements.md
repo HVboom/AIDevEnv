@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.24 |
-| Last Updated | 2026-12-25 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 2 closed; Phase 3 Block 8 accepted, checkpoint integration pending; no requirements change |
+| Version | 1.0.29 |
+| Last Updated | 2026-12-26 |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 3 completion conditional on verified exact release; no requirements change |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -845,10 +845,12 @@ Research current official documentation and verify relevant feature availability
 
 Provider access via APIs and access via subscriptions must be assessed separately. Do not assume an existing ChatGPT, Copilot or other subscription authorizes use in arbitrary external orchestration tools.
 
-Blocks 1–7 accepted and actual integration verified (DEC-246/252/259/264/270/276/282); Block 8 Economics & Sustainability accepted Q318–322 (DEC-283–287). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–8 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). Private Block 8 checkpoint preparation approved; separate exact publication/integration approval and verification required before Block 9 Consolidation & Recommendations. Cost/contract/replacement and usage sensitivity, simple forecast including pending commitments, optional reserve and preference for reuse/no incremental fixed cost; Q321 B reported existing browser access, paid access tools deferred, no exception approved. Existing shared/external infrastructure responsibilities, approved security/access requirements, strict automatic-memory eligibility and bounded current workshop exception unchanged. Requirements/classifications and Logical Architecture Baseline unchanged. No technology/contract selection, settings change, spending, implementation or later-phase authorization.
+Blocks 1–8 accepted and actual integration verified (DEC-246/252/259/264/270/276/282/288); Block 9 accepted Q324–328 for private independent review candidate (DEC-289–292). See [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §§1–9 and [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md). A native/file-driven, B OpenCode conditional lead, C native hybrid thin or LangGraph; full-ID evidence coverage, comparison and proposed Phase 4 evidence path, all technical gates unresolved. Existing approved scope/security/access, economic and shared/external responsibility preserved. DEC-293 replaces the Phase 3 memory-settings gate with mandatory authorized knowledge policy, source provenance and preferred feasible technical memory controls, without changing baseline IDs/classifications/security obligations. Private 0.9.1 was reviewed; Q329–334 dispositions and independent 0.9.2 re-review returned (all ten original findings resolved at assessment depth). Q335 A (DEC-300) accepts the four additional localized findings/observations; private 0.9.3 corrections were prepared and checked by the coordinator. PO declined the third independent review (not executed) and requested closure preparation (DEC-301). Resume from [Phase 3 Completion Summary](AIDevEnv_Phase3_Completion_Summary.md) and [Phase 3 Decision Log §15](decisions/AIDevEnv_Phase3_Decision_Log.md#15-conditional-phase-3-release-and-handoff), Q336 scoped risk decision and separate exact Q337–338 approvals and actual verification required before effective closure and explicit Phase 4 invocation. DEC-293/189 and mandatory future reviews unchanged. Release not effective merely by preparation; requirements/classifications and Logical Architecture Baseline unchanged. No technology/contract selection, settings change, spending, implementation or later-phase authorization.
 
 ### Phase 4 — Architecture decision and pilot specification
 Select a tentative target architecture based on measured feasibility, constraints and trade-offs. Define minimal pilot tasks, acceptance tests, branch/task controls, restart checkpoints and threat model. Establish cost and resource measurement before expanding.
+
+Invoke only the approved [AIDevEnv_Phase4_Starter_Prompt.md](AIDevEnv_Phase4_Starter_Prompt.md) after the Phase 3 Completion Summary closure prerequisites are verified and the PO explicitly initiates Phase 4. No automatic transition.
 
 ### Phase 5 — Implementation planning and final prompt
 Develop a self-contained implementation prompt, repository bootstrap plan, incremental task sequence, validation procedures and explicit stop and recovery rules appropriate to the agreed scope (no dedicated migration rollback mechanism required). Obtain product owner approval before implementation.
@@ -866,3 +868,5 @@ Read [AIDevEnv_Phase1_Completion_Summary.md](https://github.com/HVboom/AIDevEnv/
 ---
 
 End of approved Requirements Baseline — AIDevEnv 1.0.0; Phase 1 complete (DEC-125).
+
+**Review follow-up (private, 2026-12-26):** Q329–334 A (DEC-294–299) accept dispositions to the [original Phase 3 review](AIDevEnv_Phase3_Technology_Economic_Review_Report.md) and authorize corrected Assessment 0.9.2 and focused independent re-review. No changes to Requirements Baseline 1.0.0, Logical Architecture Baseline 1.0.0, requirement classifications, issue status, technical security obligations or phase scope. Separate publication/integration approvals and verification remain pending.

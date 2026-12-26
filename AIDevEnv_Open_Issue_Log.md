@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.24 |
-| Last Updated | 2026-12-25 |
-| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 Block 8 accepted, checkpoint integration pending |
+| Version | 1.0.29 |
+| Last Updated | 2026-12-26 |
+| Status | Living cross-phase log — approved Baseline 1.0.0; Phase 3 release conditional upon approved exact integration |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -298,3 +298,15 @@ Actual Block 6 integration verified under Q311 (DEC-276). Q312–316 accept stag
 ## 32. Phase 3 — Block 8 economics handoff
 
 Actual Block 7 integration verified under Q317 (DEC-282). Q318–322 accept extended OpenAI/Anthropic subscription/contract replacement hypotheses, optional reserve sensitivity, simplicity priority and actual pending-cost accounting, illustrative task/workload/pricing, licensing and effort comparison, existing browser VS Code access PO-reported and no added fixed-cost/access purchase preference (DEC-283–287; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §8). Q321 B requested and Q322 A accepted refinements, not actual contract change or paid exception. OI-004/024 remain open for access, suitability, replaceability and independent review; OI-005/AR-011 for actual provider cost/enforceability/lag, forecasts, combined commitments, warning/controlled stop including concurrency where useful; OI-009/011/026 for verified host resources and shared migration/overlap cost/environment evidence; related OI-003/006/015/023 for actual SSH/workspace/agent controls and effective memory/data gates. §14 unchanged (23 open and three closed); OI-016 parked, OI-018 pilot choice Phase 4. No issue added/closed/reclassified, mandatory waiver, host/account/settings access/change, final technology/contract selection, expenditure or implementation. Exact checkpoint publication/integration approval and verified integration required before Block 9.
+
+## 33. Phase 3 — Block 9 independent review handoff
+
+Actual Block 8 integration verified under Q323 (DEC-288). Q324–328 including Q327 A accept three setup comparison and LangGraph alternative within C, B conditional lead/A fallback if verified, prioritized Phase 4 evidence and focused independent review/private preparation (DEC-289–292; [Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) §9). Full-ID group coverage and issue routes retained, no runtime eligibility pass. OI-001–015/019–020/023–026 remain open for concrete applicability, implementation/enforcement, actual acceptance and reference infrastructure/evidence milestones at assigned scope; OI-016 parked, OI-018 pilot choice Phase 4. §14 unchanged (23 open and three closed); no new/closed/reclassified issue or mandatory waiver. The original 0.9.0 review required actual memory-off evidence and independent model/context (memory gate subsequently superseded by DEC-293; see §34). No implementation, provider contract, trial/spending, host/settings change or final technology/pilot choice. Candidate non-authoritative; PO dispositions/re-review as applicable; separate exact release approval, integration/verification and Phase 3 effective closure before explicit Phase 4 invocation.
+
+## 34. Post-Block 9 — authorized knowledge-policy clarification
+
+DEC-293 supersedes the DEC-262 technical memory gate and workshop exception, retaining required scoped input, traceable project-specific evidence, governed file handover and independently enforced security/data/authorization. OI-013/015/024/025 and related OI-002/004/006 retain actual source selection/provenance, negative unauthorized influence and access tests, role/model independence and feasible memory-control evidence/limitations for Phase 4. Unknown technical memory disablement alone is no longer an eligibility failure; unresolvable prohibited influence or unknown/conflicting mandatory security evidence still blocks affected use. No issue created/closed/reclassified; §14 unchanged (23 open, 3 closed). Private 0.9.1 review procedure explicitly revised; no runtime evidence, implementation, settings change or publication.
+
+## 35. Focused review correction evidence routing
+
+Q329–334 / DEC-294–299 clarify existing evidence obligations, not new issues or reclassification: OI-002/004/005/015/024 pre-inference authorized effective route, auxiliary inference and review model provenance; OI-013/015/025 scoped input assembly plus DEC-293 knowledge-policy evidence; OI-014/020/024 exact implementation, test and affected documents review; OI-012/026 valid independently recoverable checkpoint, external server restoration distinct; OI-007–011/026 capacity/storage cost and migration scenarios; OI-003 DX-02/03 editor preferences (Desired / Initial client evidence), OI-023 DX-13/14 notifications/overview (Desired / Target delivery and evidence), OI-024 paired review experiment. §14 remains unchanged (23 open, 3 closed; OI-018 pilot choice not made); no runtime test, scope expansion, implementation or spend. Focused independent re-review of 0.9.2 returned; Q335 A/DEC-300 accepts all ten original verdicts and the TERR-002 routing correction. Prior §35 shorthand mistakenly grouped editors with Target; this correction preserves §14 and all classifications/statuses. Private 0.9.3 targeted independent delta check prepared but not executed, per subsequent PO instruction DEC-301. Coordinator verified limited documentation corrections; Q336 residual-risk approval and separate Q337–338 release/integration gates. No issue status changed.
