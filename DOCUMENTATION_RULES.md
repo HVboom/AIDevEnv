@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.0.24 |
-| Last Updated | 2026-12-26 |
-| Status | Local conventions applied in private Phase 3 review candidate; existing authority unchanged until approved release |
+| Version | 1.0.26 |
+| Last Updated | 2026-12-29 |
+| Status | Scoped first use under DEC-307. Confirm general applicability under §1. |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -16,6 +16,11 @@ These conventions apply to current AIDevEnv documentation (DEC-027–029). Block
 
 The terms **must**, **should** and **may** distinguish required local conventions, preferred defaults and permitted options. They do not alter the product requirements or their classification.
 
+**First-use boundary (DEC-307).** The PO approved the local replacement under Q348 for the [TASK-002](AIDevEnv_TASK_002_Documentation_Consolidation.md) first change set only, based on [7d06059](https://github.com/HVboom/AIDevEnv/commit/7d0605987f1ac466198acd6752fbf4e67b73b75f). This includes its matching first checkpoint on `task/002-documentation-consolidation` only if separately authorized. No grant extends to later branch edits, unrelated work or other projects.
+
+For all other work follow [the prior rule](https://github.com/HVboom/AIDevEnv/blob/7d0605987f1ac466198acd6752fbf4e67b73b75f/DOCUMENTATION_RULES.md#5-review-and-maintenance-workflow) until the reviewed transition is separately approved for integration and verified on governing `main`. Check for supersession. If applicability is uncertain, hold affected work. Never reopen a phase to satisfy a missing current-log assumption.
+
+
 ## 2. General conventions
 
 | Topic | Rule |
@@ -24,7 +29,7 @@ The terms **must**, **should** and **may** distinguish required local convention
 | Format | Markdown is the inherited default for human-readable documentation. AI-optimized artifacts may use appropriate different formats if mandatory minimums are met. AIDevEnv currently uses Markdown as a working format. |
 | Structure | Use a descriptive title, a standard metadata header, meaningful numbered sections where useful, and the document-specific content defined below. |
 | Naming | Retain established names and stable identifiers. Use clear, consistent names for new artifacts; widely recognized entry points such as README.md are acceptable. Detailed repository organization remains open. |
-| Versioning | Record document version and last-updated date. Keep previous saved revisions; increment versions for approved working checkpoints and record material changes. A working checkpoint is not a released requirements baseline. |
+| Versioning | Record the document’s own revision and date under §5. Preserve previous revisions and separate baseline approvals. |
 | Authoritative working location | The authority transition under Q149 was verified on 2026-12-20 at commit a07f411a083b1f839f5fc9533bc0f6f8810d8b0c. The single current authority is https://github.com/HVboom/AIDevEnv on verified governing main. ChatGPT Space /AIDevEnv is historical only; preserve historical revisions and separately authorized restricted evidence. Verify current ref/commit, artifact revisions and approvals before acting; stop on uncertainty, never fall back to Space as current authority. ChatGPT Project remains the workshop environment. |
 | References | Use stable requirement, decision and issue IDs and relative file links where available. Do not infer authorization from a link or dependency. |
 | Approval | Label each document's applicability and approval status explicitly. Distinguish a draft, an approved working decision or convention, a verified result, and an approved baseline. |
@@ -41,7 +46,7 @@ Every maintained AIDevEnv Markdown document must begin with a title and the foll
 | --- | --- |
 | Project | Project to which the document belongs |
 | Document Type | Purpose-oriented classification |
-| Version | Current document or synchronized checkpoint revision |
+| Version | Individual document revision |
 | Last Updated | ISO date (YYYY-MM-DD) of the last material update |
 | Status | Current document state and approval context |
 | Owner | Accountable human owner or role |
@@ -51,22 +56,59 @@ Do not change historic timestamps or status values inside logs merely because a 
 
 ## 4. Document-specific structure
 
-Use the following content conventions in addition to the common header. They are initial local templates, not immutable platform-level schemas. Requirements that have not yet been reviewed may retain their existing structure until classification is explicitly confirmed.
+Apply these minimums with the common header. They implement §7 locally under the applicability rule in §1. Only the confirmed shared policies and defaults have cross-project force. Additional details and tests are local until separately adopted elsewhere. Maintain one source per fact. Keep a summary only for a named reader need and link to its source.
 
-| Document Type | Minimum content / structure |
-| --- | --- |
-| README | Project overview, objectives, current status, getting started, documentation references, working principles and related projects where relevant |
-| Project Inventory | Artifact relative path, purpose, type, scope, owner and authority/usage; maintenance rules; no duplicate per-artifact version numbers |
-| Project Profile | AI-first compact identity, responsibilities, capability/component/interface/dependency map, source/document/test references, boundaries, gaps/uncertainty and provenance; not a specification or authorization grant |
-| Documentation Rules | Applicability, general rules, common header, document-type structures, maintenance and revision rules |
-| Requirements | Stable ID, clear requirement, type, priority, scope, responsibility (Internal, External Dependency, Shared), approval status and traceable acceptance criteria when agreed; explicit pending classification where applicable. External/shared requirements reference accountable project/service and evidence; priority does not make them internal deliverables. |
-| Decision Log | Stable ID, timestamp (actual recorded precision; workshop day-level permitted), status, context, decision, rationale for new decisions, relevant references; separate short title optional if decision description clear; additional effective dates/links when a decision evolves |
-| Open Issue Log | Stable ID, recorded date where available, status, context, decision needed, references, intended phase and resolution; record explicit current baseline-blocking status, intended phase, decision/action or resolution reference and owner where applicable; preserve history |
-| Change Log | Version, date, approved checkpoint/change context, summary of material changes, references and resulting status |
-| Product Documentation | Authoritative current functionality, architecture, interfaces and business rules; relevant context, constraints and evidence |
-| User Documentation | Intended audience, usage, workflows, examples and troubleshooting |
+### 4.1 Required functions and conditional records
 
-Product Documentation and User Documentation must remain distinct from the README, requirements, decision history and task records. The detailed future structures for these document types remain subject to the workshop; the initial examples do not mandate creation of empty documents.
+Check each affected type when it changes. Supply a field by unambiguous reference where its format permits. The named owner remains accountable. The listed roles normally maintain the content. A row does not require a new file. Preserve the established Decision Log and issue structures and explicit pending classification for unreviewed requirements.
+
+**Every managed project** maintains the following five functions. Keep them available for their stated purpose. Apply the change trigger only to affected content.
+
+| Type and maintainer | Minimum content | Change trigger | Check |
+| --- | --- | --- | --- |
+| README · project maintainer | Overview, objectives, current status, getting started, principles, documentation and relevant project links. | Entry, state, route or first-use change. | A reader finds current scope, proof and next permitted action without a chronological recap. |
+| Inventory · documentation owner | Relative path, purpose, type, scope, owner, authority, use and maintenance rule. | Add, retire, relocate or change responsibility or use. | One canonical entry per governed artifact or explicit exception. No copied versions. |
+| Profile · context owner | Identity, responsibilities, capabilities, components, interfaces, dependencies, authorized source and test routes, gaps and provenance. | Change to a mapped fact, dependency, boundary or route. | Retrieve the governing specification without loading superseded candidates. A map grants no access. |
+| Decision Log · decision custodian | Stable ID, actual timestamp precision, status, context, decision, rationale, approval and related or superseded records. | Append on decision, refinement or reversal. Retain prior wording and missing legacy facts. | Trace a successor to its predecessor and discover it from the combined logs. |
+| Open Issue Log · issue custodian | Stable ID, date if known, status, context, decision needed, intended and current phase, baseline and current blocking scope, owner or gap, action or resolution and references. | Update the affected issue when facts, responsibility or gate status change. Preserve history. | Identify the next owner and action. An old baseline flag cannot decide a later gate. |
+
+**Every product** needs both functions below. Assign owners in implementation planning. For a new product include the applicable content with the first relevant change, review it before integration approval and maintain it thereafter. Apply the onboarding rule to existing gaps. Empty placeholders do not satisfy either duty.
+
+| Type and maintainer | Minimum content | Creation and update trigger | Check |
+| --- | --- | --- | --- |
+| Product Documentation · technical owner | Approved functionality, architecture, interfaces, business rules, constraints, context and evidence for developers. | First applicable implementation and any affected behavior, interface or design. | Compare the description with the approved and observed behavior. Record discrepancies for decision. |
+| User Documentation · workflow owner | Audience including API consumers, prerequisites, supported steps, examples, limits and troubleshooting. | First supported workflow and any change visible to its users. | A user can complete the workflow and recover from a stated error without reading design notes. |
+
+**When applicable.** Use the following content only where the project or work requires it. Task and review duties apply whenever their governing process requires them. Each issued result retains its scope and history.
+
+| Type and maintainer | Minimum content | Creation, maintenance and retention | Check |
+| --- | --- | --- | --- |
+| Documentation Rules · policy owner | Applicability, conventions, precedence, permitted adaptations, metadata, minimum structures and maintenance. | Add local rules for extensions or adaptations. Change on an approved decision. Retain predecessor links. | Identify the effective rule, its scope and who may vary it. |
+| Requirements · requirements owner | Stable ID, statement, type, priority, scope, responsibility, approval, linked criteria and explicit pending classification. Identify external or shared owners and evidence. | Where required by project type. Revise through authorized refinement. Preserve approved baselines. | Trace an obligation to acceptance and delivery responsibility. A status event leaves it unchanged. |
+| Logical architecture · design owner | Responsibilities, boundaries, interfaces, constraints, linked requirements, unresolved design and evidence limits. | On a design mandate or approved design change. Retain superseded baselines. | Distinguish approved design from actual delivery. |
+| Assessment · analyst | Question, alternatives, dated evidence and assumptions, costs, limits, recommendation and proof still due. | At evaluation. Date material corrections or reassessments. Preserve issued comparisons. | A reader can identify which conclusion depends on an unverified assumption. |
+| Change Log · release owner | Version or checkpoint, date, approval context, material change, affected references and resulting status. | Where required. Append a material event once. Retain earlier entries. | Locate the changed result and evidence without copying decision rationale. |
+| Task and handover · coordinator | Objective, scope, context, requirements, criteria, plan, roles, status dimensions, permissions, actual results, evidence, gaps and next step. | Capture at task definition. Refresh at material progress and handover. Retain closure or termination evidence. | Recover the authorized next step without replaying a chat. |
+| Independent report · reviewer | Exact target and sources, role, independence and limits, method, verdict, finding IDs, evidence, severity, recommendation and timing. | Issue for the required review. Freeze the original. Record responses and follow-up separately. | Verify the reviewed object and distinguish the verdict from the PO decision. |
+| Completion summary · release owner | Result, scope, decisions, remaining risk, closure conditions, verification route and handover. | Issue for a required handover. Preserve the original contract. Link later verification. | A conditional release alone cannot establish closure. |
+| Starter prompt · assigning owner | Assignment, authorized sources, prerequisites, limits, stop conditions and next decision route. | For a specific invocation. Retire when used or superseded. Keep for authorized historical retrieval. | An old prompt cannot restart work or authorize execution. |
+
+Keep Product and User Documentation distinct from one another, the README, requirements, decisions and tasks. For external or shared requirements name the accountable project or service, its evidence and the responsibility class (Internal, External Dependency or Shared). Priority does not transfer responsibility. For decisions the timestamp may use day precision when that is all that was recorded. Include relevant effective dates or links when scope evolves. A separate short title is optional.
+
+### 4.2 AIDevEnv tools and instructions
+
+| Type and maintainer | Minimum content | Trigger and retention | Check |
+| --- | --- | --- | --- |
+| Project instructions · PO or authorized editor | Versioned behavior, source and approval boundaries, applicability and evidence limits. | Deliberate instruction revision. Retain the previous payload and provenance. | Distinguish Git presence, session receipt, settings and technical isolation. One does not prove the others. |
+| Tool index and contract · tool maintainer | Purpose, prerequisites, supported operation, limits, verification and recovery. Command help owns arguments. | Change with supported behavior. Preserve history with the tool revision. | Find the supported procedure and recovery path without running a command. |
+
+### 4.3 Selection and retirement
+
+Keep current sources discoverable. Load a task, phase record or issued report only for its purpose. A conditional future prompt remains inactive until its prerequisites and explicit invocation hold. A finished task, consumed prompt or superseded candidate leaves routine selection. Its contribution to an active decision remains traceable.
+
+Before changing use, identify the successor or end of need, consumers, incoming links, unique content, approvals, retention duties and recovery route. Verify that current discovery works without the item and authorized historical lookup still finds it. Use a valid task or phase approval that covers logical retirement. A consumed prompt needs no separate confirmation within that scope. Seek a decision for uncovered changes in use, scope or retention. If uncertain, preserve the item, expose the gap and withhold disputed instructions. Retain evidence in place. Physical archival, moves and deletion require separate authority.
+
+Use existing catalogue and Profile entries for exceptions and relevant routes. A type default can supply normal use. Do not introduce a second lifecycle register or a recurring full-catalogue review.
 
 ## 5. Review and maintenance workflow
 
@@ -78,16 +120,40 @@ Product Documentation and User Documentation must remain distinct from the READM
 6. Maintain the inventory and Change Log as appropriate; record new decisions and open issues in their respective logs. Update affected Product Documentation, User Documentation and Project Profile and include them in applicable review before integration approval.
 7. Write changes back only to the verified current authority within explicitly approved scope. Use authorized Git operations on the verified base ref/commit and approved branch, preserving history and logical names. Candidate review must precede applicable integration approval; assess all publicly accessible content, metadata and reachable history before any public upload, including development branches. Do not expose protected information; material changes require renewed applicable approval. Resolve revision conflicts before overwriting, stop on ambiguous or failed outcomes and verify actual persisted files, commit/ref, versions and approval status. No force push, history rewrite, deletion, infrastructure or implementation change without distinct explicit authorization. Report verified results and outstanding issues.
 
-Distinguish document versions, Requirements Baseline versions, Git refs/commits/tags and historical Space revisions. Preserve original 1.0.0 Space history; v1.0.0-public identifies the adapted public import, not an exact original byte copy. Maintain the four active core working documents (Master Requirements, current phase Decision Log, Open Issue Log and Change Log) at a consistent approved checkpoint revision; update supporting documents when affected. Closed phase decision logs retain their history and are not repeatedly revised. The v0.2.1 checkpoint introduced the common header; v0.5.0 adds the eighth AIDevEnv document, PROFILE.md. The Change Log records checkpoint changes; the Master Requirements records the workshop position and resume instructions. The separate HVMcpServer reference retains its original metadata.
+Identify a coherent project checkpoint by its verified Git revision and the applicable material Change Log entry. Change a document only when its own content, meaning, applicability, retrieval route or mandatory traceability changes. For a changed document advance its own version and use the actual material update date. Leave every unaffected document byte-identical, including version and date. A commit, a new phase or another file’s version alone never triggers an edit.
+
+Record a material checkpoint once in the Change Log. Group routine progress in the task. Keep baseline versions and approvals independent of document revisions. README §3 directs readers to the verified project outcome, current task and unresolved work. The task owns its plan, progress, evidence and next action. Master Requirements owns the requirements and acceptance baseline. Preserve historical workshop directions as dated context.
+
+Distinguish Git refs, commits and tags from document revisions, baseline decisions and historical Space revisions. Preserve the original 1.0.0 history. `v1.0.0-public` identifies the adapted public import. Closed phase logs retain their history. The v0.2.1 checkpoint introduced the common header and v0.5.0 added PROFILE.md. The separate HVMcpServer reference retains its original metadata.
+
+### 5.1 Decision and issue routing
+
+Route by effect. Keep task-only decisions in the task. Use the relevant phase log for a decision confined to one phase. Use the [Project Decision Log](decisions/AIDevEnv_Project_Decision_Log.md) for enduring, cross-phase and between-phase decisions, even if discussed in a phase. Split mixed decisions only where independently meaningful and link their common approval. Resolve ambiguity before assigning an ID.
+
+Keep one continuous DEC sequence over all logs, with a single controlling entry for each decision. A successor gets a new ID, its own scope and a link to its predecessor. Check the governing union and known published but unmerged IDs at allocation, on base change and before publication. If a collision is possible, stop. Reconcile only unpublished IDs and links and renew affected approvals. Never renumber a published decision. A question number does not allocate an ID.
+
+Use the single [Open Issue Log](AIDevEnv_Open_Issue_Log.md) for live routing. Keep the original blocking scope, history and actual precision. Distinguish evidence design from planning and separately authorized execution. Recheck volatile evidence only on material reliance or correction with authorized sources. Preserve dated observations and record an unresolved gap, owner and recheck trigger. Do not count an unproved benefit.
+
+### 5.2 Checkpoints and recovery
+
+At relevant approvals, handovers, interruptions, termination and appropriate intervals during extended work, preserve the authorized task state and necessary results coherently. Include the task version, exact source and result references or digests, governing policy, scope, approval limits, lifecycle, execution, integration, delivery, evidence gaps and next permitted step. Keep protected material private. Preserve the last verified state and identify any work outside Git recovery.
+
+Check actual effects on the requested ref. A branch-only checkpoint needs review, exact disclosure approval, authorized publication and verification of the remote branch. Record integration as pending or inapplicable for that event. Seek separate integration approval only when proposing integration. Before verified integration any use of a replacement rule needs explicit authority for the specific work. A private draft or branch cannot establish project-wide effect.
+
+On explicit resume verify the current base, ancestry, scoped results, policy, valid permissions and actual effects. Reconcile newer or conflicting records. Skip completed effects. On missing evidence stop the dependent action. Preserve termination, the reason or gap, effects and remaining work. Never revive a terminated task from an earlier checkpoint.
+
+Verify an integrated release independently against its approval and actual effects. Retain authorized delivery evidence. At the next substantive checkpoint record the preceding verified outcome once in the Change Log under its own approval and point to it from README §3. Keep the conditional contract and any unexecuted checks visible. A checkpoint cannot verify itself. No verification-only commit is required.
+
+**Prior outcome on a branch.** Until an authorized follow-up is verified, use the matching authorized proof for any action that depends on a prior closure. Stop that action if the proof is missing. Once the exact branch summary is approved and verified against the release history, it can establish the prior outcome for recovery on that branch. `main` still governs ordinary work. Project-wide effect of the new rules requires separately approved and verified integration into `main`. See [DEC-305 and DEC-307](decisions/AIDevEnv_Project_Decision_Log.md#2-decisions).
 
 ## 6. Evolution
 
-Collect practical feedback as these conventions are used. Review proposed changes with the product owner and record material decisions in the Decision Log. Block 4 confirmed documentation minimums and inherited defaults below. Block 6 confirmed risk-proportionate quality and documentation controls, truthful evidence and scoped product-owner quality risk acceptance (SCM-09–17; DEC-067–075); detailed templates, gate schemas and enforcement remain open in Phase 2 (OI-014, OI-024). The inventory remains Markdown only; a machine-readable form is deferred for later assessment (DEC-028; OI-013). The physical repository topology and automated rule enforcement remain undecided. Block 7 confirms scoped authorization, authoritative versus untrusted context, agent-free production and protected data/secrets (SEC-08–15; DEC-076–084). Existing task/approval/change and incident traceability is maintained without requiring additional dedicated initial security audit.
+Collect practical feedback as these conventions are used. Review proposed changes with the product owner and record material decisions in the Decision Log. Block 4 confirmed documentation minimums and inherited defaults below. Block 6 confirmed risk-proportionate quality and documentation controls, truthful evidence and scoped product-owner quality risk acceptance (SCM-09–17; DEC-067–075); detailed templates, gate schemas and enforcement remain open (OI-014, OI-024). The inventory remains Markdown only; a machine-readable form is deferred for later assessment (DEC-028; OI-013). The physical repository topology and automated rule enforcement remain undecided. Block 7 confirms scoped authorization, authoritative versus untrusted context, agent-free production and protected data/secrets (SEC-08–15; DEC-076–084). Existing task/approval/change and incident traceability is maintained without requiring additional dedicated initial security audit.
 
 
 ## 7. Confirmed cross-project standards
 
-Documentation is a first-class product asset. Documentation/implementation discrepancies require explicit assessment and resolution (DOC-11–13, DOC-15; DEC-054–056).
+Documentation is a first-class product asset. Documentation/implementation discrepancies require explicit assessment and resolution (DOC-11–13, DOC-15; DEC-054–056). Resolve permitted defaults by the most specific applicable rule (CTX-13). Escalate mandatory conflicts. Apply the semantic metadata in §3 once. A project-specific type, trigger or check in §4 cannot become a shared policy without an explicit AIDevEnv decision.
 
 | Classification | Standard |
 | --- | --- |
@@ -118,9 +184,13 @@ When onboarding incomplete projects, identify, prioritize and promptly address g
 
 ## 8. AIDevEnv profile convention
 
+**Reading scope for §§8–12.** Retain the applicable local conventions and evidence boundaries. Read workshop progress, candidate labels and earlier next steps in their original time context. Verify the current route in [README §3](README.md#3-project-status). The approved logical architecture includes §9 (DEC-238). Earlier workshop prompts and assessments cannot restart a phase or grant execution.
+
 [PROFILE.md](PROFILE.md) is the approved initial reference artifact name. Optimize for AI context selection: high information density, explicit references, compact structures, grounded facts, gaps and uncertainty. Do not invent code paths, interfaces, relationships or architectural decisions. The profile is not a substitute for authoritative requirements/specifications or an access grant. A future .profile/ directory with dedicated files is an architecture option under OI-025, not a prescribed structure.
 
 ## 9. Phase 2 project-local organization (Q160, Q165–167)
+
+**Applicability.** The continuing phase-log convention below operates alongside the project log under §5.1. Use the combined DEC sequence. The original Bootstrap task is historical.
 
 - Maintain one modular [Logical Architecture](AIDevEnv_Logical_Architecture.md) initially; distinct chapter responsibility, stable references, minimal necessary redundancy, selective retrieval and approved extraction where demonstrably useful. Current product/architecture documents express effective specifications; Decision Logs retain rationale, approvals and traceable supersession without duplicating specifications.
 - Keep phase-specific decision logs under `decisions/` with project-wide continuous DEC IDs, current phase updates and references to earlier decisions; see PROJECT_INVENTORY for paths. The historical Phase 1 and Bootstrap log is retained after renaming, with original decision rows unchanged. Keep a single cross-phase Open Issue Log for stable OI IDs, active status, phase routing and resolution. Establish additional folders/archives only at demonstrated need, not as a binding platform-wide repository topology. Git history preserves earlier versions; do not duplicate them in archive folders by default.
@@ -157,6 +227,8 @@ Maintain the single structured [Logical Architecture](AIDevEnv_Logical_Architect
 
 ## 10. Phase 3 project-local organization (Q272–278)
 
+**Historical Phase 3 record.** Preserve the following comparison constraints and evidence. Prior block instructions and review states apply to their dated scope. For the verified release see the [preceding outcome](AIDevEnv_Change_Log.md#phase-3-release-outcome).
+
 Maintain one modular [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md), added by accepted comparison blocks, and the [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) with continuous DEC IDs. Retain former phase logs and independent review reports unchanged. The assessment records actual comparison scope, evidence sources/dates/versions and applicability, eligibility and uncertainty, trade-offs, assumptions, candidate setups and next-phase evidence recommendations; the Decision Log retains accepted decisions, rationale and verified approval/integration boundaries. Use references to Requirements Baseline and Logical Architecture rather than duplicating them. No status inference from a candidate, no preselected product, no false runtime acceptance claim. Keep the single cross-phase issue log and update affected navigation and checkpoint records per §5. Preserve the existing private transport conventions; Block 1 approval is for framework and private preparation, not public publication or implementation. See Assessment §1 and DEC-238–245.
 
 Block 2 accepted comparison evidence follows Assessment §2 and DEC-246–251. Maintain mechanism-specific documented support, explicit gaps and hypothetical reference-task comparison separately from runtime acceptance and final A/B/C setup eligibility. Q282 interactive decision preference is a local Project Instructions update and a Block 3 evaluation criterion against DX-11, not a new platform-wide UI or requirement. Verify actual settings application separately from repository integration. Q284 authorizes private checkpoint preparation only.
@@ -177,9 +249,13 @@ Block 9 (Assessment §9, DEC-288–292) consolidates the exact three complete se
 
 ## 11. Knowledge-policy clarification for the revised private Phase 3 candidate
 
+**Current knowledge rule.** DEC-293 controls the authorized-source boundary and supersedes the memory-specific portions of DEC-262, DEC-268 and DEC-291. The candidate and conditional release wording below records its history. Repository presence, observed session receipt, stored settings and technical isolation are distinct claims.
+
 DEC-293 (Assessment §4.4) applies the same authorized knowledge policy to managed agents, workshops and independent reviewers. Inventory/profile identify task-relevant authoritative artifacts, not access rights; include only applicable instructions, authorized session/task evidence, approved file handovers/review artifacts and explicitly authorized external evidence. Do not retrieve, rely on or promote automatic memories, past chats, unrelated projects or unapproved files. Trace project-specific conclusions to source/ref/path/section/ID; identify gaps instead of inventing facts. Record feasible memory-disablement controls and limitations, not a universal tool/reviewer eligibility test or a guarantee of hidden-state exclusion. Technical data, authorization, security and access enforcement remains mandatory independently of prompts. Preserve original DEC-262/268/291 evidence; their memory-specific portions are superseded by DEC-293. Reviewed 0.9.1, corrected 0.9.2 and 0.9.3 remain private review evidence; release 1.0.0 becomes authoritative only after explicit approval and verified exact GitHub integration; compact Instructions 0.4.2 observed in reviewer and coordinator sessions, without settings-store/technical isolation proof. The separately invoked, different-model source-grounded review uses the revised procedure with no mandatory memory-off proof; report actual evidence/limitations and stop on missing required sources, unresolvable prohibited influence or mandatory conflict. No publication, change of settings or baseline amendment.
 
 ## 12. Phase 3 focused re-review follow-up
+
+**Phase 3 release exception and continuing safeguards.** DEC-301–DEC-304 record the Phase 3 release and its one-time omission of an additional assessment review. The safeguards below for controlled inputs, freezing the work under review, independent review, route checks, recovery and evidence remain applicable under their governing requirements and decisions. The Phase 3 exception grants no later waiver.
 
 Q329–334 A (DEC-294–299) accept original TER-001–010 dispositions. Preserve original independent report bytes and assessment; record separate PO dispositions and focused re-review against frozen 0.9.2. Controlled input assembly for managed agents under AI-05, full implementation/test/affected-documentation freeze and independent review, exact pre-inference route checks, independently recoverable necessary checkpoint artifacts and risk-proportionate evidence apply as clarified in Assessment §§2/4–9; no baseline or authority expansion. Material changes return to earliest affected gate; localized post-review documentation changes need targeted review before exact release approvals. Original and subsequent review reports are distinct. No publication/integration, expense, implementation or phase closure.
 

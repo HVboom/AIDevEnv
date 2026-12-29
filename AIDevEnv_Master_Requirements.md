@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Requirements |
-| Version | 1.0.29 |
-| Last Updated | 2026-12-26 |
-| Status | Requirements Baseline 1.0.0 approved (DEC-125) — Phase 3 completion conditional on verified exact release; no requirements change |
+| Version | 1.0.30 |
+| Last Updated | 2026-12-28 |
+| Status | Requirements Baseline 1.0.0 approved (DEC-125). Working navigation updated. Baseline unchanged. |
 | Owner | Majo (Product Owner) |
 | Purpose | Approved product-neutral requirements and architecture workshop handover |
 | Implementation authorization | Not granted by approval of this document alone |
@@ -51,6 +51,8 @@ Phase 1 is organized into the following confirmed workshop blocks:
 | 10 | Baseline Review & Approval | Accepted, 2026-12-19 — questions 77–98 (including 83a); review findings resolved; release approved |
 
 Questions are numbered continuously across blocks. After each block, summarize requirements, decisions and open issues, obtain product owner approval, and update the four core versioned working documents and any affected supporting artifacts. No baseline is approved until independent requirements review findings have been assessed, Phase 1 blockers resolved and the complete baseline explicitly released by the product owner.
+
+> **Historical scope and current route.** The four-document update instruction above, the workshop position and the companion list below describe earlier checkpoints. For a new change verify [Documentation Rules §§1 and 5](DOCUMENTATION_RULES.md#1-applicability) and DEC-307. Resolve all decision logs through the [current catalogue](PROJECT_INVENTORY.md#2-document-inventory) and resume from [README §3](README.md#3-project-status). This qualification leaves the original workshop record and all baseline obligations intact.
 
 The ChatGPT project is the workshop environment. The authority transition under Q149 was verified on 2026-12-20 at commit a07f411a083b1f839f5fc9533bc0f6f8810d8b0c. The single current authority is https://github.com/HVboom/AIDevEnv on verified governing main. ChatGPT Space /AIDevEnv is historical only; preserve historical revisions and separately authorized restricted evidence. Verify current ref/commit, artifact revisions and approvals before acting; stop on uncertainty, never fall back to Space as current authority. Follow Documentation Rules for verified context and controlled write-back.
 
