@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.34 |
+| Version | 1.0.35 |
 | Last Updated | 2026-12-29 |
-| Status | TASK-002 closure depends on verified delivery. Phase 4 requires separate initiation. |
+| Status | Phase 3 and TASK-002 closure recorded. TASK-003 successor outcome conditional; Phase 4 needs explicit initiation. |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -30,7 +30,9 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 **Documentation.** The [WP3 outcome](AIDevEnv_Change_Log.md#wp3-integration-outcome) establishes the [rules in force](DOCUMENTATION_RULES.md#1-applicability). The [WP4 outcome](AIDevEnv_Change_Log.md#wp4-integration-outcome) confirms the corrections to navigation, dated evidence and issue routing. See [Open Issue Log §14](AIDevEnv_Open_Issue_Log.md#14-final-current-issue-disposition--baseline-100) for outstanding decisions, evidence and external responsibilities.
 
-**TASK-002 handover.** Use [the task record](AIDevEnv_TASK_002_Documentation_Consolidation.md#1-recoverable-state) to verify the final result. Closure requires the matching delivery evidence until an approved later checkpoint records it. Once verified, retain the task for evidence and history.
+**TASK-002 closed.** The [verified closure outcome](AIDevEnv_Change_Log.md#task-002-final-integration-and-closure) preserves the preceding delivery evidence. The [task record](AIDevEnv_TASK_002_Documentation_Consolidation.md) is retained for authorized evidence/history.
+
+**TASK-003 governance amendment.** Follow [the task and conditional outcome](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) and [Documentation Rules §1](DOCUMENTATION_RULES.md#1-applicability). The proposed successor baselines and workflow apply only after exact approved and verified integration; local standing grants and actual instruction application require distinct evidence. No product runtime implementation or technology selection.
 
 The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines. Phase 4 requires explicit PO initiation after checking its prerequisites.
 
@@ -54,8 +56,8 @@ The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifa
 - Discuss in German; maintain project documentation in English unless explicitly agreed otherwise.
 - Distinguish requirements, proposals, assumptions, constraints and confirmed decisions.
 - Keep stable identifiers and historical records; do not silently change an approved decision.
-- Ask numbered clarification questions, prefer interactive choices where available with free-text and numbered-text fallback, wait until the product owner confirms answers are complete, and seek explicit approval for each workshop block. Selection alone is not approval.
-- Do not implement, modify repositories or infrastructure, or change production without separate explicit approval.
+- Ask numbered genuine decisions, prefer interactive options and free-text/numbered fallback, and wait until the PO confirms answers complete. Selection alone is not approval. Follow effective scoped grants and applicable controls; no routine per-block confirmation under the successor.
+- Explicit effective task, publication/integration and technical authority remain distinct; no infrastructure or production change without separate approval. Verify exact effects, use targeted context refresh, and never infer authority from a candidate.
 
 ## 7. Related Projects
 

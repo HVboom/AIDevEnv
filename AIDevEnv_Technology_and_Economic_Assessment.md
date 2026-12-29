@@ -4,15 +4,17 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Technology and economic assessment |
-| Version | 1.0.1 |
+| Version | 1.0.2 |
 | Last Updated | 2026-12-29 |
-| Status | Phase 3 closed with assessment release 1.0.0. This document revision clarifies the use of dated evidence. No technology selection or runtime acceptance. |
+| Status | Phase 3 closed at assessment release 1.0.0; later document revisions qualify dated evidence and forward applicability. No technology selection or runtime acceptance. |
 | Owner | Majo (Product Owner) |
 | Purpose | Compare coherent technical setups and economic viability against the approved requirements and logical architecture; prepare decisions and evidence plans for Phase 4. |
 
 ## 1. Assessment Framework
 
 ### 1.1 Governing basis and objective
+
+**Successor applicability for future work:** This is a dated comparison under the original 1.0.0 baselines, not a rerun. Once the [TASK-003](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) successor is explicitly approved and verifiably integrated, use DEC-308–310 and current Baselines 1.1.0 for forward-looking gate references, particularly §§2.4, 6.4 and 6.5. Retain prior observations, evidence and recommendation. Phase 4 must define effective contingent task/standing-effect grants if authorized, exact final eligible candidate and mandatory review/technical guards, bounded minor delta vs material re-review, selective context and effect verification. The new design and any authorized workshop delivery are not evaluated runtime capability or measured savings.
 
 Requirements Baseline 1.0.0 (DEC-125; public tag `v1.0.0-public`) and Logical Architecture Baseline 1.0.0 (Q271, DEC-236–237; effective closure verified in DEC-238) govern this assessment. Use [Master Requirements](AIDevEnv_Master_Requirements.md) §§3–4, 8, 11, [Logical Architecture](AIDevEnv_Logical_Architecture.md) §§2–9, particularly §§9.2–9.5 and [Open Issue Log](AIDevEnv_Open_Issue_Log.md) §14. The [consumed Phase 3 starter](AIDevEnv_Phase3_Starter_Prompt.md) is available only for explicitly requested historical context. [Phase 3 Decision Log](decisions/AIDevEnv_Phase3_Decision_Log.md) records accepted decisions and approval boundaries.
 

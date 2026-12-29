@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Open Issue Log |
-| Version | 1.0.30 |
+| Version | 1.0.31 |
 | Last Updated | 2026-12-29 |
-| Status | Living cross-phase register. Section 14 routes the work remaining after Phase 3. Historical entries retain their original scope. |
+| Status | Living cross-phase register. §14 preserves Phase 3 dispositions with successor evidence routing; no issue status changes. |
 | Owner | Majo (Product Owner) |
 | Purpose | Track unresolved questions, intended phases, references and eventual resolutions. |
 
@@ -193,6 +193,8 @@ Accepted by Majo on 2026-12-19 (questions 77–81). No issue closed or added at 
 The separate Requirement Judge report is evidence for review, not an approved decision or automatic issue update. Record confirmed findings and resolutions in the applicable artifacts only following Product Owner review. DEC-103–108 define the candidate process.
 
 ## 14. Final current issue disposition — baseline 1.0.0
+
+The table preserves the Phase 3 dispositions and date-specific evidence. For new work after verified TASK-003 successor integration use Requirements/Logical Architecture Baselines 1.1.0, DEC-308–310 and [TASK-003](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md). No issue closes by design alone; all 23 open / 3 closed statuses and nonblocking dispositions remain. Apply the following successor evidence routing to the referenced rows: OI-004/024: fresh scoped reviewer provenance, missing-model stop, exact reviewed A and eligible verified B vs material independent re-review, no runtime quality claim; OI-006/012: selective refresh, actual effects/revocation, separate protected checkpoints and reconciliation; OI-013/014: existing grant/evidence contracts and affected docs before effective integration, no additional approval register; OI-015: live intersected effect authority, actual technical access, prior rule, denied/self-relaxing/trigger and branch-only cases; OI-020: contingent task scope and packages with explicit substantive decisions and reviewed predicates; OI-023: actionable decisions/exceptions and meaningful progress, no repeated unchanged-status notification (Target unchanged). Supersede only conflicting future gate wording in the table; retain prior assessment context and responsible roles.
 
 **Current register.** 23 open and three closed. OI-017 and OI-022 closed in Phase 1. OI-021 closed only at logical scope under Q182 and the verified Q183 checkpoint (DEC-151). The blocking flags refer only to the Phase 1 baseline. For dates, earlier assignments and original wording see §§1–13 and the [previous register](https://github.com/HVboom/AIDevEnv/blob/cf9c377bffb2e74262aa2bc1069e528a7acef63e/AIDevEnv_Open_Issue_Log.md#14-final-current-issue-disposition--baseline-100). Sections 15–35 are dated evidence. A statement there that §14 was unchanged describes that checkpoint.
 

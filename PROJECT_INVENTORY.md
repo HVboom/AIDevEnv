@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.34 |
+| Version | 1.0.35 |
 | Last Updated | 2026-12-29 |
-| Status | Current catalogue. Check applicability at the governing revision. |
+| Status | Current catalogue. Verify applicability at governing revision. |
 | Owner | Majo (Product Owner) |
 | Purpose | Catalogue project artifacts, their purposes, scope, ownership and authority without duplicating their detailed content. |
 
@@ -43,7 +43,8 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 | [AIDevEnv_Phase2_Architecture_ReReview_Report.md](AIDevEnv_Phase2_Architecture_ReReview_Report.md) | Focused independent assessment of logical architecture corrections and dispositions | Independent architecture re-review report | Phase 2 | Product Owner | Unchanged historical independent evidence; accepted in Phase 2 Decision Log, not current authority or runtime proof |
 | [AIDevEnv_Phase3_Starter_Prompt.md](AIDevEnv_Phase3_Starter_Prompt.md) | Conditional context recovery and technology/economic assessment workshop instructions | Workshop starter prompt | Phase 3 | Product Owner | Consumed. Historical retrieval only. Use README §3 for live routing. |
 | [AIDevEnv_TASK_001_Repository_Bootstrap.md](AIDevEnv_TASK_001_Repository_Bootstrap.md) | Persistent task definition, progress, task decisions, approvals, evidence and handover for the Repository Bootstrap reference task | Provisional Task Document | AIDevEnv-TASK-001 | Product Owner | Closed TASK-001 record and historical evidence, including recovery dispositions; effective Q158 closure verified; provisional, not a platform-wide standard |
-| [AIDevEnv_TASK_002_Documentation_Consolidation.md](AIDevEnv_TASK_002_Documentation_Consolidation.md) | Scope, decisions, status, evidence limits and recovery | Task and handover | AIDevEnv-TASK-002 | Product Owner | Use for recovery through verified closure. Then retain in place for authorized history or evidence only. No execution grant. |
+| [AIDevEnv_TASK_002_Documentation_Consolidation.md](AIDevEnv_TASK_002_Documentation_Consolidation.md) | Scope, decisions, status, evidence limits and recovery | Historical task and handover | AIDevEnv-TASK-002 | Product Owner | Verified closure recorded in Change Log; retain for authorized history or evidence. No execution grant. |
+| [AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) | Governance amendment scope, conditional outcome and recovery | Task and handover | AIDevEnv-TASK-003 | Product Owner | Read to verify effective successor, actual pilot and application evidence. Private specification/reports excluded. No standing grant or Phase 4 authorization. |
 | [AIDevEnv_TASK_001_Requirements_Review.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_TASK_001_Requirements_Review.md) | Independent task requirements review and authorized follow-up evidence | Independent Task Review Report | AIDevEnv-TASK-001 | Product Owner | Independent review evidence and handover; not requirements approval or execution authorization; preserve the original assessment and trace dispositions in the Task Document |
 | [AIDevEnv_TASK_001_Implementation_Review.md](https://github.com/HVboom/AIDevEnv/blob/90b1ebffda66f981b06c66a0b20b1cf88b98cb26/AIDevEnv_TASK_001_Implementation_Review.md) | Independent implementation review of initial exact candidate; findings, evidence and recommendation | Independent Implementation Review Report | AIDevEnv-TASK-001 | Product Owner | Original independent report, not approval or access grant; dispositions and actual execution in continuing Task Document |
 | [AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md](AIDevEnv_TASK_001_Post_Transition_Recovery_Review.md) | Independent post-transition recovery, findings and evidence | Historical independent review report | AIDevEnv-TASK-001 | Product Owner | Original report unchanged, Q156; preserve independent findings; dispositions Q155 in Task Document; not approval or authorization. Original reviewer format retained for provenance |
