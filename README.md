@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.33 |
+| Version | 1.0.34 |
 | Last Updated | 2026-12-29 |
-| Status | TASK-002 remains open. Phase 4 requires separate initiation. |
+| Status | TASK-002 closure depends on verified delivery. Phase 4 requires separate initiation. |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -28,7 +28,9 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 **Phase 3 closure.** The [recorded outcome](AIDevEnv_Change_Log.md#phase-3-release-outcome) confirms closure under the [original conditions](AIDevEnv_Phase3_Completion_Summary.md). Before relying on it, check the [evidence required for this revision](DOCUMENTATION_RULES.md#52-checkpoints-and-recovery). A verified branch may support scoped recovery while `main` still governs. The [Technology & Economic Assessment](AIDevEnv_Technology_and_Economic_Assessment.md) records a dated comparison. Technology selection and pilot execution remain open.
 
-**Current work.** The [verified WP3 outcome](AIDevEnv_Change_Log.md#wp3-integration-outcome) establishes the [documentation rules in force](DOCUMENTATION_RULES.md#1-applicability). Use [TASK-002](AIDevEnv_TASK_002_Documentation_Consolidation.md#1-recoverable-state) for the scope and next permitted step. [Open Issue Log §14](AIDevEnv_Open_Issue_Log.md#14-final-current-issue-disposition--baseline-100) identifies outstanding decisions, evidence and external responsibilities.
+**Documentation.** The [WP3 outcome](AIDevEnv_Change_Log.md#wp3-integration-outcome) establishes the [rules in force](DOCUMENTATION_RULES.md#1-applicability). The [WP4 outcome](AIDevEnv_Change_Log.md#wp4-integration-outcome) confirms the corrections to navigation, dated evidence and issue routing. See [Open Issue Log §14](AIDevEnv_Open_Issue_Log.md#14-final-current-issue-disposition--baseline-100) for outstanding decisions, evidence and external responsibilities.
+
+**TASK-002 handover.** Use [the task record](AIDevEnv_TASK_002_Documentation_Consolidation.md#1-recoverable-state) to verify the final result. Closure requires the matching delivery evidence until an approved later checkpoint records it. Once verified, retain the task for evidence and history.
 
 The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines. Phase 4 requires explicit PO initiation after checking its prerequisites.
 
