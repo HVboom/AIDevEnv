@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.30 |
-| Last Updated | 2026-12-28 |
-| Status | Living log. Phase 3 outcome verified. TASK-002 first transition subject to its own approvals and verification. |
+| Version | 1.0.31 |
+| Last Updated | 2026-12-29 |
+| Status | Living log. WP3 integration verified. The WP4 proposal records no outcome for its own publication. |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -583,3 +583,15 @@ Verification on **2026-12-26** confirmed Assessment 1.0.0 on the release branch 
 [DEC-305 through DEC-307](decisions/AIDevEnv_Project_Decision_Log.md) introduce the preceding-outcome route, project decision log and scoped selective maintenance. The [Documentation Rules](DOCUMENTATION_RULES.md) contain the rule text. README, Inventory and Profile direct readers to [TASK-002](AIDevEnv_TASK_002_Documentation_Consolidation.md). Master Requirements §2 gains a historical scope note. Both product baselines and the issue register remain unchanged.
 
 Q348 permits the specified first use. Q349 covers private preparation and comparison. This entry records the proposed change. It cannot establish its own publication, integration or effective date. Verify those separately.
+
+## 1.0.31 — 2026-12-29 — Documentation consolidation
+
+### WP3 integration outcome
+
+On 2026-12-29 the PO accepted Q352, Q353 and Q354 for TASK-002 WP3 0.5.1. Q352 covered only the residual risk of the bounded corrections and final newline adjustment. The independent review covered 0.5.0. No additional independent review of 0.5.1 was performed. Q353 authorized the exact eight-path publication, public metadata and history. Q354 separately authorized fast-forward integration.
+
+Verification on 2026-12-29 found `task/002-documentation-consolidation` and `main` at [cf9c377](https://github.com/HVboom/AIDevEnv/commit/cf9c377bffb2e74262aa2bc1069e528a7acef63e), with single parent `7d0605987f1ac466198acd6752fbf4e67b73b75f` and approved tree `e2d9e779d8647692fd389438d9f9ab4f7a1633ad`. The reproduced patch, actual files and metadata matched. The baseline tag stayed at `4339d168c7834ff4b6a38e8a801a58139af1b3da`. The [DEC-307](decisions/AIDevEnv_Project_Decision_Log.md#2-decisions) condition was met. [Documentation Rules 1.0.26](DOCUMENTATION_RULES.md#1-applicability) apply across AIDevEnv. Q352 does not extend to WP4.
+
+### WP4 proposal
+
+Under Q355, [TASK-002 §4](AIDevEnv_TASK_002_Documentation_Consolidation.md#wp4-consolidation) identifies the consolidation scope. This revision corrects decision and recovery routes, distinguishes the dated assessment from current work and reconciles the live issue register. Both product baselines and all issue dispositions remain unchanged. Publication, integration and closure each require their own evidence.
