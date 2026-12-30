@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.34 |
+| Version | 1.0.35 |
 | Last Updated | 2026-12-30 |
-| Status | TASK-003 verified final outcome recorded. Phase 4 Block 1 workshop decisions accepted; current checkpoint effects require separate verification. |
+| Status | Phase 4 Block 1 verified integration recorded; Block 2 workshop decisions accepted; current checkpoint effects require separate verification. |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -631,3 +631,13 @@ Q368 separately issued a bounded revocable standing grant for explicitly task-au
 ### Phase 4 Block 1 decisions
 
 Explicit PO initiation on 2026-12-30 and completed Q369–374 accepted DEC-311–316, including selection of infrastructure project as primary isolated pilot, one minimal full development cycle, adaptive additional evidence, bounded equivalent A/B comparison and a single evolving [specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [decision log](decisions/AIDevEnv_Phase4_Decision_Log.md). OI-018 pilot selection no longer undecided but concrete scope/evidence remains open; all 26 issue IDs and 23 open/3 closed dispositions retained. Requirements and Logical Architecture 1.1.0, 150 requirement IDs/classifications and 92 acceptance IDs, closed phase histories, original review reports, tool code and Project Instructions remain byte-identical. No implementation, new project, technology, live test, spending or infrastructure/production authority. No independent Phase 4 final review or runtime pass claimed. The next substantive workshop work is Block 2. This checkpoint cannot verify its own publication/integration; apply applicable separate effect predicates and record subsequent outcome.
+
+## 1.0.35 — 2026-12-30 — Phase 4 Block 2 technology and provider selection
+
+### Phase 4 Block 1 integration and standing effect scope
+
+Q375 A explicitly approved the bounded Phase 4 documentation standing effect scope (DEC-317) on named phase4/block-* branches and distinct main integration, using the existing deterministic fallback under Q368, ordinary approved public Git metadata/identity and all preceding/stricter checks. No general or direct-write grant, code/security/access/infrastructure/production/spending or other-repository effects. The PO then reported integration; verified actual `phase4/block-01-evidence-validation-strategy` and `main` at [685c6f1](https://github.com/HVboom/AIDevEnv/commit/685c6f1ee05d9bd297e8a926f9980ae0c49f28a6), parent ee49012f69b216b5d6683f65a3cc140985fd0fc5, exact tree 9414dd267d0a3b22895e798a7abc2ce454a3fb09; approved scoped message and public identity matched. Historical tag unchanged at 4339d168c7834ff4b6a38e8a801a58139af1b3da. Block 1 effect verified; no runtime or independent final specification review attestation. Q375 records live scope for eligible future checkpoints only while all predicates remain applicable and no revocation; not a new grant by this documentation.
+
+### Phase 4 Block 2 decisions
+
+Q376–379 and Q381–383 accepted DEC-318–324. Q380 is reported absence of private Copilot access, not an account probe. The preferred native realization is VS Code with GitHub Copilot, no obligatory paired A/B comparison (DEC-320 narrowly supersedes DEC-315); conditional alternatives for demonstrated gaps or justified benefits; central SSH Mac/iPad functional continuity, focused OpenAI/Anthropic evaluation, cheapest eligible Copilot/BYOK access with conditional direct Anthropic costs, independent native-role review first. The [specification §2](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md#2-technology-and-provider-selection) 0.2.0 records documentary feasibility, unknowns, role/model hypotheses, cost assumptions and planned fail-closed, review and continuity cases. No final technology/model, paid non-OSS exception, contract or actual validation; no runtime eligibility pass or automatic architecture/configuration change. OI-018 remains open for concrete task and evidence; 23 open/3 closed unchanged, all 150 requirement and 92 scenario IDs/classifications, baselines, historical reviews, code/scripts, rules, instructions and inventory unchanged. Next substantive work Block 3, modules and contracts, after verified integration. This checkpoint does not verify its own effects.

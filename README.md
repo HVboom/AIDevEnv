@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.36 |
+| Version | 1.0.37 |
 | Last Updated | 2026-12-30 |
-| Status | Phase 4 active; Block 1 workshop decisions accepted. TASK-003 verified closure recorded. No technology selection or pilot execution. |
+| Status | Phase 4 active; Blocks 1–2 workshop decisions accepted; native Copilot-first hypothesis, no final technology selection or pilot execution. |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -34,7 +34,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 **TASK-003 closed.** The [verified outcome](AIDevEnv_Change_Log.md#task-003-final-integration-and-closure) establishes effective DEC-308–310, Baselines and Documentation Rules 1.1.0 after exact approved integration; actual instruction receipt and scoped local standing grant have distinct predicates. The [task record](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) retains the conditional preparation history. No product runtime proof.
 
-**Phase 4 active.** Explicit PO initiation on 2026-12-30 after verified prerequisites; see [Architecture and Pilot Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md). Block 1 selects the independent infrastructure project as primary realistic isolated pilot, with a bounded A/B comparison and adaptive evidence scope. Next: technology and provider selection. Concrete task, architecture, implementation and live checks remain undecided or separately authorized. The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines.
+**Phase 4 active.** Explicit PO initiation on 2026-12-30 after verified prerequisites; see [Architecture and Pilot Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md). The independent infrastructure project is the primary realistic isolated pilot with adaptive evidence scope. Block 2 prefers native VS Code / GitHub Copilot, conditional alternatives only for demonstrated gaps or justified benefits, and economical eligible model access. Next: tentative architecture modules and contracts. Concrete task, final technology, implementation and live checks remain undecided or separately authorized. The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines.
 
 ## 4. Getting Started
 

@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | AI-optimized Project Profile |
-| Version | 1.0.34 |
+| Version | 1.0.35 |
 | Last Updated | 2026-12-30 |
 | Status | Derived retrieval map. Verify governing revision, successor applicability and actual effects. |
 | Owner | Majo (Product Owner) |
@@ -18,7 +18,7 @@
 | Project context | Logical root. The project and phase logs share a DEC sequence under `decisions/`. Physical topology for other projects remains open. |
 | Authoritative working docs | Verified GitHub `main` under Q149. Space is historical. See the [verified policy transition](AIDevEnv_Change_Log.md#wp3-integration-outcome) for the effect of DEC-307. |
 | Scope authority | Master Requirements §1, §3–4, §4.11; SCOPE-01–07; DEC-099–102; Internal / External Dependency / Shared responsibility |
-| Current work | Use [README §3](README.md#3-project-status) to identify the latest verified outcome and open work. Phase 4 active; Block 1 decisions accepted. Recover from the [Phase 4 specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [decision log](decisions/AIDevEnv_Phase4_Decision_Log.md). Next Block 2; no technology selection or pilot execution. |
+| Current work | Use [README §3](README.md#3-project-status) to identify the latest verified outcome and open work. Phase 4 active; Blocks 1–2 decisions accepted. Recover from the [Phase 4 specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [decision log](decisions/AIDevEnv_Phase4_Decision_Log.md). Next Block 3; native Copilot-first hypothesis, no final technology selection or pilot execution. |
 | Authorization | Verify the governing policy, task, approvals and actual effects. Use DEC-293 for authorized knowledge access; DEC-308–310 and Documentation Rules §1 for effective successor authorization/review. Check the [TASK-003 outcome](AIDevEnv_Change_Log.md#task-003-final-integration-and-closure) and live scope; a branch alone cannot activate a project rule, and no implied standing grant. |
 | Documentation policy | [Documentation Rules](DOCUMENTATION_RULES.md) governs maintenance. Dialogue in German, project documents in English unless agreed otherwise. |
 | Source repository | https://github.com/HVboom/AIDevEnv public and authoritative; v1.0.0-public remains on 4339d168c7834ff4b6a38e8a801a58139af1b3da; verify current main |
@@ -63,7 +63,7 @@ Hierarchy != dependency != required access scope != task authorization. See CTX-
 | Local rules, minimums and defaults | [Documentation Rules](DOCUMENTATION_RULES.md) §§1, 4–5 and 7. Check DEC-307–310 and §1 for effective rules and transition scope. |
 | Documentation consolidation | [TASK-002](AIDevEnv_TASK_002_Documentation_Consolidation.md), [verified closure](AIDevEnv_Change_Log.md#task-002-final-integration-and-closure); consult only for authorized history or evidence. |
 | Quality gates and workflow automation | [Verified TASK-003 outcome](AIDevEnv_Change_Log.md#task-003-final-integration-and-closure), DEC-308–310; actual prior integration and receipt, limited Q368 scope subject to live predicates. Historical [task](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) for authorized evidence only. No runtime proof or inferred grant. |
-| Current Phase 4 | [Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md), [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md); tentative technology architecture, primary infrastructure pilot, bounded common A/B comparison, evidence plan and open issues. |
+| Current Phase 4 | [Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md), [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md); tentative native Copilot-first architecture, primary infrastructure pilot, conditional gap-driven comparison, provider/access evidence plan and open issues. |
 | Requirements and acceptance | [Master Requirements](AIDevEnv_Master_Requirements.md) §§4 and 8. Resolve workshop chronology through the catalogue. |
 | Logical design | [Logical Architecture](AIDevEnv_Logical_Architecture.md) §§2–9. DEC-238 records verified closure. |
 | Prior handover | [Phase 2 closure](AIDevEnv_Phase2_Completion_Summary.md). Retrieve the [consumed Phase 3 starter](AIDevEnv_Phase3_Starter_Prompt.md) only on authorized historical request. |
