@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.35 |
-| Last Updated | 2026-12-29 |
-| Status | Phase 3 and TASK-002 closure recorded. TASK-003 successor outcome conditional; Phase 4 needs explicit initiation. |
+| Version | 1.0.36 |
+| Last Updated | 2026-12-30 |
+| Status | Phase 4 active; Block 1 workshop decisions accepted. TASK-003 verified closure recorded. No technology selection or pilot execution. |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -32,9 +32,9 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 **TASK-002 closed.** The [verified closure outcome](AIDevEnv_Change_Log.md#task-002-final-integration-and-closure) preserves the preceding delivery evidence. The [task record](AIDevEnv_TASK_002_Documentation_Consolidation.md) is retained for authorized evidence/history.
 
-**TASK-003 governance amendment.** Follow [the task and conditional outcome](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) and [Documentation Rules §1](DOCUMENTATION_RULES.md#1-applicability). The proposed successor baselines and workflow apply only after exact approved and verified integration; local standing grants and actual instruction application require distinct evidence. No product runtime implementation or technology selection.
+**TASK-003 closed.** The [verified outcome](AIDevEnv_Change_Log.md#task-003-final-integration-and-closure) establishes effective DEC-308–310, Baselines and Documentation Rules 1.1.0 after exact approved integration; actual instruction receipt and scoped local standing grant have distinct predicates. The [task record](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) retains the conditional preparation history. No product runtime proof.
 
-The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines. Phase 4 requires explicit PO initiation after checking its prerequisites.
+**Phase 4 active.** Explicit PO initiation on 2026-12-30 after verified prerequisites; see [Architecture and Pilot Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md). Block 1 selects the independent infrastructure project as primary realistic isolated pilot, with a bounded A/B comparison and adaptive evidence scope. Next: technology and provider selection. Concrete task, architecture, implementation and live checks remain undecided or separately authorized. The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines.
 
 ## 4. Getting Started
 
@@ -43,7 +43,7 @@ The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical archit
 3. Follow the [Documentation Rules](DOCUMENTATION_RULES.md) for maintaining project files.
 4. Read the relevant current requirements, confirmed decisions and open issues before proposing changes.
 5. Recover the active task from verified records and applicable approvals. If required evidence is missing, stop the dependent action. A prior starter prompt or a recorded plan cannot authorize execution.
-6. For historical release, review or bootstrap evidence use the [catalogue](PROJECT_INVENTORY.md#2-document-inventory) and its pinned routes. Consult the [Phase 4 starter](AIDevEnv_Phase4_Starter_Prompt.md) only for the separately requested transition.
+6. For historical release, review or bootstrap evidence use the [catalogue](PROJECT_INVENTORY.md#2-document-inventory) and its pinned routes. Use the [current Phase 4 specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) for recovery; the [Phase 4 starter](AIDevEnv_Phase4_Starter_Prompt.md) is consumed and retained as original assignment evidence.
 
 The ChatGPT project is the workshop. Verified GitHub `main` governs under Q149. Space is historical. Check the [instructions](AIDevEnv_ChatGPT_Project_Instructions.md) and their [evidence limits](PROFILE.md#4-artifact-routing). Stop on unresolved authority or revision conflicts.
 
@@ -61,4 +61,4 @@ The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifa
 
 ## 7. Related Projects
 
-HVMcpServer Project Checkpoint is a reference from a separate parked project, retained unchanged in Space and excluded from this public edition per Q104; no public file link is provided. It is not an approved component of AIDevEnv and must not be resumed without explicit approval. The separate infrastructure provisioning project is an additional pilot; AIDevEnv initially uses the existing development environment after verification of isolation and later migrates to the new environment. Infrastructure provisioning and host migration are external/shared responsibilities (Master Requirements §4.7, §4.11; DEC-099–102). Other applications are prospective beneficiaries; exact project architecture and pilot task selection remain open. No project or repository has been created for infrastructure.
+HVMcpServer Project Checkpoint is a reference from a separate parked project, retained unchanged in Space and excluded from this public edition per Q104; no public file link is provided. It is not an approved component of AIDevEnv and must not be resumed without explicit approval. The separate infrastructure provisioning project is the selected primary pilot (Phase 4); AIDevEnv initially uses the existing development environment after verification of isolation and later migrates to the new environment. Infrastructure provisioning and host migration are external/shared responsibilities (Master Requirements §4.7, §4.11; DEC-099–102). Other applications are prospective beneficiaries; exact project architecture and concrete pilot task selection remain open. No project or repository has been created for infrastructure.
