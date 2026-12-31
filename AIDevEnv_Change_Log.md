@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.37 |
-| Last Updated | 2026-12-30 |
-| Status | Phase 4 Block 3 verified integration recorded; Block 4 pilot/acceptance decisions and enduring disclaimer accepted; current checkpoint effects require separate verification. |
+| Version | 1.0.38 |
+| Last Updated | 2026-12-31 |
+| Status | Phase 4 Block 4 verified integration recorded; Block 5 economic evaluation and acceptance strategy accepted; current checkpoint effects require separate verification. |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -665,3 +665,13 @@ Completed Q399–410 (DEC-335–342), including reported bootstrap concerns, exa
 ### Enduring Security Disclaimer
 
 Q411 A approved DEC-343 and the canonical [Security Disclaimer](SECURITY_DISCLAIMER.md) 1.0.0: conspicuous early README warning, approved full text, shared standard for applicable projects and links from relevant security/installation guidance. [Documentation Rules §7](DOCUMENTATION_RULES.md#7-confirmed-cross-project-standards) 1.2.0 and governance/navigation record that standard; automated initialisation/template implementation and other-project rollout are future separately scoped work. Q412 A expressly and separately grants the approved AIDevEnv-only documentation effect for this checkpoint (DEC-344), through existing PO-controlled transport, not an expansion of Q368/Q375 or technical security policy. MIT LICENSE, approved requirements and architecture baselines 1.1.0 (150 requirements / 92 ACs), prior independent reports, instruction payload, scripts/code/workflows and security controls unchanged. No legal review, security audit, runtime security proof or liability guarantee. No issue classification/lifecycle change: 23 open/3 closed. Next workshop Block 5 economics and staged acceptance after verified integration. This checkpoint cannot verify its own effects.
+
+## 1.0.38 — 2026-12-31 — Phase 4 Block 5 economic evaluation and acceptance strategy
+
+### Phase 4 Block 4 integration
+
+PO reported Block 4 integrated. On 2026-12-31 verified branch `phase4/block-04-pilot-acceptance` and `main` at [21b89e7](https://github.com/HVboom/AIDevEnv/commit/21b89e70c27f2d18b745b9ab0c1e30ab5d4492b5), one ahead and zero behind exact preceding base 59d00975168842179fa7756a756e4b9ff45e4b68, comparison reports exactly the ten approved documentation paths, each fetched actual blob SHA equals approved candidate; hence the changed paths and unchanged predecessor entries reproduce approved tree 05b890a07f48ed273755bef236752402e99a6da0. Expected public commit message and HVboom account attribution matched; connector did not expose raw Git author/committer email or direct parent/tree fields, so no unsupported raw metadata attestation. Historic tag unchanged at 4339d168c7834ff4b6a38e8a801a58139af1b3da. Q368/Q375 and distinct Q412 limited scope; effective [Security Disclaimer standard](DOCUMENTATION_RULES.md#7-confirmed-cross-project-standards) DEC-343 introduced in AIDevEnv only. No code/security/requirement changes, other-repository rollout or product execution. No professional legal/security review or final independent Phase 4 specification review claimed.
+
+### Phase 4 Block 5 decisions
+
+Q413–420 A completed, DEC-345–352. [Phase 4 specification §5](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md#5-economic-evaluation-and-acceptance-strategy) 0.5.0 records common illustrative monthly budget, flexible CHF 10 reserve, CHF 120/140 forecast warnings, hold above CHF 150 or exhausted/uncertain/unapproved scope, provisional CHF 30 within ordinary variable pilot allowance, no procurement/spending grant. Pragmatic cost and quality/time/effort/autonomy/rework/resource measures without weighted score, P16 economic evidence E1–E7, actual route/lag/commitment evidence and scoped reviewer suitability criterion (identify all predetermined in-scope Blocker/Major findings; real mandatory independent review unchanged). Initial sequential-first priority, Desired Initial deferrals later separately explicitly decided, mandatory outcomes and staged responsibility unchanged. CHF 250 total only during separately authorized migration. No actual evaluation, test, paid provider/license exception, access, implementation, new project, spend, architecture finalization or Phase 5 invocation. All 150 requirements and 92 ACs/baselines 1.1.0, 26 issue IDs/status/current routing flags (23 open/3 closed), all historical evidence, LICENSE, disclaimer, Documentation Rules, instruction payload and code/scripts unchanged. Block 6 next after verified integration, final consolidation and independent specification review. This checkpoint cannot verify its own effects.
