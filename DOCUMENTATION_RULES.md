@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Governance / Documentation Rules |
-| Version | 1.1.0 |
-| Last Updated | 2026-12-29 |
-| Status | DEC-307 effective on verified WP3 integration; successor DEC-308–310 conditional on exact approved and verified TASK-003 integration. |
+| Version | 1.2.0 |
+| Last Updated | 2026-12-30 |
+| Status | DEC-307 and DEC-308–310 effective following verified integration; DEC-343 additional shared disclaimer standard conditional on exact approved Block 4 integration. |
 | Owner | Majo (Product Owner) |
 | Purpose | Standardize AIDevEnv working documents while testing the conventions for later platform-wide adoption. |
 
@@ -16,7 +16,7 @@ These conventions apply to current AIDevEnv documentation (DEC-027–029). Block
 
 The terms **must**, **should** and **may** distinguish required local conventions, preferred defaults and permitted options. They do not alter the product requirements or their classification.
 
-**Effective-policy boundary.** DEC-307's historical first-use exception under Q348 was limited to TASK-002 WP3; the [verified WP3 outcome](AIDevEnv_Change_Log.md#wp3-integration-outcome) records its integration. DEC-308–310 establish the proposed successor only upon separately explicitly approved and verified exact integration into governing main. For this successor's own delivery, or before that evidence exists, apply [the preceding effective rules](https://github.com/HVboom/AIDevEnv/blob/832ed7292e54efa3b780fdfc3891ca5ca8a7f372/DOCUMENTATION_RULES.md#5-review-and-maintenance-workflow), plus applicable actual instructions and stricter controls. A private draft or branch cannot establish project-wide effect. A capability to issue a standing grant is not an actual grant. Verify actual workshop instructions separately; do not infer settings persistence, session receipt or technical enforcement from a Git file.
+**Effective-policy boundary.** DEC-307's historical first-use exception under Q348 was limited to TASK-002 WP3; the [verified WP3 outcome](AIDevEnv_Change_Log.md#wp3-integration-outcome) records its integration. DEC-308–310 establish the proposed successor only upon separately explicitly approved and verified exact integration into governing main. For this successor's own delivery, or before that evidence exists, apply [the preceding effective rules](https://github.com/HVboom/AIDevEnv/blob/832ed7292e54efa3b780fdfc3891ca5ca8a7f372/DOCUMENTATION_RULES.md#5-review-and-maintenance-workflow), plus applicable actual instructions and stricter controls. A private draft or branch cannot establish project-wide effect. A capability to issue a standing grant is not an actual grant. Verify actual workshop instructions separately; do not infer settings persistence, session receipt or technical enforcement from a Git file. The additional documentation standard in §7 (DEC-343) is effective only after verified exact approved introduction into governing main under Q412 / DEC-344; it does not relax the predecessor policy for its own delivery or modify technical security requirements.
 
 ## 2. General conventions
 
@@ -170,8 +170,11 @@ AI-optimized artifacts may use an appropriate different structure or format whil
 | Decision Log | Every managed project |
 | Open Issue Log | Every managed project |
 | Change Log | According to project requirements; maintained for AIDevEnv workshop checkpoints |
+| Security Disclaimer | Every applicable managed project providing or using security-related material (DEC-343); see below |
 | Project-specific Documentation Rules | Where local additions or permitted adaptations are needed |
 | Master Requirements | According to project type |
+
+**Security disclaimer (mandatory documentation standard; DEC-343).** For applicable managed projects providing or using security-related code, configurations, scripts, options, examples, recommendations or documentation, place a conspicuous warning near the top of README and use a canonical project `SECURITY_DISCLAIMER.md` with the approved [standard notice](SECURITY_DISCLAIMER.md). Link it from relevant security documentation and installation/deployment guidance so the warning is visible before reliance. Keep one centrally maintained reusable versioned standard/template; use it when implementing applicable project initialization and installation of common standards. Verify presence, scope, links and accurate warning text during relevant documentation review, without duplicating full text throughout the project. Treat partial existing-project onboarding as a visible gap to address in authorized scope; no automatic cross-repository changes, no alteration to preserved baselines or historical records merely to insert the notice. No new MIT conditions, claims of professional advice, audit, guarantee or absolute exclusion of liability. The warning does not reduce any mandatory technical security, quality, authorization or review requirement and is not a substitute for independent qualified assessment by the user. No implementation or deployment grant.
 
 When onboarding incomplete projects, identify, prioritize and promptly address gaps; profiling and documentation consolidation are the first task unless a more urgent task exists. For urgent tasks, establish minimum task-specific understanding before work, stop and clarify if insufficient, use only applicable scoped approved quality overrides, never bypass mandatory security/approvals, and persist prioritized follow-up gaps (DEC-124, AC-92). Detailed templates and governance mechanisms remain for later review.
 

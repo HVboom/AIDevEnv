@@ -1,12 +1,16 @@
 # AIDevEnv
 
+> **IMPORTANT SECURITY DISCLAIMER — NO SECURITY ASSURANCE**
+>
+> Security-related materials are provided AS IS, may be unsafe, and must not be relied on as security advice or a guarantee. Seek independent qualified assessment and test in your own environment. **USE AT YOUR OWN RISK.** Read the full [Security Disclaimer](SECURITY_DISCLAIMER.md) before using security-related material. The [MIT License](LICENSE) remains unchanged.
+
 | Field | Value |
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Navigation / README |
-| Version | 1.0.38 |
+| Version | 1.0.39 |
 | Last Updated | 2026-12-30 |
-| Status | Phase 4 active; Blocks 1–3 workshop decisions accepted; tentative Copilot-first modules and contracts, no final technology selection or pilot execution. |
+| Status | Phase 4 active; Blocks 1–4 workshop decisions accepted; first infrastructure development task and acceptance cases specified, no final technology selection or pilot execution. |
 | Owner | Majo (Product Owner) |
 | Purpose | Provide a concise entry point for human collaborators and AI agents. |
 
@@ -34,7 +38,7 @@ Detailed requirements, constraints, priorities and acceptance criteria belong in
 
 **TASK-003 closed.** The [verified outcome](AIDevEnv_Change_Log.md#task-003-final-integration-and-closure) establishes effective DEC-308–310, Baselines and Documentation Rules 1.1.0 after exact approved integration; actual instruction receipt and scoped local standing grant have distinct predicates. The [task record](AIDevEnv_TASK_003_Quality_Gates_Workflow_Automation.md) retains the conditional preparation history. No product runtime proof.
 
-**Phase 4 active.** Explicit PO initiation on 2026-12-30 after verified prerequisites; see [Architecture and Pilot Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md). The independent infrastructure project is the primary realistic isolated pilot with adaptive evidence scope. Block 2 prefers native VS Code / GitHub Copilot, conditional alternatives only for demonstrated gaps or justified benefits, and economical eligible model access. Block 3 defines the tentative versioned project installation, optional shared standards, native agents/skills/hooks, GitHub Issues backlog, separate Request/Result contracts, adaptive workspaces and proportionate recovery. Next: concrete infrastructure pilot and acceptance cases. Concrete task, final technology, implementation and live checks remain undecided or separately authorized. The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines.
+**Phase 4 active.** Explicit PO initiation on 2026-12-30 after verified prerequisites; see [Architecture and Pilot Specification](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md) and [Phase 4 Decision Log](decisions/AIDevEnv_Phase4_Decision_Log.md). The independent infrastructure project is the primary realistic isolated pilot with adaptive evidence scope. Block 2 prefers native VS Code / GitHub Copilot, conditional alternatives only for demonstrated gaps or justified benefits, and economical eligible model access. Block 3 defines the tentative versioned project installation, optional shared standards, native agents/skills/hooks, GitHub Issues backlog, separate Request/Result contracts, adaptive workspaces and proportionate recovery. Block 4 specifies the first pilot development task (reproducible DigitalOcean droplet provisioning component without actual cloud effects), controlled existing-host bootstrap, staged M1/M2 and targeted acceptance evidence. Next: cost and evaluation. Final technology, actual task implementation and live checks remain conditional or separately authorized. The approved [requirements](AIDevEnv_Master_Requirements.md) and [logical architecture](AIDevEnv_Logical_Architecture.md) remain the product baselines.
 
 ## 4. Getting Started
 
@@ -57,8 +61,9 @@ The [Project Inventory](PROJECT_INVENTORY.md) is the catalogue of project artifa
 - Distinguish requirements, proposals, assumptions, constraints and confirmed decisions.
 - Keep stable identifiers and historical records; do not silently change an approved decision.
 - Ask numbered genuine decisions, prefer interactive options and free-text/numbered fallback, and wait until the PO confirms answers complete. Selection alone is not approval. Follow effective scoped grants and applicable controls; no routine per-block confirmation under the successor.
+- The [Security Disclaimer](SECURITY_DISCLAIMER.md) is a mandatory documentation standard for applicable projects, not a security or legal assurance and not permission to weaken security controls.
 - Explicit effective task, publication/integration and technical authority remain distinct; no infrastructure or production change without separate approval. Verify exact effects, use targeted context refresh, and never infer authority from a candidate.
 
 ## 7. Related Projects
 
-HVMcpServer Project Checkpoint is a reference from a separate parked project, retained unchanged in Space and excluded from this public edition per Q104; no public file link is provided. It is not an approved component of AIDevEnv and must not be resumed without explicit approval. The separate infrastructure provisioning project is the selected primary pilot (Phase 4); AIDevEnv initially uses the existing development environment after verification of isolation and later migrates to the new environment. Infrastructure provisioning and host migration are external/shared responsibilities (Master Requirements §4.7, §4.11; DEC-099–102). Other applications are prospective beneficiaries; exact project architecture and concrete pilot task selection remain open. No project or repository has been created for infrastructure.
+HVMcpServer Project Checkpoint is a reference from a separate parked project, retained unchanged in Space and excluded from this public edition per Q104; no public file link is provided. It is not an approved component of AIDevEnv and must not be resumed without explicit approval. The separate infrastructure provisioning project is the selected primary pilot (Phase 4); AIDevEnv initially uses the existing development environment after verification of isolation and later migrates to the new environment. Infrastructure provisioning and host migration are external/shared responsibilities (Master Requirements §4.7, §4.11; DEC-099–102). Other applications are prospective beneficiaries; the first pilot task is specified in the [Phase 4 specification §4](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md#4-concrete-infrastructure-pilot-and-acceptance-specification); exact infrastructure project requirements, implementation and effects remain separately authorized. No project or repository has been created for infrastructure.

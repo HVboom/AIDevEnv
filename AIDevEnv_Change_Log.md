@@ -4,9 +4,9 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Traceability / Change Log |
-| Version | 1.0.36 |
+| Version | 1.0.37 |
 | Last Updated | 2026-12-30 |
-| Status | Phase 4 Block 2 verified integration recorded; Block 3 workshop decisions accepted; current checkpoint effects require separate verification. |
+| Status | Phase 4 Block 3 verified integration recorded; Block 4 pilot/acceptance decisions and enduring disclaimer accepted; current checkpoint effects require separate verification. |
 | Owner | Majo (Product Owner) |
 | Purpose | Track changes to the working documents relative to the initial draft. |
 
@@ -651,3 +651,17 @@ PO reported Block 2 integrated after delivery under the existing limited Q368/Q3
 ### Phase 4 Block 3 decisions
 
 Completed PO submissions Q384–398, with initial alternative/uncertainty answers resolved through Q386/Q390/Q394/Q395/Q398, accepted DEC-325–334. [Phase 4 specification §3](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md#3-architecture-modules-and-contracts) 0.3.0 records versioned project-local installation from a central source, optional installable shared standards, leading GitHub Issues backlog distinct from versioned activated task context, Markdown/YAML and separate Request/Result handover interfaces, thin native agents with reusable skills, native hook-triggered independent deterministic controls, adaptive workspaces and proportionate recoverable checkpoints with acceptable intervening WIP loss upon total host loss. Documentary feasibility only; actual settings, role/route/entitlement, installation/contract schema, event and privilege coverage, exact effect enforcement/recovery and cost remain to verify. No final product technology choice or implementation, new repository, issue creation or migration, account access, new code/tools, paid software exception, contract, production, expenditure or live validation authority. No issue classification/lifecycle change: 23 open/3 closed, OI-018 concrete task/evidence remains open. Baselines 1.1.0 (150 requirements / 92 acceptance scenarios), historical review reports, instructions, code/scripts/rules and inventory unchanged. Next substantive workshop Block 4 concrete pilot and acceptance cases after verified integration. This checkpoint cannot verify its own effects.
+
+## 1.0.37 — 2026-12-30 — Phase 4 Block 4 pilot and acceptance specification
+
+### Phase 4 Block 3 integration
+
+PO reported Block 3 integrated after delivery under the limited Q368/Q375 scope. Verified actual `phase4/block-03-architecture-modules-contracts` and `main` at [59d0097](https://github.com/HVboom/AIDevEnv/commit/59d00975168842179fa7756a756e4b9ff45e4b68), single parent a8b865b8e8615127b95da15eb367a24435b189b9, exact approved tree 3b42c3a4ddcb1db03a563b8fc049f41a2e4bdd6a; approved public metadata established at prior verification. Historical tag unchanged at 4339d168c7834ff4b6a38e8a801a58139af1b3da. Reused the preceding verified approval/transport evidence; on resumption branch/main/tag and prepared tree identity match. No direct connector publication, no product execution or final independent specification review attestation.
+
+### Phase 4 Block 4 decisions
+
+Completed Q399–410 (DEC-335–342), including reported bootstrap concerns, exact first development assignment, contingent grant/standing-effect pilot test approach, actual independent reviews and targeted blind known-finding comparisons, and isolated non-production fixtures. [Phase 4 specification §4](AIDevEnv_Phase4_Architecture_and_Pilot_Specification.md#4-concrete-infrastructure-pilot-and-acceptance-specification) 0.4.0 specifies the initial reproducible DigitalOcean droplet provisioning component development task, controlled current-host bootstrap after verification, no actual cloud effects, separately owned M2 fresh host and migration, all 92 planned acceptance scenarios by grouped concrete cases and contributor/timing routing. No plan, tests, production access, expenditure, pilot task or implementation authority issued. Exact tech, actual controls/entitlements and evidence pending.
+
+### Enduring Security Disclaimer
+
+Q411 A approved DEC-343 and the canonical [Security Disclaimer](SECURITY_DISCLAIMER.md) 1.0.0: conspicuous early README warning, approved full text, shared standard for applicable projects and links from relevant security/installation guidance. [Documentation Rules §7](DOCUMENTATION_RULES.md#7-confirmed-cross-project-standards) 1.2.0 and governance/navigation record that standard; automated initialisation/template implementation and other-project rollout are future separately scoped work. Q412 A expressly and separately grants the approved AIDevEnv-only documentation effect for this checkpoint (DEC-344), through existing PO-controlled transport, not an expansion of Q368/Q375 or technical security policy. MIT LICENSE, approved requirements and architecture baselines 1.1.0 (150 requirements / 92 ACs), prior independent reports, instruction payload, scripts/code/workflows and security controls unchanged. No legal review, security audit, runtime security proof or liability guarantee. No issue classification/lifecycle change: 23 open/3 closed. Next workshop Block 5 economics and staged acceptance after verified integration. This checkpoint cannot verify its own effects.

@@ -4,7 +4,7 @@
 | --- | --- |
 | Project | AIDevEnv |
 | Document Type | Inventory / Artifact Catalogue |
-| Version | 1.0.36 |
+| Version | 1.0.37 |
 | Last Updated | 2026-12-30 |
 | Status | Current catalogue. Verify applicability at governing revision. |
 | Owner | Majo (Product Owner) |
@@ -21,6 +21,7 @@ The inventory remains a Markdown catalogue (DEC-028); the authoritative GitHub c
 | Artifact / Path | Purpose | Document type | Scope | Owner | Authority / Usage |
 | --- | --- | --- | --- | --- | --- |
 | [LICENSE](LICENSE) | MIT license notice for own publicly released code and documentation | License | AIDevEnv | HVboom | License decision DEC-131; approved published MIT license |
+| [SECURITY_DISCLAIMER.md](SECURITY_DISCLAIMER.md) | Canonical approved security warning and reusable text | Disclaimer | AIDevEnv and applicable managed projects | Product Owner | DEC-343 and Documentation Rules §7; no warranty, security assurance or modification of MIT license/control requirements; trace first effective integration under DEC-344 |
 | [README.md](README.md) | Orientation and entry point for people and agents | Navigation | AIDevEnv | Product Owner | Starting point; references authoritative sources rather than duplicating specifications |
 | [PROJECT_INVENTORY.md](PROJECT_INVENTORY.md) | Catalogue artifacts, purposes and responsibilities | Inventory | AIDevEnv | Product Owner | Current catalogue; does not grant access or define repository topology |
 | [PROFILE.md](PROFILE.md) | Compact AI-optimized project map and relevant knowledge sources | Project Profile | AIDevEnv | Product Owner | Derived context-selection map; references authoritative artifacts; not an access grant or architecture prescription |
